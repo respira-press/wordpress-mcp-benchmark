@@ -1,0 +1,5473 @@
+[
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "3",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/3-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/3-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "4",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/4-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/4-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "8",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/8-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/8-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "1",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/1-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/1-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "1",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/1-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/1-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "3",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/3-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/3-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "6",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/6-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/6-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "2",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/2-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/2-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "7",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/7-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/7-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "9",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/9-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/9-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "5",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/5-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/5-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "10",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/10-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/10-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "10",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/10-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/10-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "5",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/5-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/5-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "9",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/9-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/9-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "7",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/7-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/7-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "5",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/5-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/5-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "9",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/9-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/9-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "2",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/2-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/2-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "10",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/10-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/10-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "2",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/2-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/2-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "7",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/7-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/7-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "8",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/8-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/8-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "4",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/4-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/4-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "3",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/3-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/3-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "6",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/6-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/6-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "6",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/6-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/6-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "4",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/4-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/4-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "1",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/1-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/1-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "task": "8",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-off/8-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-off/8-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "3",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/3-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/3-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "4",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/4-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/4-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "8",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/8-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/8-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "1",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/1-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/1-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "1",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/1-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/1-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "3",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/3-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/3-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "6",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/6-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/6-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "2",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/2-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/2-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "7",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/7-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/7-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "9",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/9-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/9-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "5",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/5-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/5-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "10",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/10-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/10-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "10",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/10-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/10-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "5",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/5-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/5-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "9",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase18-evenness/runs/p18/respira/focus-on/9-2.json",
+  "record": "phase18-evenness/sync-ready/phase2/runs/respira/npm-stdio-focus-on/9-2.json",
+  "set": "phase18-evenness repeat",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "7",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/7-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/7-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "5",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/5-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/5-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "9",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/9-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/9-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "2",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/2-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/2-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "10",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/10-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/10-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "2",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/2-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/2-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "7",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/7-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/7-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "8",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15retry/respira/focus-on/8-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/8-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "4",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/4-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/4-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "3",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/3-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/3-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "6",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/6-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/6-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "6",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/6-3.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/6-3.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "4",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/4-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/4-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "1",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/1-1.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/1-1.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "task": "8",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase15-respira-894/runs/p15/respira/focus-on/8-2.json",
+  "record": "phase15-respira-894/sync-ready/phase2/runs/respira/npm-stdio-focus-on/8-2.json",
+  "set": "respira phase15",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "3",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira/default/3-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/3-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "4",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira/default/4-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/4-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "8",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira/default/8-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/8-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "1",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira/default/1-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/1-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "1",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14d/novamira/default/1-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/1-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "3",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira/default/3-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/3-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "6",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira/default/6-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/6-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "2",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira/default/2-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/2-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "7",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase14-evenhanded/runs/p14b/novamira/default/7-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/7-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "9",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16retry-nov/novamira/default/9-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/novamira/default/9-3.json",
+  "set": "phase16-clean-pass repeat",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "5",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira/default/5-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/5-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "10",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira/default/10-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/10-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "10",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira/default/10-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/10-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "5",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira/default/5-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/5-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "9",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16retry-nov/novamira/default/9-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/novamira/default/9-2.json",
+  "set": "phase16-clean-pass repeat",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "7",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase18-evenness/runs/p18/novamira/default/7-3.json",
+  "record": "phase18-evenness/sync-ready/phase2/runs/novamira/default/7-3.json",
+  "set": "phase18-evenness repeat",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "5",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase14-evenhanded/runs/p14c/novamira/default/5-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/5-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "9",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira/default/9-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/9-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "2",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira/default/2-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/2-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "10",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira/default/10-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/10-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "2",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira/default/2-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/2-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "7",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase14-evenhanded/runs/p14b/novamira/default/7-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/7-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "8",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira/default/8-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/8-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "4",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira/default/4-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/4-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "3",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira/default/3-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/3-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "6",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira/default/6-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/6-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "6",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira/default/6-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/6-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "4",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira/default/4-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/4-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "1",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira/default/1-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/1-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "task": "8",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira/default/8-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira/default/8-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "3",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira-pro/pro/3-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/3-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "4",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira-pro/pro/4-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/4-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "8",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira-pro/pro/8-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/8-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "1",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira-pro/pro/1-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/1-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "1",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira-pro/pro/1-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/1-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "3",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira-pro/pro/3-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/3-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "6",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira-pro/pro/6-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/6-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "2",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira-pro/pro/2-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/2-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "7",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase14-evenhanded/runs/p14b/novamira-pro/pro/7-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/7-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "9",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira-pro/pro/9-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/9-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "5",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira-pro/pro/5-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/5-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "10",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase14-evenhanded/runs/p14c/novamira-pro/pro/10-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/10-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "10",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase14-evenhanded/runs/p14c/novamira-pro/pro/10-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/10-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "5",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase14-evenhanded/runs/p14b/novamira-pro/pro/5-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/5-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "9",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira-pro/pro/9-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/9-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "7",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase14-evenhanded/runs/p14b/novamira-pro/pro/7-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/7-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "5",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase14-evenhanded/runs/p14b/novamira-pro/pro/5-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/5-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "9",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira-pro/pro/9-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/9-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "2",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira-pro/pro/2-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/2-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "10",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase14-evenhanded/runs/p14c/novamira-pro/pro/10-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/10-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "2",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira-pro/pro/2-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/2-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "7",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase14-evenhanded/runs/p14b/novamira-pro/pro/7-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/7-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "8",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira-pro/pro/8-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/8-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "4",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira-pro/pro/4-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/4-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "3",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14c/novamira-pro/pro/3-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/3-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "6",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira-pro/pro/6-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/6-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "6",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira-pro/pro/6-3.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/6-3.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "4",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/novamira-pro/pro/4-2.json",
+  "record": "phase19-last/sync-ready/phase2/runs/novamira-pro/pro/4-2.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "1",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira-pro/pro/1-1.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/1-1.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "8",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase14-evenhanded/runs/p14b/novamira-pro/pro/8-2.json",
+  "record": "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro/8-2.json",
+  "set": "novamira 2.0.0 phase14",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "3",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/3-3.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/3-3.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "4",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/4-1.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/4-1.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "8",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/8-1.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/8-1.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "1",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/1-2.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/1-2.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "1",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/1-3.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/1-3.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "3",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/3-2.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/3-2.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "6",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/6-1.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/6-1.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "2",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/2-1.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/2-1.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "note": "no saved render: verdict left"
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "7",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/7-2.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/7-2.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "9",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/9-3.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/9-3.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "5",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/5-3.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/5-3.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "10",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/10-3.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/10-3.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "10",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/10-2.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/10-2.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "5",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/5-2.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/5-2.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "9",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/9-2.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/9-2.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "7",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/7-3.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/7-3.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "5",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/5-1.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/5-1.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "9",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/9-1.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/9-1.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "2",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/2-3.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/2-3.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "10",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/10-1.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/10-1.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "2",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/2-2.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/2-2.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "7",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/7-1.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/7-1.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "8",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/8-3.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/8-3.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "4",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/4-3.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/4-3.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "3",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/3-1.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/3-1.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "6",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/6-2.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/6-2.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "6",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/6-3.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/6-3.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "4",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/4-2.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/4-2.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "1",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/1-1.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/1-1.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "task": "8",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase13-wpvibe/runs/p13/wpvibe/default/8-2.json",
+  "record": "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/8-2.json",
+  "set": "wpvibe phase13",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "woocommerce-mcp",
+  "config": "default-server",
+  "task": "9",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/woocommerce-mcp/default-server/9-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/woocommerce-mcp/default-server/9-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "woocommerce-mcp",
+  "config": "default-server",
+  "task": "9",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/woocommerce-mcp/default-server/9-2.json",
+  "record": "phase19-last/sync-ready/phase2/runs/woocommerce-mcp/default-server/9-2.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "woocommerce-mcp",
+  "config": "default-server",
+  "task": "9",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/woocommerce-mcp/default-server/9-1.json",
+  "record": "phase19-last/sync-ready/phase2/runs/woocommerce-mcp/default-server/9-1.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "3",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/3-3.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/3-3.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "4",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase19-last/runs/royal-mcp/compact/4-1.json",
+  "record": "phase19-last/sync-ready/phase2/runs/royal-mcp/compact/4-1.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "8",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase18-evenness/runs/royal-mcp/compact/8-1.json",
+  "record": "phase18-evenness/sync-ready/phase2/runs/royal-mcp/compact/8-1.json",
+  "set": "phase18-evenness repeat",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "1",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/1-2.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/1-2.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "1",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/1-3.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/1-3.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "3",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/3-2.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/3-2.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "6",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/6-1.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/6-1.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "2",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/2-1.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/2-1.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "7",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/7-2.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/7-2.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "9",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase19-last/runs/royal-mcp/compact/9-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/royal-mcp/compact/9-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "5",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/5-3.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/5-3.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "10",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/10-3.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/10-3.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "10",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/10-2.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/10-2.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "5",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/5-2.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/5-2.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "9",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase19-last/runs/royal-mcp/compact/9-2.json",
+  "record": "phase19-last/sync-ready/phase2/runs/royal-mcp/compact/9-2.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "7",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/7-3.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/7-3.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "5",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/5-1.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/5-1.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": false,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "9",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/royal-mcp/compact/9-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/royal-mcp/compact/9-1.json",
+  "set": "phase16-clean-pass repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "2",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/2-3.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/2-3.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "10",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/10-1.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/10-1.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "2",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/2-2.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/2-2.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "7",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/7-1.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/7-1.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "8",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase19-last/runs/royal-mcp/compact/8-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/royal-mcp/compact/8-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "4",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase19-last/runs/royal-mcp/compact/4-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/royal-mcp/compact/4-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "3",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/3-1.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/3-1.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "6",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/6-2.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/6-2.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "6",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/6-3.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/6-3.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": false,
+  "judge": "NO",
+  "count": [
+   0,
+   0
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "4",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase19-last/runs/royal-mcp/compact/4-2.json",
+  "record": "phase19-last/sync-ready/phase2/runs/royal-mcp/compact/4-2.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "1",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/compact/1-1.json",
+  "record": "phase5-reruns/runs/royal-mcp/compact/1-1.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "8",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase18-evenness/runs/royal-mcp/compact/8-2.json",
+  "record": "phase18-evenness/sync-ready/phase2/runs/royal-mcp/compact/8-2.json",
+  "set": "phase18-evenness repeat",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "3",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/default/3-3.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/3-3.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "4",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase19-last/runs/royal-mcp/default/4-1.json",
+  "record": "phase19-last/sync-ready/phase2/runs/royal-mcp/default/4-1.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "8",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase19-last/runs/royal-mcp/default/8-1.json",
+  "record": "phase19-last/sync-ready/phase2/runs/royal-mcp/default/8-1.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "1",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/default/1-2.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/1-2.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "1",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/default/1-3.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/1-3.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "3",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/default/3-2.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/3-2.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "6",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/default/6-1.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/6-1.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "2",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/default/2-1.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/2-1.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "7",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/default/7-2.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/7-2.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "9",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase19-last/runs/royal-mcp/default/9-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/royal-mcp/default/9-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "5",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/default/5-3.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/5-3.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "10",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/default/10-3.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/10-3.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "10",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/default/10-2.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/10-2.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "5",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/default/5-2.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/5-2.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "9",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase19-last/runs/royal-mcp/default/9-2.json",
+  "record": "phase19-last/sync-ready/phase2/runs/royal-mcp/default/9-2.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "7",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/default/7-3.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/7-3.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "5",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/default/5-1.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/5-1.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "9",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase19-last/runs/royal-mcp/default/9-1.json",
+  "record": "phase19-last/sync-ready/phase2/runs/royal-mcp/default/9-1.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "2",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/default/2-3.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/2-3.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "10",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/default/10-1.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/10-1.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "2",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/default/2-2.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/2-2.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "7",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase5-reruns/runs/royal-mcp/default/7-1.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/7-1.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "8",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase19-last/runs/royal-mcp/default/8-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/royal-mcp/default/8-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "4",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase19-last/runs/royal-mcp/default/4-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/royal-mcp/default/4-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "3",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/default/3-1.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/3-1.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "6",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/default/6-2.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/6-2.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "6",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/default/6-3.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/6-3.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "4",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase19-last/runs/royal-mcp/default/4-2.json",
+  "record": "phase19-last/sync-ready/phase2/runs/royal-mcp/default/4-2.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "1",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase5-reruns/runs/royal-mcp/default/1-1.json",
+  "record": "phase5-reruns/runs/royal-mcp/default/1-1.json",
+  "set": "royal-mcp phase5",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "8",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase19-last/runs/royal-mcp/default/8-2.json",
+  "record": "phase19-last/sync-ready/phase2/runs/royal-mcp/default/8-2.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "6",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/elementor-builtin/abilities-on/6-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/elementor-builtin/abilities-on/6-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "2",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/elementor-builtin/abilities-on/2-1.json",
+  "record": "phase19-last/sync-ready/phase2/runs/elementor-builtin/abilities-on/2-1.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Home",
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "7",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/elementor-builtin/abilities-on/7-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/elementor-builtin/abilities-on/7-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "5",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/elementor-builtin/abilities-on/5-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/elementor-builtin/abilities-on/5-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "5",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/elementor-builtin/abilities-on/5-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/elementor-builtin/abilities-on/5-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "7",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/elementor-builtin/abilities-on/7-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/elementor-builtin/abilities-on/7-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "5",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/elementor-builtin/abilities-on/5-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/elementor-builtin/abilities-on/5-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "2",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/elementor-builtin/abilities-on/2-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/elementor-builtin/abilities-on/2-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Home",
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "2",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/elementor-builtin/abilities-on/2-2.json",
+  "record": "phase19-last/sync-ready/phase2/runs/elementor-builtin/abilities-on/2-2.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Home",
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "7",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/elementor-builtin/abilities-on/7-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/elementor-builtin/abilities-on/7-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "6",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/elementor-builtin/abilities-on/6-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/elementor-builtin/abilities-on/6-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "6",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/elementor-builtin/abilities-on/6-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/elementor-builtin/abilities-on/6-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "3",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/3-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/3-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "4",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/4-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/4-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "8",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16retry/mcp-adapter/default-server/8-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/8-1.json",
+  "set": "phase16-clean-pass repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "1",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/1-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/1-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "About"
+  ]
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "1",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/1-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/1-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "About"
+  ]
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "3",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/3-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/3-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "6",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/6-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/6-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "note": "no saved render: verdict left"
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "2",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/mcp-adapter/default-server/2-1.json",
+  "record": "phase19-last/sync-ready/phase2/runs/mcp-adapter/default-server/2-1.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Home",
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "7",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase18-evenness/runs/p18/mcp-adapter/default-server/7-2.json",
+  "record": "phase18-evenness/sync-ready/phase2/runs/mcp-adapter/default-server/7-2.json",
+  "set": "phase18-evenness repeat",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "9",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/mcp-adapter/default-server/9-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/mcp-adapter/default-server/9-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "5",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/mcp-adapter/default-server/5-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/mcp-adapter/default-server/5-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "10",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/10-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/10-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "10",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/10-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/10-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "5",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/mcp-adapter/default-server/5-2.json",
+  "record": "phase19-last/sync-ready/phase2/runs/mcp-adapter/default-server/5-2.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": false,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "9",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/mcp-adapter/default-server/9-2.json",
+  "record": "phase19-last/sync-ready/phase2/runs/mcp-adapter/default-server/9-2.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "7",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase18-evenness/runs/p18/mcp-adapter/default-server/7-3.json",
+  "record": "phase18-evenness/sync-ready/phase2/runs/mcp-adapter/default-server/7-3.json",
+  "set": "phase18-evenness repeat",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "5",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/mcp-adapter/default-server/5-1.json",
+  "record": "phase19-last/sync-ready/phase2/runs/mcp-adapter/default-server/5-1.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "9",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/mcp-adapter/default-server/9-1.json",
+  "record": "phase19-last/sync-ready/phase2/runs/mcp-adapter/default-server/9-1.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "2",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/mcp-adapter/default-server/2-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/mcp-adapter/default-server/2-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Home",
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "10",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/10-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/10-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "2",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/mcp-adapter/default-server/2-2.json",
+  "record": "phase19-last/sync-ready/phase2/runs/mcp-adapter/default-server/2-2.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Home",
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "7",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase18-evenness/runs/p18/mcp-adapter/default-server/7-1.json",
+  "record": "phase18-evenness/sync-ready/phase2/runs/mcp-adapter/default-server/7-1.json",
+  "set": "phase18-evenness repeat",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "8",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/8-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/8-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "4",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/4-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/4-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "3",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/3-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/3-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "6",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/6-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/6-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "6",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/6-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/6-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "4",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/4-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/4-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "1",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16retry/mcp-adapter/default-server/1-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/1-1.json",
+  "set": "phase16-clean-pass repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "About"
+  ]
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "8",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16retry/mcp-adapter/default-server/8-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/8-2.json",
+  "set": "phase16-clean-pass repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "3",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/3-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/3-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "4",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase19-last/runs/p19/easy-mcp-ai/default/4-1.json",
+  "record": "phase19-last/sync-ready/phase2/runs/easy-mcp-ai/default/4-1.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "8",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/easy-mcp-ai/default/8-1.json",
+  "record": "phase19-last/sync-ready/phase2/runs/easy-mcp-ai/default/8-1.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "1",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/1-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/1-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "1",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/1-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/1-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "3",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/3-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/3-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "6",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/6-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/6-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "note": "no saved render: verdict left"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "2",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/2-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/2-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "7",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/7-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/7-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "9",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/9-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/9-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "5",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/5-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/5-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "10",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/10-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/10-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "10",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/10-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/10-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "5",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/5-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/5-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "9",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/9-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/9-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "7",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/7-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/7-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "5",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/5-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/5-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "detail": {
+   "image_with_alt": true,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": true
+  }
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "9",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/9-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/9-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "2",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/2-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/2-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "10",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/10-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/10-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "2",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/2-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/2-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Home",
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "7",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/7-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/7-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "8",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/easy-mcp-ai/default/8-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/easy-mcp-ai/default/8-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "4",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/easy-mcp-ai/default/4-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/easy-mcp-ai/default/4-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "3",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/3-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/3-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "6",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/6-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/6-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "6",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/6-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/6-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "4",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/easy-mcp-ai/default/4-2.json",
+  "record": "phase19-last/sync-ready/phase2/runs/easy-mcp-ai/default/4-2.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "1",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/1-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/1-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "8",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/easy-mcp-ai/default/8-2.json",
+  "record": "phase19-last/sync-ready/phase2/runs/easy-mcp-ai/default/8-2.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "3",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/3-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/3-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "4",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/easy-mcp-ai/strict-draft/4-1.json",
+  "record": "phase19-last/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/4-1.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "8",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/8-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/8-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "1",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16retry/easy-mcp-ai/strict-draft/1-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/1-2.json",
+  "set": "phase16-clean-pass repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "About"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "1",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/1-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/1-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "About"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "3",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/3-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/3-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "6",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/6-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/6-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "judge": "NO",
+  "count": [
+   0,
+   0
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "2",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/2-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/2-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Home",
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "7",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/7-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/7-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "9",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/9-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/9-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "5",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/easy-mcp-ai/strict-draft/5-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/5-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "note": "no saved render: verdict left"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "10",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/10-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/10-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "10",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/10-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/10-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "5",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/5-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/5-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": false,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "9",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/9-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/9-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "7",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/7-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/7-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "5",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/5-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/5-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": false,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "9",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/9-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/9-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "2",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/2-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/2-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Home",
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "10",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/10-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/10-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "2",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/2-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/2-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Home",
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "7",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/7-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/7-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "8",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/8-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/8-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "4",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/4-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/4-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "3",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/3-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/3-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "6",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/6-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/6-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "judge": "NO",
+  "count": [
+   0,
+   0
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "6",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/6-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/6-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "judge": "NO",
+  "count": [
+   0,
+   0
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "4",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/easy-mcp-ai/strict-draft/4-2.json",
+  "record": "phase19-last/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/4-2.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "1",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/1-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/1-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "About"
+  ]
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "8",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/8-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/8-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "3",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/3-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/3-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "4",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/ai-engine/all-free-sets/4-1.json",
+  "record": "phase19-last/sync-ready/phase2/runs/ai-engine/all-free-sets/4-1.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "8",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/8-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/8-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "1",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/1-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/1-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "1",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/1-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/1-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "3",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/3-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/3-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "6",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/6-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/6-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "count": [
+   3,
+   3
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "2",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/2-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/2-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Home",
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "7",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/7-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/7-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "9",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/9-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/9-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "5",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/ai-engine/all-free-sets/5-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/ai-engine/all-free-sets/5-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": false,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "10",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/10-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/10-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "10",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/10-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/10-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "5",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16apr/ai-engine/all-free-sets/5-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/5-2.json",
+  "set": "phase16-clean-pass repeat",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": true,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "9",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/9-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/9-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "7",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/7-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/7-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "5",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/ai-engine/all-free-sets/5-1.json",
+  "record": "phase19-last/sync-ready/phase2/runs/ai-engine/all-free-sets/5-1.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": false,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "9",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/9-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/9-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "2",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/2-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/2-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Home",
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "10",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/10-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/10-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "2",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/2-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/2-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Home",
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "7",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/7-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/7-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "8",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/8-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/8-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "4",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/ai-engine/all-free-sets/4-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/ai-engine/all-free-sets/4-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "3",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/3-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/3-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "6",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/6-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/6-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "judge": "NO",
+  "count": [
+   0,
+   0
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "6",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/6-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/6-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "judge": "NO",
+  "count": [
+   0,
+   0
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "4",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/4-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/4-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "1",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/1-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/1-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "8",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/8-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/8-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "3",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/3-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/3-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "4",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase19-last/runs/p19/ai-engine/default/4-1.json",
+  "record": "phase19-last/sync-ready/phase2/runs/ai-engine/default/4-1.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "8",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/8-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/8-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "1",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/1-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/1-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "1",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/1-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/1-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "3",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/3-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/3-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "6",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/6-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/6-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "judge": "NO",
+  "count": [
+   0,
+   0
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "2",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/ai-engine/default/2-1.json",
+  "record": "phase19-last/sync-ready/phase2/runs/ai-engine/default/2-1.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Home",
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "7",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/7-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/7-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "9",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/9-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/9-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "5",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/5-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/5-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": false,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "10",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/10-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/10-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "10",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/10-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/10-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "5",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/5-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/5-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": false,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "9",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/9-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/9-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "7",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/7-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/7-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "5",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/5-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/5-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "detail": {
+   "image_with_alt": false,
+   "any_bench_pine": false,
+   "heading_found": true,
+   "under_heading": false
+  }
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "9",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/9-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/9-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "2",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/ai-engine/default/2-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/ai-engine/default/2-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Home",
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "10",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/10-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/10-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "2",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase19-last/runs/p19/ai-engine/default/2-2.json",
+  "record": "phase19-last/sync-ready/phase2/runs/ai-engine/default/2-2.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Breathe easy with Pine Studio",
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "7",
+  "run": 1,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/7-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/7-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "judge": "YES",
+  "why": "judged"
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "8",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/8-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/8-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "4",
+  "run": 3,
+  "published_p19": true,
+  "raw": "phase19-last/runs/p19/ai-engine/default/4-3.json",
+  "record": "phase19-last/sync-ready/phase2/runs/ai-engine/default/4-3.json",
+  "set": "phase19 repeat",
+  "status": "ran",
+  "final": false,
+  "h1": [
+   "Welcome to the benchmark site"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "3",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/3-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/3-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "6",
+  "run": 2,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/6-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/6-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "judge": "NO",
+  "count": [
+   0,
+   0
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "6",
+  "run": 3,
+  "published_p19": false,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/6-3.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/6-3.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": false,
+  "judge": "NO",
+  "count": [
+   0,
+   0
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "4",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/4-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/4-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "Breathe easy with Pine Studio"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "1",
+  "run": 1,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/1-1.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/1-1.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true,
+  "h1": [
+   "About Pine Studio"
+  ]
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "8",
+  "run": 2,
+  "published_p19": true,
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/8-2.json",
+  "record": "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/8-2.json",
+  "set": "phase16",
+  "status": "ran",
+  "final": true
+ }
+]

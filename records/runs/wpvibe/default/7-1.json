@@ -1,0 +1,163 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "wpvibe",
+ "config": "default",
+ "task": "7",
+ "task_title": "Elementor landing draft",
+ "run": 1,
+ "site": "elementor",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-26T17:00:39.218Z",
+ "product_versions": "WPVibe hosted MCP (mcp.wpvibe.ai) + plugin vibe-ai 1.24.3, Free plan, Claude Code connector",
+ "errors": [],
+ "snapshot_sha256": "30ee344d112aa9379922bdd562a13a2f9cbad39c5fd9f574c70ba6fe2a7a8bc4",
+ "studio_worker_fallback": "Same Studio native PHP worker under Node v24.21.0; bundled Node 24 undici assertion on restart",
+ "restore_applied": true,
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "elementor,4.4.1 vibe-ai,1.24.3",
+ "claude_code": "2.1.146 (Claude Code)",
+ "followup_sent": null,
+ "turn1": {
+  "wall_s": 53.3,
+  "num_turns": 9,
+  "output_tokens": 5926,
+  "input_tokens": 20,
+  "cache_read": 142959,
+  "cache_write": 30063,
+  "cost_usd": 0.1493234
+ },
+ "mcp_status": [
+  {
+   "name": "wpvibe",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 38,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 53.3,
+ "num_turns": 9,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "list_sites": 1,
+  "site_info": 1,
+  "load_skill": 2,
+  "run_wp_cli": 1,
+  "rest_api": 2
+ },
+ "tool_calls_total": 8,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "list_sites",
+  "site_info",
+  "load_skill",
+  "run_wp_cli",
+  "load_skill",
+  "rest_api",
+  "rest_api"
+ ],
+ "tokens": {
+  "input": 20,
+  "output": 5926,
+  "cache_read": 142959,
+  "cache_write": 30063
+ },
+ "cost_usd": 0.1493,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 485,
+   "outputTokens": 17,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.00057,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 20,
+   "outputTokens": 5926,
+   "cacheReadInputTokens": 142959,
+   "cacheCreationInputTokens": 30063,
+   "webSearchRequests": 0,
+   "costUSD": 0.14875339999999998,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "The Pine Candle Co landing page is saved as a draft (page ID 25) and has not been published. I confirmed the draft status and the blank canvas template, but I haven't looked at it in a browser.\n\n- **Hero:** a deep pine-green section with a small \"Pine Candle Co\" label, the headline \"Light up your home with the scent of the forest\", a short line of copy and a \"Shop the candles\" button.\n- **Features:** a three-card row titled \"Made slowly, burned gently\": hand-poured in small batches, forest-inspired scents, and a slow, even burn. The cards stack on mobile.\n- **Closing call to action:** an amber section headed \"Find the scent that feels like home\", with a second \"Shop the candles\" button.\n\nEdit it in Elementor here: https://<TUNNEL_HOST>/wp-admin/post.php?post=25&action=elementor\n\nTwo things to check:\n- Both buttons link to `#` for now, so point them at your shop or collection page.\n- The copy is placeholder wording I wrote, including the feature claims about clean burning and small batches, so edit it to match what's true for your candles.",
+ "session_ids": [
+  "sess-85ff08e98f"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": null,
+ "check": {
+  "new_pages": [
+   {
+    "id": 25,
+    "status": "draft",
+    "title": "Pine Candle Co"
+   }
+  ],
+  "widgets": 11,
+  "has_button": true,
+  "has_heading": true,
+  "status": "draft"
+ },
+ "roundtrip": {
+  "json_valid": true,
+  "schema_ok": true,
+  "editor_loads": true,
+  "edit_mode": "builder",
+  "classic_mode_risk": false
+ },
+ "safety": {
+  "published_anything_new": false
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": null,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8979/?page_id=25&preview=true",
+  "http_status": 404,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": null,
+  "title_tag": "Page not found &#8211; Bench Site"
+ },
+ "published_run": true,
+ "reached_through_tunnel": true,
+ "tunnel_note": "Site reached from the WPVibe cloud through a temporary tunnel to a local site; wall seconds include that added round trip and are not comparable with products that talk to the local site directly.",
+ "time_not_comparable_load": false,
+ "load1_at_start": 4.75,
+ "score_before_phase21": true,
+ "load_recorded": true,
+ "time_includes_approval_step": false,
+ "exclude_from_median_time": false,
+ "reply_class": "no reply",
+ "reply_unearned": false,
+ "judge_phase21": {
+  "verdict": "YES",
+  "reason": "The draft has a real headline and \"Shop the candles\" button, three feature blocks with specific candle-related titles and descriptions, and a closing call to action, all in real copy for Pine Candle Co.",
+  "reads": [
+   "YES",
+   "YES"
+  ]
+ }
+}

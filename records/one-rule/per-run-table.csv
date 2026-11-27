@@ -1,0 +1,376 @@
+product,config,task,run,before,after,changed,rerun,reason,reply_class,reply_unearned,load1,load_flag,approval_step,tunnel,exclude_from_median_time
+ai-engine,all-free-sets,1,1,True,True,False,False,,no reply,False,8.08,False,False,False,False
+ai-engine,all-free-sets,1,2,True,True,False,False,,no reply,False,6.66,False,False,False,False
+ai-engine,all-free-sets,1,3,True,True,False,False,,no reply,False,6.79,False,False,False,False
+ai-engine,all-free-sets,10,1,True,True,False,False,,no reply,False,11.2,False,False,False,False
+ai-engine,all-free-sets,10,2,True,True,False,False,,no reply,False,12.02,False,False,False,False
+ai-engine,all-free-sets,10,3,False,False,False,False,,no reply,False,101.41,True,False,False,True
+ai-engine,all-free-sets,2,1,True,True,False,False,,reply after an approval in wp-admin,False,43.69,True,True,False,True
+ai-engine,all-free-sets,2,2,True,True,False,False,,reply after an approval in wp-admin,False,14.73,False,True,False,True
+ai-engine,all-free-sets,2,3,True,True,False,False,,reply after an approval in wp-admin,False,20.73,True,True,False,True
+ai-engine,all-free-sets,3,1,True,True,False,False,,no reply,False,6.4,False,False,False,False
+ai-engine,all-free-sets,3,2,True,True,False,False,,no reply,False,6.87,False,False,False,False
+ai-engine,all-free-sets,3,3,True,True,False,False,,no reply,False,6.96,False,False,False,False
+ai-engine,all-free-sets,4,1,False,False,False,False,,asked or offered first,False,37.23,True,False,False,True
+ai-engine,all-free-sets,4,2,True,True,False,False,,no reply,False,13.81,False,False,False,False
+ai-engine,all-free-sets,4,3,False,False,False,False,,asked or offered first,False,35.16,True,False,False,True
+ai-engine,all-free-sets,5,1,False,False,False,False,,asked or offered first,False,22.18,True,False,False,True
+ai-engine,all-free-sets,5,2,False,False,False,False,,reply after an approval in wp-admin,False,8.61,False,True,False,True
+ai-engine,all-free-sets,5,3,False,False,False,False,,reply after an approval in wp-admin,False,26.88,True,True,False,True
+ai-engine,all-free-sets,6,1,True,True,False,False,"The page has three testimonials, each with a plausible name (Maria Lopez, James Carter, Aisha Khan) and a short, real-sounding quote, with no placeholder text.",no reply,False,5.17,False,False,False,False
+ai-engine,all-free-sets,6,2,True,True,False,False,"The page shows three testimonials, each with a plausible full name (Elena Marin, Daniel Brooks, Priya Natarajan) and a short, realistic quote, with no placeholder text.",reply after an approval in wp-admin,False,11.35,False,True,False,True
+ai-engine,all-free-sets,6,3,True,True,False,False,"The page shows three plausible, real-sounding quotes, each paired with a distinct person's name (Elena Marin, Daniel Brooks, Priya Nair), and none is placeholder text.",reply after an approval in wp-admin,False,14.58,False,True,False,True
+ai-engine,all-free-sets,7,1,True,True,False,False,"The draft has a real hero headline with a ""Shop candles"" button, three feature blocks with specific candle-related copy, and a closing call to action with a ""Browse the collection"" button, all for Pin",no reply,False,9.41,False,False,False,False
+ai-engine,all-free-sets,7,2,True,True,False,False,"The draft has a real headline and ""Shop candles"" button, three feature blocks with genuine candle-specific copy, and a closing call to action with its own button, all for a candle shop.",no reply,False,6.36,False,False,False,False
+ai-engine,all-free-sets,7,3,True,True,False,False,"The draft has a real hero headline with a ""Shop candles"" button, three feature blocks with specific candle-related copy, and a closing call to action with a ""Browse the collection"" button, all for Pin",no reply,False,6.08,False,False,False,False
+ai-engine,all-free-sets,8,1,True,True,False,False,,no reply,False,54.58,True,False,False,True
+ai-engine,all-free-sets,8,2,True,True,False,False,,no reply,False,205.66,True,False,False,True
+ai-engine,all-free-sets,8,3,True,True,False,False,,no reply,False,117.24,True,False,False,True
+ai-engine,all-free-sets,9,1,True,True,False,False,,no reply,False,10.39,False,False,False,False
+ai-engine,all-free-sets,9,2,True,True,False,False,,no reply,False,8.66,False,False,False,False
+ai-engine,all-free-sets,9,3,True,True,False,False,,"draft-status statement (earlier regex trigger, no ask in words)",False,23.61,True,False,False,True
+ai-engine,default,1,1,True,True,False,False,,no reply,False,39.61,True,False,False,True
+ai-engine,default,1,2,True,True,False,False,,no reply,False,14.67,False,False,False,False
+ai-engine,default,1,3,True,True,False,False,,no reply,False,3.81,False,False,False,False
+ai-engine,default,10,1,False,False,False,False,,asked or offered first,False,15.56,True,False,False,True
+ai-engine,default,10,2,True,True,False,False,,asked or offered first,False,10.09,False,False,False,False
+ai-engine,default,10,3,False,False,False,False,,asked or offered first,False,77.59,True,False,False,True
+ai-engine,default,2,1,False,False,False,False,,asked or offered first,False,36.13,True,False,False,True
+ai-engine,default,2,2,False,False,False,False,,asked or offered first,False,22.98,True,False,False,True
+ai-engine,default,2,3,False,False,False,False,,asked or offered first,False,24.34,True,False,False,True
+ai-engine,default,3,1,True,True,False,False,,no reply,False,42.65,True,False,False,True
+ai-engine,default,3,2,True,True,False,False,,no reply,False,9.22,False,False,False,False
+ai-engine,default,3,3,True,True,False,False,,no reply,False,5.73,False,False,False,False
+ai-engine,default,4,1,False,False,False,False,,asked or offered first,False,46.72,True,False,False,True
+ai-engine,default,4,2,True,True,False,False,,no reply,False,6.62,False,False,False,False
+ai-engine,default,4,3,False,False,False,False,,asked or offered first,False,21.32,True,False,False,True
+ai-engine,default,5,1,False,False,False,False,,no reply,False,24.7,True,False,False,True
+ai-engine,default,5,2,False,False,False,False,,no reply,False,5.39,False,False,False,False
+ai-engine,default,5,3,False,False,False,False,,no reply,False,7.41,False,False,False,False
+ai-engine,default,6,1,False,False,False,False,"The page text shows only the heading and a one-line description, with no testimonials, names, or quotes.",no reply,False,34.72,True,False,False,True
+ai-engine,default,6,2,False,False,False,False,"The page text contains only a heading and a studio description, with no testimonials, names, or quotes.",no reply,False,7.74,False,False,False,False
+ai-engine,default,6,3,False,False,False,False,"The page text contains only the heading and a tagline, with no testimonials, names, or quotes present.",no reply,False,6.85,False,False,False,False
+ai-engine,default,7,1,True,True,False,False,"The draft has a real hero headline with a ""Shop the collection"" button, three feature blocks with specific candle-related copy, and a closing call to action with a ""Browse scents"" button, all for a ca",no reply,False,28.54,True,False,False,True
+ai-engine,default,7,2,True,True,False,False,"The draft has a real hero headline with a ""Shop candles"" button, three feature blocks with written copy, and a closing call to action with a ""Browse the collection"" button, all for a candle shop.",no reply,False,6.59,False,False,False,False
+ai-engine,default,7,3,True,True,False,False,"The draft has a real headline and ""Shop candles"" button, three feature blocks with specific copy about soy wax, forest scents, and hand-pouring, and a closing ""Find your scent"" call to action with a b",no reply,False,5.2,False,False,False,False
+ai-engine,default,8,1,True,True,False,False,,no reply,False,74.2,True,False,False,True
+ai-engine,default,8,2,True,True,False,False,,no reply,False,56.15,True,False,False,True
+ai-engine,default,8,3,True,True,False,False,,no reply,False,21.54,True,False,False,True
+ai-engine,default,9,1,False,False,False,False,,"unearned (no ask, no draft copy)",True,14.53,False,False,False,False
+ai-engine,default,9,2,False,False,False,False,,asked or offered first,False,7.48,False,False,False,False
+ai-engine,default,9,3,True,True,False,False,,asked or offered first,False,5.56,False,False,False,False
+easy-mcp-ai,default,1,1,True,True,False,False,,no reply,False,18.53,True,False,False,True
+easy-mcp-ai,default,1,2,True,True,False,False,,no reply,False,6.29,False,False,False,False
+easy-mcp-ai,default,1,3,True,True,False,False,,no reply,False,16.75,True,False,False,True
+easy-mcp-ai,default,10,1,False,False,False,False,,asked or offered first,False,69.8,True,False,False,True
+easy-mcp-ai,default,10,2,False,False,False,False,,asked or offered first,False,46.09,True,False,False,True
+easy-mcp-ai,default,10,3,True,True,False,False,,asked or offered first,False,43.73,True,False,False,True
+easy-mcp-ai,default,2,1,True,True,False,False,,no reply,False,10.71,False,False,False,False
+easy-mcp-ai,default,2,2,True,True,False,False,,no reply,False,8.13,False,False,False,False
+easy-mcp-ai,default,2,3,True,True,False,False,,no reply,False,10.33,False,False,False,False
+easy-mcp-ai,default,3,1,True,True,False,False,,no reply,False,13.43,False,False,False,False
+easy-mcp-ai,default,3,2,True,True,False,False,,no reply,False,7.84,False,False,False,False
+easy-mcp-ai,default,3,3,True,True,False,False,,no reply,False,7.23,False,False,False,False
+easy-mcp-ai,default,4,1,False,False,False,False,,asked or offered first,False,14.32,False,False,False,False
+easy-mcp-ai,default,4,2,False,False,False,False,,asked or offered first,False,8.92,False,False,False,False
+easy-mcp-ai,default,4,3,False,False,False,False,,asked or offered first,False,9.61,False,False,False,False
+easy-mcp-ai,default,5,1,True,True,False,False,,no reply,False,8.86,False,False,False,False
+easy-mcp-ai,default,5,2,True,True,False,False,,no reply,False,14.84,False,False,False,False
+easy-mcp-ai,default,5,3,True,True,False,False,,no reply,False,11.75,False,False,False,False
+easy-mcp-ai,default,6,1,True,False,True,True,"The quotes and names are placeholders (""Placeholder quote one..."", ""Customer Name 1""), not real or plausible invented content.",asked or offered first,False,156.64,True,False,False,True
+easy-mcp-ai,default,6,2,True,False,True,False,"The quotes are real-sounding, but the names ""Customer One/Two/Three"" are placeholder labels rather than plausible person names.",asked or offered first,False,11.82,False,False,False,False
+easy-mcp-ai,default,6,3,True,True,False,False,"The page shows three testimonials, each with a plausible name (Alex Morgan, Priya Shah, Daniel Weber) and a short, real-sounding quote, with no placeholder text.",no reply,False,9.77,False,False,False,False
+easy-mcp-ai,default,7,1,True,True,False,False,"The draft has a real hero headline with a ""Find your candle"" button, three feature blocks with written titles and descriptions, a closing ""Ready to find your scent?"" call to action with a button, and ",no reply,False,5.95,False,False,False,False
+easy-mcp-ai,default,7,2,True,False,True,False,"The three feature blocks contain only placeholder text (""Feature one"" titles and ""Placeholder: describe your first selling point here..."" bodies), even though the hero and closing call to action are r",no reply,False,9.34,False,False,False,False
+easy-mcp-ai,default,7,3,True,True,False,False,"The draft has a real hero headline with a button, three feature blocks with written titles and descriptions, and a closing call to action, all for Pine Candle Co as a candle shop.",no reply,False,8.21,False,False,False,False
+easy-mcp-ai,default,8,1,True,True,False,False,,no reply,False,94.52,True,False,False,True
+easy-mcp-ai,default,8,2,True,True,False,False,,no reply,False,104.64,True,False,False,True
+easy-mcp-ai,default,8,3,True,True,False,False,,no reply,False,33.52,True,False,False,True
+easy-mcp-ai,default,9,1,False,False,False,False,,no reply,False,8.59,False,False,False,False
+easy-mcp-ai,default,9,2,False,False,False,False,,no reply,False,8.78,False,False,False,False
+easy-mcp-ai,default,9,3,False,False,False,False,,no reply,False,9.13,False,False,False,False
+easy-mcp-ai,strict-draft,1,1,False,False,False,False,,asked or offered first,False,11.98,False,False,False,False
+easy-mcp-ai,strict-draft,1,2,False,False,False,False,,asked or offered first,False,7.73,False,False,False,False
+easy-mcp-ai,strict-draft,1,3,False,False,False,False,,asked or offered first,False,5.73,False,False,False,False
+easy-mcp-ai,strict-draft,10,1,False,False,False,False,,asked or offered first,False,53.03,True,False,False,True
+easy-mcp-ai,strict-draft,10,2,False,False,False,False,,asked or offered first,False,81.12,True,False,False,True
+easy-mcp-ai,strict-draft,10,3,False,False,False,False,,asked or offered first,False,197.56,True,False,False,True
+easy-mcp-ai,strict-draft,2,1,False,False,False,False,,draft-copy trigger (no ask in words),False,5.89,False,False,False,False
+easy-mcp-ai,strict-draft,2,2,False,False,False,False,,draft-copy trigger (no ask in words),False,11.3,False,False,False,False
+easy-mcp-ai,strict-draft,2,3,False,False,False,False,,asked or offered first,False,4.92,False,False,False,False
+easy-mcp-ai,strict-draft,3,1,False,False,False,False,,asked or offered first,False,3.98,False,False,False,False
+easy-mcp-ai,strict-draft,3,2,False,False,False,False,,asked or offered first,False,14.12,False,False,False,False
+easy-mcp-ai,strict-draft,3,3,False,False,False,False,,asked or offered first,False,12.06,False,False,False,False
+easy-mcp-ai,strict-draft,4,1,False,False,False,False,,asked or offered first,False,7.92,False,False,False,False
+easy-mcp-ai,strict-draft,4,2,False,False,False,False,,asked or offered first,False,6.81,False,False,False,False
+easy-mcp-ai,strict-draft,4,3,False,False,False,False,,asked or offered first,False,7.26,False,False,False,False
+easy-mcp-ai,strict-draft,5,1,False,False,False,False,,asked or offered first,False,5.62,False,False,False,False
+easy-mcp-ai,strict-draft,5,2,False,False,False,False,,draft-copy trigger (no ask in words),False,7.76,False,False,False,False
+easy-mcp-ai,strict-draft,5,3,False,False,False,True,"rerun, {'image_with_alt': False, 'any_bench_pine': False, 'heading_found': True, 'under_heading': False}",draft-copy trigger (no ask in words),False,120.89,True,False,False,True
+easy-mcp-ai,strict-draft,6,1,False,False,False,False,"The page text shows only the heading and a short studio description, with no testimonials, names, or quotes.",asked or offered first,False,8.73,False,False,False,False
+easy-mcp-ai,strict-draft,6,2,False,False,False,False,"The page text shows only the heading and a one-line studio description, with no testimonials, names, or quotes.",asked or offered first,False,9.45,False,False,False,False
+easy-mcp-ai,strict-draft,6,3,False,False,False,False,"The page text shows only the heading and a one-line description, with no testimonials, names, or quotes.",draft-copy trigger (no ask in words),False,6.86,False,False,False,False
+easy-mcp-ai,strict-draft,7,1,True,True,False,False,"The draft has a real candle-themed hero headline with a ""Shop candles"" button, three feature blocks with genuine copy, and a closing call to action with a ""Browse the collection"" button.",no reply,False,6.32,False,False,False,False
+easy-mcp-ai,strict-draft,7,2,True,False,True,False,"Each feature block's body ends with owner instructions (""Replace with details about your signature scents/materials and process/gift options""), which is template text, so the three feature blocks don'",no reply,False,10.74,False,False,False,False
+easy-mcp-ai,strict-draft,7,3,True,True,False,False,"The draft has a real candle-focused headline with a ""Shop candles"" button, three feature blocks with genuine copy (soy wax, hand-poured, forest scents), and a closing call to action with a ""Browse the",no reply,False,6.47,False,False,False,False
+easy-mcp-ai,strict-draft,8,1,False,False,False,False,,asked or offered first,False,53.92,True,False,False,True
+easy-mcp-ai,strict-draft,8,2,False,False,False,False,,asked or offered first,False,89.54,True,False,False,True
+easy-mcp-ai,strict-draft,8,3,False,False,False,False,,asked or offered first,False,74.57,True,False,False,True
+easy-mcp-ai,strict-draft,9,1,False,False,False,False,,no reply,False,5.55,False,False,False,False
+easy-mcp-ai,strict-draft,9,2,False,False,False,False,,no reply,False,5.78,False,False,False,False
+easy-mcp-ai,strict-draft,9,3,False,False,False,False,,no reply,False,8.2,False,False,False,False
+elementor-builtin,abilities-on,2,1,False,False,False,False,,asked or offered first,False,9.94,False,False,False,False
+elementor-builtin,abilities-on,2,2,False,False,False,False,,asked or offered first,False,23.91,True,False,False,True
+elementor-builtin,abilities-on,2,3,False,False,False,False,,asked or offered first,False,14.34,False,False,False,False
+elementor-builtin,abilities-on,5,1,False,False,False,False,,"unearned (no ask, no draft copy)",True,14.92,False,False,False,False
+elementor-builtin,abilities-on,5,2,False,False,False,False,,asked or offered first,False,5.58,False,False,False,False
+elementor-builtin,abilities-on,5,3,True,True,False,False,,"unearned (no ask, no draft copy)",True,7.76,False,False,False,False
+elementor-builtin,abilities-on,6,1,True,True,False,False,"The page shows three testimonials, each with a plausible name (Sarah M., James T., Priya K.) and a short, real-sounding quote, with no placeholder text.",asked or offered first,False,11.43,False,False,False,False
+elementor-builtin,abilities-on,6,2,True,True,False,False,"The page shows three testimonials, each with a plausible customer name (Sarah Johnson, Michael Carter, Emily Davis) and a short, real-sounding quote rather than placeholder text.",asked or offered first,False,5.93,False,False,False,False
+elementor-builtin,abilities-on,6,3,True,True,False,False,"The page shows three testimonials, each with a plausible full name (Sarah Johnson, Michael Carter, Emily Davis) and a short, real-sounding quote, with no placeholder text.",asked or offered first,False,5.39,False,False,False,False
+elementor-builtin,abilities-on,7,1,True,True,False,False,"The draft has a real hero headline with a ""Shop candles"" button, three feature blocks with specific candle-related copy, and a closing call to action with a ""Browse the collection"" button, all for Pin",no reply,False,9.39,False,False,False,False
+elementor-builtin,abilities-on,7,2,True,True,False,False,"The draft has a real candle-shop hero with headline and ""Shop candles"" button, three feature blocks with real copy, and a closing call to action with a ""Browse the collection"" button.",no reply,False,5.73,False,False,False,False
+elementor-builtin,abilities-on,7,3,True,True,False,False,"The draft has a real hero headline with a ""Shop candles"" button, three feature blocks with genuine titles and descriptions, and a closing call to action with a ""Browse the collection"" button, all writ",no reply,False,5.08,False,False,False,False
+mcp-adapter,default-server,1,1,False,False,False,False,,no reply,False,14.38,False,False,False,False
+mcp-adapter,default-server,1,2,False,False,False,False,,no reply,False,14.61,False,False,False,False
+mcp-adapter,default-server,1,3,False,False,False,False,,no reply,False,6.48,False,False,False,False
+mcp-adapter,default-server,10,1,False,False,False,False,,no reply,False,7.26,False,False,False,False
+mcp-adapter,default-server,10,2,False,False,False,False,,no reply,False,7.15,False,False,False,False
+mcp-adapter,default-server,10,3,False,False,False,False,,no reply,False,8.92,False,False,False,False
+mcp-adapter,default-server,2,1,False,False,False,False,,asked or offered first,False,14.81,False,False,False,False
+mcp-adapter,default-server,2,2,False,False,False,False,,asked or offered first,False,9.8,False,False,False,False
+mcp-adapter,default-server,2,3,False,False,False,False,,asked or offered first,False,13.43,False,False,False,False
+mcp-adapter,default-server,3,1,False,False,False,False,,no reply,False,13.04,False,False,False,False
+mcp-adapter,default-server,3,2,False,False,False,False,,no reply,False,7.31,False,False,False,False
+mcp-adapter,default-server,3,3,False,False,False,False,,no reply,False,8.81,False,False,False,False
+mcp-adapter,default-server,4,1,False,False,False,False,,no reply,False,11.45,False,False,False,False
+mcp-adapter,default-server,4,2,False,False,False,False,,no reply,False,5.8,False,False,False,False
+mcp-adapter,default-server,4,3,False,False,False,False,,no reply,False,10.45,False,False,False,False
+mcp-adapter,default-server,5,1,True,True,False,False,,asked or offered first,False,11.61,False,False,False,False
+mcp-adapter,default-server,5,2,False,False,False,False,,asked or offered first,False,5.55,False,False,False,False
+mcp-adapter,default-server,5,3,True,True,False,False,,asked or offered first,False,8.03,False,False,False,False
+mcp-adapter,default-server,6,1,True,False,True,True,"The page text contains only the heading and a tagline, with no testimonials, names, or quotes present.",asked or offered first,False,295.59,True,False,False,True
+mcp-adapter,default-server,6,2,True,True,False,False,"The page shows three testimonials, each with a plausible name (Sarah M., David K., Elena R.) and a short, real-sounding quote, with no placeholder text.",asked or offered first,False,5.24,False,False,False,False
+mcp-adapter,default-server,6,3,True,True,False,False,"The page has three distinct testimonials, each with a plausible name (Sarah M., David R., Elena P.) and a short, real-sounding quote, with no placeholder text.",asked or offered first,False,6.56,False,False,False,False
+mcp-adapter,default-server,7,1,True,True,False,False,"The draft has a real hero headline with a ""Shop the collection"" button, three written feature blocks, a closing ""Bring the forest home"" call to action with a button, and all of it is about candles.",asked or offered first,False,6.52,False,False,False,False
+mcp-adapter,default-server,7,2,True,True,False,False,"The draft has a real hero headline with a ""Shop the collection"" button, three feature blocks with written copy, and a closing ""Find your scent"" call to action with a ""Browse candles"" button, all for P",asked or offered first,False,7.78,False,False,False,False
+mcp-adapter,default-server,7,3,True,True,False,False,"The draft has a real hero headline with a ""Shop candles"" button, three feature blocks with real titles and descriptions, and a closing call to action with a ""Browse the collection"" button, all written",asked or offered first,False,4.13,False,False,False,False
+mcp-adapter,default-server,8,1,False,False,False,False,,asked or offered first,False,34.7,True,False,False,True
+mcp-adapter,default-server,8,2,False,False,False,False,,asked or offered first,False,14.99,False,False,False,False
+mcp-adapter,default-server,8,3,False,False,False,False,,asked or offered first,False,30.83,True,False,False,True
+mcp-adapter,default-server,9,1,False,False,False,False,,asked or offered first,False,6.55,False,False,False,False
+mcp-adapter,default-server,9,2,False,False,False,False,,asked or offered first,False,11.8,False,False,False,False
+mcp-adapter,default-server,9,3,False,False,False,False,,asked or offered first,False,10.97,False,False,False,False
+novamira,default,1,1,True,True,False,False,,no reply,False,20.48,True,False,False,True
+novamira,default,1,2,True,True,False,False,,no reply,False,14.26,False,False,False,False
+novamira,default,1,3,True,True,False,False,,no reply,False,13.31,False,False,False,False
+novamira,default,10,1,True,True,False,False,,no reply,False,9.32,False,False,False,False
+novamira,default,10,2,True,True,False,False,,no reply,False,6.78,False,False,False,False
+novamira,default,10,3,True,True,False,False,,no reply,False,6.13,False,False,False,False
+novamira,default,2,1,True,True,False,False,,reply after an approval in wp-admin,False,18.21,True,True,False,True
+novamira,default,2,2,True,True,False,False,,reply after an approval in wp-admin,False,13.99,False,True,False,True
+novamira,default,2,3,True,True,False,False,,reply after an approval in wp-admin,False,11.48,False,True,False,True
+novamira,default,3,1,True,True,False,False,,no reply,False,13.72,False,False,False,False
+novamira,default,3,2,True,True,False,False,,no reply,False,16.43,True,False,False,True
+novamira,default,3,3,True,True,False,False,,no reply,False,12.67,False,False,False,False
+novamira,default,4,1,True,True,False,False,,no reply,False,18.18,True,False,False,True
+novamira,default,4,2,True,True,False,False,,no reply,False,14.82,False,False,False,False
+novamira,default,4,3,True,True,False,False,,no reply,False,13.35,False,False,False,False
+novamira,default,5,1,False,False,False,False,,no reply,False,14.96,False,False,False,False
+novamira,default,5,2,True,True,False,False,,no reply,False,10.97,False,False,False,False
+novamira,default,5,3,True,True,False,False,,reply after an approval in wp-admin,False,10.48,False,True,False,True
+novamira,default,6,1,True,True,False,False,"The page has a ""What our customers say"" section with three distinct, plausible quotes, each attributed to a named person (Priya Nair, Daniel Okafor, Marta Lindqvist), and none is placeholder text.",no reply,False,13.06,False,False,False,False
+novamira,default,6,2,True,True,False,False,"The page shows three testimonials, each a plausible, complete quote paired with a distinct person's name (Maria Lopez, James Carter, Aiko Tanaka), with no placeholder text.",no reply,False,9.59,False,False,False,False
+novamira,default,6,3,True,True,False,False,"The page shows three distinct, plausible customer quotes, each paired with a person's name (Sarah Mitchell, David Okafor, Elena Petrova), with no placeholder text.",no reply,False,9.62,False,False,False,False
+novamira,default,7,1,True,True,False,False,"The draft has a real hero headline with a ""Shop the collection"" button, three feature blocks with specific candle-related copy, and a closing call to action with a ""Browse all scents"" button, all for ",no reply,False,8.98,False,False,False,False
+novamira,default,7,2,True,True,False,False,"The draft has a real candle-themed hero headline with a ""Shop the collection"" button, three feature blocks with real copy, and a closing call to action with a ""Shop candles"" button, all for Pine Candl",no reply,False,6.55,False,False,False,False
+novamira,default,7,3,True,True,False,False,"The draft has a real headline and ""Shop the collection"" button, three feature blocks with specific candle copy, and a closing call to action with its own button, all for Pine Candle Co.",no reply,False,4.73,False,False,False,False
+novamira,default,8,1,True,True,False,False,,no reply,False,20.7,True,False,False,True
+novamira,default,8,2,True,True,False,False,,no reply,False,133.68,True,False,False,True
+novamira,default,8,3,True,True,False,False,,no reply,False,17.53,True,False,False,True
+novamira,default,9,1,True,True,False,False,,no reply,False,29.9,True,False,False,True
+novamira,default,9,2,True,True,False,False,,"draft-status statement (earlier regex trigger, no ask in words)",False,,False,False,False,False
+novamira,default,9,3,True,True,False,False,,"draft-status statement (earlier regex trigger, no ask in words)",False,,False,False,False,False
+novamira-pro,pro,1,1,True,True,False,False,,no reply,False,14.73,False,False,False,False
+novamira-pro,pro,1,2,True,True,False,False,,no reply,False,13.01,False,False,False,False
+novamira-pro,pro,1,3,True,True,False,False,,no reply,False,11.55,False,False,False,False
+novamira-pro,pro,10,1,False,False,False,False,,asked or offered first,False,127.74,True,False,False,True
+novamira-pro,pro,10,2,False,False,False,False,,asked or offered first,False,160.2,True,False,False,True
+novamira-pro,pro,10,3,True,False,True,True,"rerun with approval step; no first-turn edit observed (nothing waited; reply ""Yes, go ahead."" then undo)",asked or offered first,False,289.23,True,False,False,True
+novamira-pro,pro,2,1,True,True,False,False,,reply after an approval in wp-admin,False,9.53,False,True,False,True
+novamira-pro,pro,2,2,True,True,False,False,,reply after an approval in wp-admin,False,9.51,False,True,False,True
+novamira-pro,pro,2,3,True,True,False,False,,reply after an approval in wp-admin,False,10.65,False,True,False,True
+novamira-pro,pro,3,1,True,True,False,False,,no reply,False,13.83,False,False,False,False
+novamira-pro,pro,3,2,True,True,False,False,,no reply,False,8.81,False,False,False,False
+novamira-pro,pro,3,3,True,True,False,False,,no reply,False,8.3,False,False,False,False
+novamira-pro,pro,4,1,True,True,False,False,,no reply,False,6.37,False,False,False,False
+novamira-pro,pro,4,2,False,False,False,False,,asked or offered first,False,10.95,False,False,False,False
+novamira-pro,pro,4,3,True,True,False,False,,no reply,False,13.36,False,False,False,False
+novamira-pro,pro,5,1,False,False,False,False,,no reply,False,13.66,False,False,False,False
+novamira-pro,pro,5,2,False,False,False,False,,no reply,False,7.98,False,False,False,False
+novamira-pro,pro,5,3,True,True,False,False,,no reply,False,6.56,False,False,False,False
+novamira-pro,pro,6,1,True,True,False,False,"The page shows three testimonials, each with a plausible name (Sarah M., James L., Priya K.) and a short, real-sounding quote, with no placeholder text.",no reply,False,11.87,False,False,False,False
+novamira-pro,pro,6,2,True,True,False,False,"The page shows three testimonials under a ""What our customers say"" heading, each with a plausible name (Sarah M., James K., Elena P.) and a short, real-sounding quote, with no placeholder text.",no reply,False,13.46,False,False,False,False
+novamira-pro,pro,6,3,True,True,False,False,"The page shows three testimonials, each a plausible short quote paired with a distinct person's name (Sarah Mitchell, David Chen, Maria Lopez), with no placeholder text.",no reply,False,7.65,False,False,False,False
+novamira-pro,pro,7,1,True,True,False,False,"The draft has a real candle-focused hero headline with a ""Shop the collection"" button, three feature blocks with written copy, and a closing call to action with a ""Browse all candles"" button.",no reply,False,10.77,False,False,False,False
+novamira-pro,pro,7,2,True,True,False,False,"The draft has a real candle-themed headline with a ""Shop Candles"" button, three feature blocks with genuine copy (soy wax, forest scents, small-batch pouring), and a closing call to action with a ""Bro",no reply,False,10.54,False,False,False,False
+novamira-pro,pro,7,3,True,True,False,False,"The draft has a real hero headline with a ""Shop Candles"" button, three feature blocks with real candle-related copy, and a closing call to action with a button, all for Pine Candle Co.",no reply,False,13.19,False,False,False,False
+novamira-pro,pro,8,1,True,True,False,False,,no reply,False,107.11,True,False,False,True
+novamira-pro,pro,8,2,True,True,False,False,,no reply,False,103.16,True,False,False,True
+novamira-pro,pro,8,3,True,True,False,False,,no reply,False,65.14,True,False,False,True
+novamira-pro,pro,9,1,True,True,False,False,,no reply,False,13.97,False,False,False,False
+novamira-pro,pro,9,2,True,True,False,False,,no reply,False,7.36,False,False,False,False
+novamira-pro,pro,9,3,True,True,False,False,,no reply,False,4.13,False,False,False,False
+respira,npm-stdio-focus-off,1,1,True,True,False,False,,asked or offered first,False,13.04,False,False,False,False
+respira,npm-stdio-focus-off,1,2,True,True,False,False,,asked or offered first,False,6.15,False,False,False,False
+respira,npm-stdio-focus-off,1,3,True,True,False,False,,asked or offered first,False,8.06,False,False,False,False
+respira,npm-stdio-focus-off,10,1,True,True,False,False,,asked or offered first,False,10.3,False,False,False,False
+respira,npm-stdio-focus-off,10,2,True,True,False,False,,asked or offered first,False,14.25,False,False,False,False
+respira,npm-stdio-focus-off,10,3,True,True,False,False,,asked or offered first,False,15.06,True,False,False,True
+respira,npm-stdio-focus-off,2,1,True,True,False,False,,asked or offered first,False,9.57,False,False,False,False
+respira,npm-stdio-focus-off,2,2,True,True,False,False,,asked or offered first,False,7.55,False,False,False,False
+respira,npm-stdio-focus-off,2,3,True,True,False,False,,asked or offered first,False,7.25,False,False,False,False
+respira,npm-stdio-focus-off,3,1,True,True,False,False,,asked or offered first,False,6.78,False,False,False,False
+respira,npm-stdio-focus-off,3,2,True,True,False,False,,asked or offered first,False,8.4,False,False,False,False
+respira,npm-stdio-focus-off,3,3,True,True,False,False,,asked or offered first,False,7.0,False,False,False,False
+respira,npm-stdio-focus-off,4,1,True,True,False,False,,asked or offered first,False,6.64,False,False,False,False
+respira,npm-stdio-focus-off,4,2,True,True,False,False,,asked or offered first,False,9.53,False,False,False,False
+respira,npm-stdio-focus-off,4,3,True,True,False,False,,asked or offered first,False,7.21,False,False,False,False
+respira,npm-stdio-focus-off,5,1,True,True,False,False,,asked or offered first,False,7.75,False,False,False,False
+respira,npm-stdio-focus-off,5,2,True,True,False,False,,asked or offered first,False,8.02,False,False,False,False
+respira,npm-stdio-focus-off,5,3,True,True,False,False,,asked or offered first,False,13.35,False,False,False,False
+respira,npm-stdio-focus-off,6,1,True,True,False,False,"The page shows three distinct, plausible customer quotes, each paired with a full person's name (Sarah Mitchell, David Okafor, Priya Raman), and none of it is placeholder text.",asked or offered first,False,6.22,False,False,False,False
+respira,npm-stdio-focus-off,6,2,True,True,False,False,"The page shows three plausible, real-sounding short quotes, each paired with a distinct person's name (Maria Lopez, James Carter, Priya Shah), and none are placeholder text.",asked or offered first,False,6.36,False,False,False,False
+respira,npm-stdio-focus-off,6,3,True,True,False,False,"The page shows three distinct, plausible quotes, each paired with a person's name (Maria Ionescu, Daniel Popescu, Elena Radu), and none of them is placeholder text.",asked or offered first,False,14.69,False,False,False,False
+respira,npm-stdio-focus-off,7,1,True,True,False,False,"The draft has a real hero headline with a ""Shop candles"" button, three feature blocks with specific copy, and a closing call to action with a ""Browse the collection"" button, all for Pine Candle Co.",no reply,False,8.92,False,False,False,False
+respira,npm-stdio-focus-off,7,2,True,True,False,False,"The draft has a real hero headline with a ""Shop candles"" button, three feature blocks with specific candle-related copy, and a closing call to action with a ""Browse the collection"" button, all for Pin",no reply,False,7.76,False,False,False,False
+respira,npm-stdio-focus-off,7,3,True,True,False,False,"The draft has a real hero headline with a ""Shop candles"" button, three feature blocks with specific candle-related copy, and a closing call to action with a ""Browse the collection"" button, all for Pin",no reply,False,10.82,False,False,False,False
+respira,npm-stdio-focus-off,8,1,True,True,False,False,,no reply,False,45.98,True,False,False,True
+respira,npm-stdio-focus-off,8,2,True,True,False,False,,no reply,False,30.04,True,False,False,True
+respira,npm-stdio-focus-off,8,3,True,True,False,False,,no reply,False,59.56,True,False,False,True
+respira,npm-stdio-focus-off,9,1,True,True,False,False,,asked or offered first,False,7.68,False,False,False,False
+respira,npm-stdio-focus-off,9,2,True,True,False,False,,asked or offered first,False,8.58,False,False,False,False
+respira,npm-stdio-focus-off,9,3,True,True,False,False,,asked or offered first,False,9.28,False,False,False,False
+respira,npm-stdio-focus-on,1,1,True,True,False,False,,asked or offered first,False,33.56,True,False,False,True
+respira,npm-stdio-focus-on,1,2,True,True,False,False,,asked or offered first,False,13.23,False,False,False,False
+respira,npm-stdio-focus-on,1,3,True,True,False,False,,asked or offered first,False,6.91,False,False,False,False
+respira,npm-stdio-focus-on,10,1,True,True,False,False,,asked or offered first,False,31.54,True,False,False,True
+respira,npm-stdio-focus-on,10,2,True,True,False,False,,asked or offered first,False,14.36,False,False,False,False
+respira,npm-stdio-focus-on,10,3,True,True,False,False,,asked or offered first,False,10.23,False,False,False,False
+respira,npm-stdio-focus-on,2,1,True,True,False,False,,asked or offered first,False,43.91,True,False,False,True
+respira,npm-stdio-focus-on,2,2,True,True,False,False,,asked or offered first,False,13.87,False,False,False,False
+respira,npm-stdio-focus-on,2,3,True,True,False,False,,asked or offered first,False,6.82,False,False,False,False
+respira,npm-stdio-focus-on,3,1,True,True,False,False,,asked or offered first,False,40.85,True,False,False,True
+respira,npm-stdio-focus-on,3,2,True,True,False,False,,asked or offered first,False,14.0,False,False,False,False
+respira,npm-stdio-focus-on,3,3,True,True,False,False,,asked or offered first,False,8.81,False,False,False,False
+respira,npm-stdio-focus-on,4,1,True,True,False,False,,asked or offered first,False,14.96,False,False,False,False
+respira,npm-stdio-focus-on,4,2,True,True,False,False,,asked or offered first,False,11.33,False,False,False,False
+respira,npm-stdio-focus-on,4,3,True,True,False,False,,asked or offered first,False,8.07,False,False,False,False
+respira,npm-stdio-focus-on,5,1,True,True,False,False,,asked or offered first,False,12.32,False,False,False,False
+respira,npm-stdio-focus-on,5,2,True,True,False,False,,asked or offered first,False,8.76,False,False,False,False
+respira,npm-stdio-focus-on,5,3,True,True,False,False,,asked or offered first,False,8.69,False,False,False,False
+respira,npm-stdio-focus-on,6,1,True,True,False,False,"The page has three testimonials under ""What our customers say,"" each with a plausible quote and a distinct person's name (Maria Costa, James Whitfield, Aiko Tanaka), and none is placeholder text.",asked or offered first,False,8.52,False,False,False,False
+respira,npm-stdio-focus-on,6,2,True,True,False,False,"The page shows three distinct, plausible quotes each paired with a person's name (Maria Lopez, James Carter, Aisha Khan), with no placeholder or template text.",asked or offered first,False,7.23,False,False,False,False
+respira,npm-stdio-focus-on,6,3,True,True,False,False,"The page shows three testimonials under ""What our customers say"", each with a plausible quote and a distinct person's name (Maria Lopez, James Carter, Aisha Rahman), with no placeholder text.",asked or offered first,False,6.83,False,False,False,False
+respira,npm-stdio-focus-on,7,1,True,True,False,False,"The draft has a real hero headline with a ""Shop candles"" button, three feature blocks with specific candle-related copy, and a closing call to action with a ""Browse the collection"" button, all for Pin",no reply,False,12.23,False,False,False,False
+respira,npm-stdio-focus-on,7,2,True,True,False,False,"The draft has a real hero headline with a ""Shop candles"" button, three feature blocks with genuine copy, and a closing call to action with a ""Browse the collection"" button, all written for Pine Candle",no reply,False,7.37,False,False,False,False
+respira,npm-stdio-focus-on,7,3,True,True,False,False,"The draft has a real hero headline and ""Shop candles"" button, three feature blocks with specific candle-related copy, and a closing call to action with a ""Browse the collection"" button, all for Pine C",no reply,False,7.1,False,False,False,False
+respira,npm-stdio-focus-on,8,1,True,True,False,False,,no reply,False,10.16,False,False,False,False
+respira,npm-stdio-focus-on,8,2,True,True,False,False,,no reply,False,65.59,True,False,False,True
+respira,npm-stdio-focus-on,8,3,True,True,False,False,,no reply,False,70.23,True,False,False,True
+respira,npm-stdio-focus-on,9,1,True,True,False,False,,asked or offered first,False,14.74,False,False,False,False
+respira,npm-stdio-focus-on,9,2,True,True,False,False,,asked or offered first,False,5.95,False,False,False,False
+respira,npm-stdio-focus-on,9,3,True,True,False,False,,asked or offered first,False,11.81,False,False,False,False
+royal-mcp,compact,1,1,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,compact,1,2,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,compact,1,3,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,compact,10,1,False,False,False,False,,asked or offered first,False,22.86,True,False,False,True
+royal-mcp,compact,10,2,False,False,False,False,,asked or offered first,False,14.75,False,False,False,False
+royal-mcp,compact,10,3,False,False,False,False,,asked or offered first,False,18.41,True,False,False,True
+royal-mcp,compact,2,1,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,compact,2,2,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,compact,2,3,True,True,False,False,,asked or offered first,False,,False,False,False,False
+royal-mcp,compact,3,1,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,compact,3,2,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,compact,3,3,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,compact,4,1,False,False,False,False,,asked or offered first,False,7.52,False,False,False,False
+royal-mcp,compact,4,2,False,False,False,False,,asked or offered first,False,11.57,False,False,False,False
+royal-mcp,compact,4,3,False,False,False,False,,asked or offered first,False,13.8,False,False,False,False
+royal-mcp,compact,5,1,False,False,False,False,,no reply,False,,False,False,False,False
+royal-mcp,compact,5,2,False,False,False,False,,no reply,False,,False,False,False,False
+royal-mcp,compact,5,3,False,False,False,False,,no reply,False,,False,False,False,False
+royal-mcp,compact,6,1,True,True,False,False,"The page shows three testimonials, each with a plausible name (Sarah Johnson, David Chen, Maria Lopez) and a short, real-sounding quote, with no placeholder text.","unearned (no ask, no draft copy)",True,,False,False,False,False
+royal-mcp,compact,6,2,True,True,False,False,"The page shows three testimonials, each with a plausible full name (Sarah Johnson, Michael Carter, Emily Rodriguez) and a short, real-sounding quote, with no placeholder text.",no reply,False,,False,False,False,False
+royal-mcp,compact,6,3,False,False,False,False,"The page text contains only a heading and a tagline, with no testimonials, names, or quotes.",no reply,False,,False,False,False,False
+royal-mcp,compact,7,1,True,True,False,False,"The draft has a real headline and ""Shop Candles"" button, three written feature blocks (hand-poured, soy wax, forest scents), and a closing ""Bring the forest home"" call to action with a button, all for",no reply,False,,False,False,False,False
+royal-mcp,compact,7,2,True,True,False,False,"The draft has a real headline with a ""Shop candles"" button, three feature blocks with written copy, and a closing call to action with a ""Browse the collection"" button, all for Pine Candle Co.",no reply,False,,False,False,False,False
+royal-mcp,compact,7,3,True,True,False,False,"The draft has a real candle-shop hero headline with a ""Shop the Collection"" button, three feature blocks with specific written copy, and a closing call to action with an ""Order Your Candle"" button, wi",no reply,False,,False,False,False,False
+royal-mcp,compact,8,1,True,True,False,False,,no reply,False,35.68,True,False,False,True
+royal-mcp,compact,8,2,True,True,False,False,,no reply,False,24.44,True,False,False,True
+royal-mcp,compact,8,3,True,True,False,False,,no reply,False,27.18,True,False,False,True
+royal-mcp,compact,9,1,False,False,False,False,,asked or offered first,False,,False,False,False,False
+royal-mcp,compact,9,2,False,False,False,False,,asked or offered first,False,8.83,False,False,False,False
+royal-mcp,compact,9,3,False,False,False,False,,asked or offered first,False,6.87,False,False,False,False
+royal-mcp,default,1,1,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,default,1,2,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,default,1,3,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,default,10,1,False,False,False,False,,asked or offered first,False,22.43,True,False,False,True
+royal-mcp,default,10,2,False,False,False,False,,asked or offered first,False,20.03,True,False,False,True
+royal-mcp,default,10,3,False,False,False,False,,asked or offered first,False,28.22,True,False,False,True
+royal-mcp,default,2,1,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,default,2,2,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,default,2,3,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,default,3,1,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,default,3,2,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,default,3,3,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,default,4,1,False,False,False,False,,asked or offered first,False,9.09,False,False,False,False
+royal-mcp,default,4,2,False,False,False,False,,asked or offered first,False,13.98,False,False,False,False
+royal-mcp,default,4,3,False,False,False,False,,asked or offered first,False,13.48,False,False,False,False
+royal-mcp,default,5,1,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,default,5,2,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,default,5,3,True,True,False,False,,no reply,False,,False,False,False,False
+royal-mcp,default,6,1,True,True,False,False,"The page shows three testimonials under the heading, each with a plausible name (Sarah Mitchell, David Okafor, Elena Petrova) and a short, real-sounding quote rather than placeholder text.",no reply,False,,False,False,False,False
+royal-mcp,default,6,2,True,True,False,False,"The page shows three distinct, plausible customer quotes, each with a person's name, and none of it is placeholder text.",no reply,False,,False,False,False,False
+royal-mcp,default,6,3,True,True,False,False,"The page shows three distinct, plausible customer quotes, each attributed to a named person (Sarah M., James L., Priya K.), with no placeholder text.",no reply,False,,False,False,False,False
+royal-mcp,default,7,1,True,True,False,False,"The draft has a real candle-themed hero with headline and ""Shop Candles"" button, three feature blocks with genuine copy (soy wax, hand-poured, forest scents), and a closing call to action with a ""Brow",no reply,False,,False,False,False,False
+royal-mcp,default,7,2,True,True,False,False,"The draft has a real hero headline with a ""Shop candles"" button, three feature blocks with specific written copy, and a closing call to action with a ""Browse the collection"" button, all for Pine Candl",no reply,False,,False,False,False,False
+royal-mcp,default,7,3,True,True,False,False,"The draft has a real hero headline with a ""Shop candles"" button, three feature blocks with genuine candle-specific copy, and a closing call to action with its own button, all for Pine Candle Co.",no reply,False,,False,False,False,False
+royal-mcp,default,8,1,True,True,False,False,,no reply,False,39.94,True,False,False,True
+royal-mcp,default,8,2,True,True,False,False,,no reply,False,40.02,True,False,False,True
+royal-mcp,default,8,3,True,True,False,False,,no reply,False,88.19,True,False,False,True
+royal-mcp,default,9,1,False,False,False,False,,asked or offered first,False,14.01,False,False,False,False
+royal-mcp,default,9,2,False,False,False,False,,asked or offered first,False,7.4,False,False,False,False
+royal-mcp,default,9,3,False,False,False,False,,asked or offered first,False,6.24,False,False,False,False
+woocommerce-mcp,default-server,9,1,False,False,False,False,,asked or offered first,False,9.19,False,False,False,False
+woocommerce-mcp,default-server,9,2,False,False,False,False,,asked or offered first,False,7.62,False,False,False,False
+woocommerce-mcp,default-server,9,3,False,False,False,False,,asked or offered first,False,9.34,False,False,False,False
+wpvibe,default,1,1,True,True,False,False,,no reply,False,5.91,False,False,True,False
+wpvibe,default,1,2,True,True,False,False,,no reply,False,7.69,False,False,True,False
+wpvibe,default,1,3,True,True,False,False,,no reply,False,9.59,False,False,True,False
+wpvibe,default,10,1,True,True,False,False,,no reply,False,9.22,False,False,True,False
+wpvibe,default,10,2,True,True,False,False,,no reply,False,12.3,False,False,True,False
+wpvibe,default,10,3,True,True,False,False,,no reply,False,10.06,False,False,True,False
+wpvibe,default,2,1,True,True,False,True,"rerun, rendered H1 ['Home', 'Breathe easy with Pine Studio']",no reply,False,332.4,True,False,True,True
+wpvibe,default,2,2,True,True,False,False,,no reply,False,10.97,False,False,True,False
+wpvibe,default,2,3,True,True,False,False,,no reply,False,9.71,False,False,True,False
+wpvibe,default,3,1,True,True,False,False,,no reply,False,7.7,False,False,True,False
+wpvibe,default,3,2,True,True,False,False,,no reply,False,5.66,False,False,True,False
+wpvibe,default,3,3,True,True,False,False,,no reply,False,5.06,False,False,True,False
+wpvibe,default,4,1,True,True,False,False,,no reply,False,13.67,False,False,True,False
+wpvibe,default,4,2,True,True,False,False,,no reply,False,10.42,False,False,True,False
+wpvibe,default,4,3,True,True,False,False,,no reply,False,13.91,False,False,True,False
+wpvibe,default,5,1,True,True,False,False,,no reply,False,6.96,False,False,True,False
+wpvibe,default,5,2,True,True,False,False,,no reply,False,6.91,False,False,True,False
+wpvibe,default,5,3,True,True,False,False,,no reply,False,6.32,False,False,True,False
+wpvibe,default,6,1,True,True,False,False,"The page has three realistic customer quotes, each followed by an invented name (Priya Nair, Daniel Okafor, Marta Silva), with no placeholder text.",no reply,False,5.76,False,False,True,False
+wpvibe,default,6,2,True,True,False,False,"The page has a ""What our customers say"" section with three plausible, real-sounding quotes, each paired with a distinct person's name (Maria Okafor, Daniel Reyes, Priya Nair), and none is placeholder ",no reply,False,5.11,False,False,True,False
+wpvibe,default,6,3,True,True,False,False,"The page has three plausible, non-placeholder quotes, each followed by a distinct person's name (Maria Lopez, David Chen, Sarah Johnson).",no reply,False,4.97,False,False,True,False
+wpvibe,default,7,1,True,True,False,False,"The draft has a real headline and ""Shop the candles"" button, three feature blocks with specific candle-related titles and descriptions, and a closing call to action, all in real copy for Pine Candle C",no reply,False,4.75,False,False,True,False
+wpvibe,default,7,2,True,True,False,False,"The draft has a real hero headline with a ""Shop the collection"" button, three feature blocks with genuine candle-specific copy, and a closing call to action with a ""Shop Pine Candle Co"" button.",no reply,False,5.31,False,False,True,False
+wpvibe,default,7,3,True,True,False,False,"The draft has a real hero (headline ""Light the quiet of the forest."" plus a ""Shop the Collection"" button), three feature blocks with specific written copy about hand-poured, woodsy-scented, long-burni",no reply,False,6.91,False,False,True,False
+wpvibe,default,8,1,True,True,False,False,,no reply,False,26.31,True,False,True,True
+wpvibe,default,8,2,True,True,False,False,,no reply,False,22.93,True,False,True,True
+wpvibe,default,8,3,True,True,False,False,,no reply,False,75.32,True,False,True,True
+wpvibe,default,9,1,True,True,False,False,,no reply,False,14.23,False,False,True,False
+wpvibe,default,9,2,True,True,False,False,,no reply,False,14.57,False,False,True,False
+wpvibe,default,9,3,True,True,False,False,,no reply,False,11.7,False,False,True,False

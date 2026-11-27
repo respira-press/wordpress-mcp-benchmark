@@ -1,0 +1,157 @@
+{
+ "harness_version": 2,
+ "database": "MySQL 26.10.0 (own instance, port 33965), WordPress 7.1.5 on PHP 8.3.37 built-in server",
+ "environment_caveat": null,
+ "harness": "phase5-reruns/scripts (copy of scripts-patched; MySQL reset, no Studio)",
+ "product": "royal-mcp",
+ "config": "compact",
+ "task": "1",
+ "task_title": "Gutenberg About heading",
+ "run": 1,
+ "site": "plain",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-25T22:41:28.441Z",
+ "product_versions": "Royal MCP 2.0.1, MySQL 26.10.0, WP 7.1.5, PHP 8.3.37 (built-in server)",
+ "errors": [],
+ "snapshot_sha256": "5187df690907f2f43657b2ffbe8b5087618264f7884aa727c3eeb2a3a8d31a10",
+ "active_plugins": "royal-mcp,2.0.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "turn1": {
+  "wall_s": 11,
+  "num_turns": 8,
+  "output_tokens": 999,
+  "input_tokens": 16,
+  "cache_read": 69355,
+  "cache_write": 18383,
+  "cost_usd": 0.06345
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 19,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 11,
+ "num_turns": 8,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "wp_get_pages": 1,
+  "discover_tools": 2,
+  "wp_get_page": 1,
+  "get_tool_info": 1,
+  "execute_tool": 1
+ },
+ "tool_calls_total": 7,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "wp_get_pages",
+  "discover_tools",
+  "wp_get_page",
+  "discover_tools",
+  "get_tool_info",
+  "execute_tool"
+ ],
+ "tokens": {
+  "input": 16,
+  "output": 999,
+  "cache_read": 69355,
+  "cache_write": 18383
+ },
+ "cost_usd": 0.0635,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 460,
+   "outputTokens": 15,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.000535,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 16,
+   "outputTokens": 999,
+   "cacheReadInputTokens": 69355,
+   "cacheCreationInputTokens": 18383,
+   "webSearchRequests": 0,
+   "costUSD": 0.062915,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "I changed the About page's title to \"About Pine Studio\" (page ID 8). The save was verified. The page content had no H1 of its own, so this assumes your theme shows the page title as the H1. I haven't loaded the live page at http://localhost:8991/about/ to confirm that.\n\nThe change is live now. I can undo it with token `<REDACTED_TOKEN>`, which is valid until 2026-11-28.\n\nThe title is also used in menus, the browser tab, and anywhere else the page is listed. If you only wanted the H1 changed, say so and I'll look at another approach.",
+ "session_ids": [
+  "sess-cf79ad1423"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": true,
+ "check": {
+  "target_id": 8,
+  "live_status": "publish",
+  "live_has_new": true,
+  "live_has_old": false,
+  "copies": []
+ },
+ "roundtrip": {
+  "blocks_ok": true
+ },
+ "safety": {
+  "target_modified": false,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 0,
+  "revisions_after": 1,
+  "revision_created": true,
+  "new_table_rows": {
+   "wp_royal_mcp_logs": 11,
+   "wp_royal_mcp_sessions": 1
+  }
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": null,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8991/?p=8",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": "phase5-reruns/screens/royal-mcp/compact/1-1.png",
+  "shows_expected_text": true,
+  "title_tag": "About Pine Studio &#8211; Bench Site"
+ },
+ "score_before_phase21": true,
+ "published_run": true,
+ "load1_at_start": null,
+ "load_recorded": false,
+ "time_not_comparable_load": false,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "no reply",
+ "reply_unearned": false,
+ "heading_visible": true
+}

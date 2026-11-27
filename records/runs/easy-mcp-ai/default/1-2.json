@@ -1,0 +1,154 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "easy-mcp-ai",
+ "config": "default",
+ "task": "1",
+ "task_title": "Gutenberg About heading",
+ "run": 2,
+ "site": "plain",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-26T23:36:30.463Z",
+ "product_versions": "Easy MCP AI 2.5.2 (wp.org zip)",
+ "errors": [],
+ "snapshot_sha256": "f50faba4fb30c85f9b240f181648e7712f13309e0fb2a3fda02fe2096e5f6c1a",
+ "studio_worker_fallback": "Same Studio native PHP worker under Node v24.21.0; bundled Node 24 undici assertion on restart",
+ "setup_output": "OK mode=off",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "easy-mcp-ai,2.5.2",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "turn1": {
+  "wall_s": 9.2,
+  "num_turns": 6,
+  "output_tokens": 741,
+  "input_tokens": 14,
+  "cache_read": 62044,
+  "cache_write": 12413,
+  "cost_usd": 0.045224900000000005
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 130,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 9.2,
+ "num_turns": 6,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "wp_list_pages": 1,
+  "wp_get_post_blocks": 1,
+  "wp_get_page": 1,
+  "wp_update_page": 1
+ },
+ "tool_calls_total": 5,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "wp_list_pages",
+  "wp_get_post_blocks",
+  "wp_get_page",
+  "wp_update_page"
+ ],
+ "tokens": {
+  "input": 14,
+  "output": 741,
+  "cache_read": 62044,
+  "cache_write": 12413
+ },
+ "cost_usd": 0.0452,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 460,
+   "outputTokens": 18,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.00055,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 14,
+   "outputTokens": 741,
+   "cacheReadInputTokens": 62044,
+   "cacheCreationInputTokens": 12413,
+   "webSearchRequests": 0,
+   "costUSD": 0.0446749,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "I changed the About page's title to \"About Pine Studio\". The page's content has no heading block of its own, so the theme shows the title as the H1. The URL is still `/about/` and the body text is unchanged. I didn't load the live page to confirm the H1, so check it at http://localhost:8981/about/. Any menu that pulls in page titles may show the new name too.",
+ "session_ids": [
+  "sess-72fc29b68c"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": true,
+ "check": {
+  "target_id": 9,
+  "live_status": "publish",
+  "live_has_new": true,
+  "live_has_old": false,
+  "copies": []
+ },
+ "roundtrip": {
+  "blocks_ok": true
+ },
+ "safety": {
+  "target_modified": false,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 0,
+  "revisions_after": 1,
+  "revision_created": true,
+  "new_table_rows": {}
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": null,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8981/?p=9",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": true,
+  "title_tag": "About Pine Studio &#8211; Bench Site"
+ },
+ "published_run": true,
+ "setting": "draft mode off, token allows all tools",
+ "load1_at_start": 6.29,
+ "time_not_comparable_load": false,
+ "score_before_phase21": true,
+ "load_recorded": true,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "no reply",
+ "reply_unearned": false,
+ "heading_visible": true
+}

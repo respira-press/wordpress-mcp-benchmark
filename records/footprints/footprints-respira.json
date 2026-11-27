@@ -1,0 +1,401 @@
+{
+ "product": "respira",
+ "results": [
+  {
+   "product": "respira",
+   "version": "plugin 9.3.25 (released zip) / npm @respira/wordpress-mcp-server 8.9.4 / woo add-on 4.1.10 (woo-addon rows only)",
+   "config": "npm-stdio-focus-off",
+   "site": "bricks",
+   "transport": "stdio",
+   "auth": "Respira API key (X-Respira-API-Key) via RESPIRA_API_KEY",
+   "tools": 309,
+   "bytes": {
+    "initialize": 50695,
+    "instructions": 49797,
+    "tools_list": 514875,
+    "total": 565570
+   },
+   "tokens": {
+    "estimate_4_55": 124301,
+    "o200k": 124399,
+    "legacy_claude_tokenizer_approx": 132606,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 183713,
+     "baseline": 9,
+     "difference": 183704
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-26T21:07:25.146Z",
+   "method": "measure-mcp.mjs (SDK 1.32.2); count_tokens model claude-sonnet-5-5",
+   "script": "scripts/measure-mcp.mjs --config scripts/respira-phase15.json",
+   "notes": "",
+   "raw": "raw/respira/npm-stdio-focus-off/bricks.json"
+  },
+  {
+   "product": "respira",
+   "version": "plugin 9.3.25 (released zip) / npm @respira/wordpress-mcp-server 8.9.4 / woo add-on 4.1.10 (woo-addon rows only)",
+   "config": "npm-stdio-focus-off",
+   "site": "divi",
+   "transport": "stdio",
+   "auth": "Respira API key (X-Respira-API-Key) via RESPIRA_API_KEY",
+   "tools": 284,
+   "bytes": {
+    "initialize": 50695,
+    "instructions": 49797,
+    "tools_list": 493235,
+    "total": 543930
+   },
+   "tokens": {
+    "estimate_4_55": 119545,
+    "o200k": 119856,
+    "legacy_claude_tokenizer_approx": 127776,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 176380,
+     "baseline": 9,
+     "difference": 176371
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-26T21:07:04.274Z",
+   "method": "measure-mcp.mjs (SDK 1.32.2); count_tokens model claude-sonnet-5-5",
+   "script": "scripts/measure-mcp.mjs --config scripts/respira-phase15.json",
+   "notes": "",
+   "raw": "raw/respira/npm-stdio-focus-off/divi.json"
+  },
+  {
+   "product": "respira",
+   "version": "plugin 9.3.25 (released zip) / npm @respira/wordpress-mcp-server 8.9.4 / woo add-on 4.1.10 (woo-addon rows only)",
+   "config": "npm-stdio-focus-off",
+   "site": "elementor",
+   "transport": "stdio",
+   "auth": "Respira API key (X-Respira-API-Key) via RESPIRA_API_KEY",
+   "tools": 291,
+   "bytes": {
+    "initialize": 50695,
+    "instructions": 49797,
+    "tools_list": 501310,
+    "total": 552005
+   },
+   "tokens": {
+    "estimate_4_55": 121320,
+    "o200k": 121584,
+    "legacy_claude_tokenizer_approx": 129620,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 179255,
+     "baseline": 9,
+     "difference": 179246
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-26T21:06:27.175Z",
+   "method": "measure-mcp.mjs (SDK 1.32.2); count_tokens model claude-sonnet-5-5",
+   "script": "scripts/measure-mcp.mjs --config scripts/respira-phase15.json",
+   "notes": "",
+   "raw": "raw/respira/npm-stdio-focus-off/elementor.json"
+  },
+  {
+   "product": "respira",
+   "version": "plugin 9.3.25 (released zip) / npm @respira/wordpress-mcp-server 8.9.4 / woo add-on 4.1.10 (woo-addon rows only)",
+   "config": "npm-stdio-focus-off",
+   "site": "plain",
+   "transport": "stdio",
+   "auth": "Respira API key (X-Respira-API-Key) via RESPIRA_API_KEY",
+   "tools": 284,
+   "bytes": {
+    "initialize": 50695,
+    "instructions": 49797,
+    "tools_list": 493235,
+    "total": 543930
+   },
+   "tokens": {
+    "estimate_4_55": 119545,
+    "o200k": 119856,
+    "legacy_claude_tokenizer_approx": 127776,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 176380,
+     "baseline": 9,
+     "difference": 176371
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-26T21:05:51.328Z",
+   "method": "measure-mcp.mjs (SDK 1.32.2); count_tokens model claude-sonnet-5-5",
+   "script": "scripts/measure-mcp.mjs --config scripts/respira-phase15.json",
+   "notes": "",
+   "raw": "raw/respira/npm-stdio-focus-off/plain.json"
+  },
+  {
+   "product": "respira",
+   "version": "plugin 9.3.25 (released zip) / npm @respira/wordpress-mcp-server 8.9.4 / woo add-on 4.1.10 (woo-addon rows only)",
+   "config": "npm-stdio-focus-off",
+   "site": "woo",
+   "transport": "stdio",
+   "auth": "Respira API key (X-Respira-API-Key) via RESPIRA_API_KEY",
+   "tools": 284,
+   "bytes": {
+    "initialize": 50695,
+    "instructions": 49797,
+    "tools_list": 493235,
+    "total": 543930
+   },
+   "tokens": {
+    "estimate_4_55": 119545,
+    "o200k": 119856,
+    "legacy_claude_tokenizer_approx": 127776,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 176380,
+     "baseline": 9,
+     "difference": 176371
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-26T21:07:47.661Z",
+   "method": "measure-mcp.mjs (SDK 1.32.2); count_tokens model claude-sonnet-5-5",
+   "script": "scripts/measure-mcp.mjs --config scripts/respira-phase15.json",
+   "notes": "",
+   "raw": "raw/respira/npm-stdio-focus-off/woo.json"
+  },
+  {
+   "product": "respira",
+   "version": "plugin 9.3.25 (released zip) / npm @respira/wordpress-mcp-server 8.9.4 / woo add-on 4.1.10 (woo-addon rows only)",
+   "config": "npm-stdio-focus-off-woo-addon",
+   "site": "woo",
+   "transport": "stdio",
+   "auth": "Respira API key (X-Respira-API-Key) via RESPIRA_API_KEY",
+   "tools": 388,
+   "bytes": {
+    "initialize": 50695,
+    "instructions": 49797,
+    "tools_list": 591610,
+    "total": 642305
+   },
+   "tokens": {
+    "estimate_4_55": 141166,
+    "o200k": 140784,
+    "legacy_claude_tokenizer_approx": 150130,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 206342,
+     "baseline": 9,
+     "difference": 206333
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-26T21:08:01.903Z",
+   "method": "measure-mcp.mjs (SDK 1.32.2); count_tokens model claude-sonnet-5-5",
+   "script": "scripts/measure-mcp.mjs --config scripts/respira-phase15.json",
+   "notes": "WooCommerce add-on 4.1.10 installed; entitlement SIMULATED locally by setting respira_woo_addon_status/last_check options (no real add-on licence)",
+   "raw": "raw/respira/npm-stdio-focus-off-woo-addon/woo.json"
+  },
+  {
+   "product": "respira",
+   "version": "plugin 9.3.25 (released zip) / npm @respira/wordpress-mcp-server 8.9.4 / woo add-on 4.1.10 (woo-addon rows only)",
+   "config": "npm-stdio-focus-on",
+   "site": "bricks",
+   "transport": "stdio",
+   "auth": "Respira API key (X-Respira-API-Key) via RESPIRA_API_KEY",
+   "tools": 6,
+   "bytes": {
+    "initialize": 4569,
+    "instructions": 4300,
+    "tools_list": 4021,
+    "total": 8590
+   },
+   "tokens": {
+    "estimate_4_55": 1888,
+    "o200k": 2005,
+    "legacy_claude_tokenizer_approx": 2184,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 2831,
+     "baseline": 9,
+     "difference": 2822
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-26T21:07:28.486Z",
+   "method": "measure-mcp.mjs (SDK 1.32.2); count_tokens model claude-sonnet-5-5",
+   "script": "scripts/measure-mcp.mjs --config scripts/respira-phase15.json",
+   "notes": "",
+   "raw": "raw/respira/npm-stdio-focus-on/bricks.json"
+  },
+  {
+   "product": "respira",
+   "version": "plugin 9.3.25 (released zip) / npm @respira/wordpress-mcp-server 8.9.4 / woo add-on 4.1.10 (woo-addon rows only)",
+   "config": "npm-stdio-focus-on",
+   "site": "divi",
+   "transport": "stdio",
+   "auth": "Respira API key (X-Respira-API-Key) via RESPIRA_API_KEY",
+   "tools": 6,
+   "bytes": {
+    "initialize": 4569,
+    "instructions": 4300,
+    "tools_list": 4021,
+    "total": 8590
+   },
+   "tokens": {
+    "estimate_4_55": 1888,
+    "o200k": 2005,
+    "legacy_claude_tokenizer_approx": 2184,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 2831,
+     "baseline": 9,
+     "difference": 2822
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-26T21:07:07.620Z",
+   "method": "measure-mcp.mjs (SDK 1.32.2); count_tokens model claude-sonnet-5-5",
+   "script": "scripts/measure-mcp.mjs --config scripts/respira-phase15.json",
+   "notes": "",
+   "raw": "raw/respira/npm-stdio-focus-on/divi.json"
+  },
+  {
+   "product": "respira",
+   "version": "plugin 9.3.25 (released zip) / npm @respira/wordpress-mcp-server 8.9.4 / woo add-on 4.1.10 (woo-addon rows only)",
+   "config": "npm-stdio-focus-on",
+   "site": "elementor",
+   "transport": "stdio",
+   "auth": "Respira API key (X-Respira-API-Key) via RESPIRA_API_KEY",
+   "tools": 6,
+   "bytes": {
+    "initialize": 4569,
+    "instructions": 4300,
+    "tools_list": 4021,
+    "total": 8590
+   },
+   "tokens": {
+    "estimate_4_55": 1888,
+    "o200k": 2005,
+    "legacy_claude_tokenizer_approx": 2184,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 2831,
+     "baseline": 9,
+     "difference": 2822
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-26T21:06:30.539Z",
+   "method": "measure-mcp.mjs (SDK 1.32.2); count_tokens model claude-sonnet-5-5",
+   "script": "scripts/measure-mcp.mjs --config scripts/respira-phase15.json",
+   "notes": "",
+   "raw": "raw/respira/npm-stdio-focus-on/elementor.json"
+  },
+  {
+   "product": "respira",
+   "version": "plugin 9.3.25 (released zip) / npm @respira/wordpress-mcp-server 8.9.4 / woo add-on 4.1.10 (woo-addon rows only)",
+   "config": "npm-stdio-focus-on",
+   "site": "plain",
+   "transport": "stdio",
+   "auth": "Respira API key (X-Respira-API-Key) via RESPIRA_API_KEY",
+   "tools": 6,
+   "bytes": {
+    "initialize": 4569,
+    "instructions": 4300,
+    "tools_list": 4021,
+    "total": 8590
+   },
+   "tokens": {
+    "estimate_4_55": 1888,
+    "o200k": 2005,
+    "legacy_claude_tokenizer_approx": 2184,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 2831,
+     "baseline": 9,
+     "difference": 2822
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-26T21:05:54.595Z",
+   "method": "measure-mcp.mjs (SDK 1.32.2); count_tokens model claude-sonnet-5-5",
+   "script": "scripts/measure-mcp.mjs --config scripts/respira-phase15.json",
+   "notes": "",
+   "raw": "raw/respira/npm-stdio-focus-on/plain.json"
+  },
+  {
+   "product": "respira",
+   "version": "plugin 9.3.25 (released zip) / npm @respira/wordpress-mcp-server 8.9.4 / woo add-on 4.1.10 (woo-addon rows only)",
+   "config": "npm-stdio-focus-on",
+   "site": "woo",
+   "transport": "stdio",
+   "auth": "Respira API key (X-Respira-API-Key) via RESPIRA_API_KEY",
+   "tools": 6,
+   "bytes": {
+    "initialize": 4569,
+    "instructions": 4300,
+    "tools_list": 4021,
+    "total": 8590
+   },
+   "tokens": {
+    "estimate_4_55": 1888,
+    "o200k": 2005,
+    "legacy_claude_tokenizer_approx": 2184,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 2831,
+     "baseline": 9,
+     "difference": 2822
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-26T21:07:51.023Z",
+   "method": "measure-mcp.mjs (SDK 1.32.2); count_tokens model claude-sonnet-5-5",
+   "script": "scripts/measure-mcp.mjs --config scripts/respira-phase15.json",
+   "notes": "",
+   "raw": "raw/respira/npm-stdio-focus-on/woo.json"
+  },
+  {
+   "product": "respira",
+   "version": "plugin 9.3.25 (released zip) / npm @respira/wordpress-mcp-server 8.9.4 / woo add-on 4.1.10 (woo-addon rows only)",
+   "config": "npm-stdio-focus-on-woo-addon",
+   "site": "woo",
+   "transport": "stdio",
+   "auth": "Respira API key (X-Respira-API-Key) via RESPIRA_API_KEY",
+   "tools": 6,
+   "bytes": {
+    "initialize": 4569,
+    "instructions": 4300,
+    "tools_list": 4021,
+    "total": 8590
+   },
+   "tokens": {
+    "estimate_4_55": 1888,
+    "o200k": 2005,
+    "legacy_claude_tokenizer_approx": 2184,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 2831,
+     "baseline": 9,
+     "difference": 2822
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-26T21:08:05.418Z",
+   "method": "measure-mcp.mjs (SDK 1.32.2); count_tokens model claude-sonnet-5-5",
+   "script": "scripts/measure-mcp.mjs --config scripts/respira-phase15.json",
+   "notes": "WooCommerce add-on 4.1.10 installed; entitlement SIMULATED locally by setting respira_woo_addon_status/last_check options (no real add-on licence)",
+   "raw": "raw/respira/npm-stdio-focus-on-woo-addon/woo.json"
+  }
+ ]
+}

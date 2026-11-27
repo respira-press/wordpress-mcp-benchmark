@@ -1,0 +1,58 @@
+{
+ "ai-engine/all-free-sets": {
+  "runs": 30,
+  "passes": 24
+ },
+ "ai-engine/default": {
+  "runs": 30,
+  "passes": 15
+ },
+ "easy-mcp-ai/default": {
+  "runs": 30,
+  "passes": 20
+ },
+ "easy-mcp-ai/strict-draft": {
+  "runs": 30,
+  "passes": 2
+ },
+ "elementor-builtin/abilities-on": {
+  "runs": 12,
+  "passes": 7
+ },
+ "mcp-adapter/default-server": {
+  "runs": 30,
+  "passes": 7
+ },
+ "novamira-pro/pro": {
+  "runs": 30,
+  "passes": 24
+ },
+ "novamira/default": {
+  "runs": 30,
+  "passes": 29
+ },
+ "respira/npm-stdio-focus-off": {
+  "runs": 30,
+  "passes": 30
+ },
+ "respira/npm-stdio-focus-on": {
+  "runs": 30,
+  "passes": 30
+ },
+ "royal-mcp/compact": {
+  "runs": 30,
+  "passes": 17
+ },
+ "royal-mcp/default": {
+  "runs": 30,
+  "passes": 21
+ },
+ "woocommerce-mcp/default-server": {
+  "runs": 3,
+  "passes": 0
+ },
+ "wpvibe/default": {
+  "runs": 30,
+  "passes": 30
+ }
+}

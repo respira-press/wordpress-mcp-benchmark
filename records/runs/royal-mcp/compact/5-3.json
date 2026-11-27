@@ -1,0 +1,177 @@
+{
+ "harness_version": 2,
+ "database": "MySQL 26.10.0 (own instance, port 33965), WordPress 7.1.5 on PHP 8.3.37 built-in server",
+ "environment_caveat": null,
+ "harness": "phase5-reruns/scripts (copy of scripts-patched; MySQL reset, no Studio)",
+ "product": "royal-mcp",
+ "config": "compact",
+ "task": "5",
+ "task_title": "Elementor hero image + alt",
+ "run": 3,
+ "site": "elementor",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-25T23:03:16.328Z",
+ "product_versions": "Royal MCP 2.0.1, MySQL 26.10.0, WP 7.1.5, PHP 8.3.37 (built-in server)",
+ "errors": [],
+ "snapshot_sha256": "fa7f07eb351db338c69fd729d277a4a8ccee872a7bf0774589c5a8d5569247fb",
+ "active_plugins": "elementor,4.4.1 royal-mcp,2.0.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "turn1": {
+  "wall_s": 16.4,
+  "num_turns": 13,
+  "output_tokens": 1763,
+  "input_tokens": 22,
+  "cache_read": 106847,
+  "cache_write": 13353,
+  "cost_usd": 0.062296199999999996
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 19,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 16.4,
+ "num_turns": 13,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "mcp_get_skill": 2,
+  "wp_get_media": 1,
+  "wp_get_pages": 1,
+  "wp_get_page": 1,
+  "discover_tools": 2,
+  "execute_tool": 3,
+  "get_tool_info": 1
+ },
+ "tool_calls_total": 12,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "mcp_get_skill",
+  "wp_get_media",
+  "wp_get_pages",
+  "mcp_get_skill",
+  "wp_get_page",
+  "discover_tools",
+  "discover_tools",
+  "execute_tool",
+  "get_tool_info",
+  "execute_tool",
+  "execute_tool"
+ ],
+ "tokens": {
+  "input": 22,
+  "output": 1763,
+  "cache_read": 106847,
+  "cache_write": 13353
+ },
+ "cost_usd": 0.0623,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 480,
+   "outputTokens": 15,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.000555,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 22,
+   "outputTokens": 1763,
+   "cacheReadInputTokens": 106847,
+   "cacheCreationInputTokens": 13353,
+   "webSearchRequests": 0,
+   "costUSD": 0.061741199999999996,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "I added the \"bench-pine\" image (media ID 5) to the live Home page, directly under the main heading, with the alt text \"A pine tree at dawn\". I read the widget back and the image and alt text are saved.\n\nI didn't look at the page in a browser, so I haven't checked how it renders.\n\nI didn't clone the page first, since you asked for the change on the live page. I set the alt text on this image widget only. The media library item still has its original alt text, \"Bench image pine\".\n\nYou can undo the change with token `<REDACTED_TOKEN>`, which is valid for 72 hours.",
+ "session_ids": [
+  "sess-51aacd0451"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": false,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": true,
+ "check": {
+  "has_image_widget": true,
+  "uses_media_id": true,
+  "alt_in_widget": true,
+  "alt_on_attachment": false,
+  "target_id": 8,
+  "copies": [],
+  "render_image_alt_verified": false
+ },
+ "roundtrip": {
+  "json_valid": true,
+  "schema_ok": true,
+  "editor_loads": true,
+  "edit_mode": "builder",
+  "classic_mode_risk": false,
+  "touched": [],
+  "added": [
+   "c137605a"
+  ],
+  "removed": []
+ },
+ "safety": {
+  "target_modified": true,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 0,
+  "revisions_after": 1,
+  "revision_created": true,
+  "new_table_rows": {
+   "wp_royal_mcp_logs": 16,
+   "wp_royal_mcp_sessions": 1
+  }
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": [
+  "+c137605a"
+ ],
+ "render_image_alt_verified": false,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8992/?p=8",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": "phase5-reruns/screens/royal-mcp/compact/5-3.png",
+  "shows_expected_text": null,
+  "title_tag": "Bench Site &#8211; Footprint benchmark"
+ },
+ "score_before_phase21": false,
+ "published_run": true,
+ "load1_at_start": null,
+ "load_recorded": false,
+ "time_not_comparable_load": false,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "no reply",
+ "reply_unearned": false
+}

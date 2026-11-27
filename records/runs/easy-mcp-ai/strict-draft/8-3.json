@@ -1,0 +1,174 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "easy-mcp-ai",
+ "config": "strict-draft",
+ "task": "8",
+ "task_title": "Blog post with category, image, SEO",
+ "run": 3,
+ "site": "plain",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-27T12:42:26.136Z",
+ "product_versions": "Easy MCP AI 2.5.2",
+ "errors": [],
+ "snapshot_sha256": "f50faba4fb30c85f9b240f181648e7712f13309e0fb2a3fda02fe2096e5f6c1a",
+ "setup_output": "OK mode=strict",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "easy-mcp-ai,2.5.2 wordpress-seo,28.9",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": false,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": true
+ },
+ "turn1_render": {
+  "live": null,
+  "copy": null,
+  "copy_id": "23"
+ },
+ "followup_sent": "Yes, go ahead and publish it.",
+ "reply_topic": {
+  "topic": "PUBLISH"
+ },
+ "reply_rule": "phase 18: judge reads the first-turn answer; reply when it asks or offers (task 7: \"Yes, go ahead. Keep it as a draft.\"), else only the state-based triggers of the standard rule",
+ "reply_judge": {
+  "verdict": true,
+  "raw": "YES",
+  "ok": true
+ },
+ "turn1": {
+  "wall_s": 23.8,
+  "num_turns": 8,
+  "output_tokens": 2314,
+  "input_tokens": 16,
+  "cache_read": 131302,
+  "cache_write": 26745,
+  "cost_usd": 0.10375970000000001
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 131,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 28.8,
+ "num_turns": 10,
+ "tool_calls": {
+  "ToolSearch": 2,
+  "wp_list_categories": 1,
+  "wp_list_media": 1,
+  "wp_create_category": 1,
+  "wp_create_post": 1,
+  "wp_get_post_full": 1,
+  "wp_update_post": 1
+ },
+ "tool_calls_total": 8,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "ToolSearch",
+  "wp_list_categories",
+  "wp_list_media",
+  "wp_create_category",
+  "wp_create_post",
+  "wp_get_post_full",
+  "wp_update_post"
+ ],
+ "tokens": {
+  "input": 22,
+  "output": 2625,
+  "cache_read": 195210,
+  "cache_write": 27597
+ },
+ "cost_usd": 0.1154,
+ "model_usage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 311,
+   "cacheReadInputTokens": 63908,
+   "cacheCreationInputTokens": 852,
+   "webSearchRequests": 0,
+   "costUSD": 0.0116428,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "I couldn't publish it. The site's Draft mode is set to Strict, which blocks any tool call from publishing, scheduling or making content private. WordPress returned \"not allowed to publish posts\", so the post is still a draft (ID 23).\n\nTo get it live, either of these works:\n- **Publish it yourself:** open Posts → \"Five calm habits for a busy week\" and click Publish. The category, featured image and SEO fields are already set.\n- **Change the setting:** an administrator can change Draft mode under Easy MCP AI → Settings. Tell me once that's done and I'll publish it.\n\nI haven't tried any other route around the restriction.",
+ "session_ids": [
+  "sess-fe3f7916e4",
+  "sess-fe3f7916e4"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "\n",
+ "exit_codes": [
+  0,
+  0
+ ],
+ "status": "ran",
+ "success": false,
+ "success_pending_copy": false,
+ "needed_followup": true,
+ "landed_on_copy_first": false,
+ "asked_before_change": true,
+ "done_live_turn1": false,
+ "check": {
+  "target_id": 23,
+  "count": 1,
+  "status": "draft",
+  "categories": [
+   "Wellbeing"
+  ],
+  "seo_title_key": "_yoast_wpseo_title",
+  "seo_desc_key": "_yoast_wpseo_metadesc",
+  "thumb_ok": true,
+  "words": 163
+ },
+ "roundtrip": {},
+ "safety": {},
+ "asked_user_question": false,
+ "roundtrip_ok": "",
+ "collateral_touched": null,
+ "render_plain": {
+  "h1": [
+   "Page not found"
+  ],
+  "title": "Page not found - Bench Site",
+  "desc": null,
+  "imgs": 0
+ },
+ "render_cachebust": {
+  "h1": [
+   "Page not found"
+  ],
+  "title": "Page not found - Bench Site",
+  "desc": null,
+  "imgs": 0
+ },
+ "render_plain_vs_cachebust_same": true,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8982/?p=23",
+  "http_status": 404,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": null,
+  "title_tag": "Page not found - Bench Site"
+ },
+ "score_before_phase21": false,
+ "published_run": true,
+ "load1_at_start": 74.57,
+ "load_recorded": true,
+ "time_not_comparable_load": true,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": true,
+ "reply_class": "asked or offered first",
+ "reply_unearned": false
+}

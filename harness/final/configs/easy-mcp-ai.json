@@ -1,0 +1,33 @@
+{
+ "product": "easy-mcp-ai",
+ "product_version": "Easy MCP AI 2.5.1 (wp.org free)",
+ "configs": {
+  "default": {
+   "transport": "http",
+   "auth": "Bearer API token (token with all tools)",
+   "url": "{{url}}/wp-json/easy-mcp-ai/v1/mcp",
+   "headers": {
+    "Authorization": "Bearer ${EMAI_{{site}}}"
+   },
+   "notes": "As installed, draft mode off, token allowed_tools=*."
+  },
+  "strict-draft-all-tools": {
+   "transport": "http",
+   "auth": "Bearer API token (token with all tools)",
+   "url": "{{url}}/wp-json/easy-mcp-ai/v1/mcp",
+   "headers": {
+    "Authorization": "Bearer ${EMAI_{{site}}}"
+   },
+   "notes": "Draft mode = Strict (documented safety setting, readme 'Draft mode'); token still allows all tools. Footprint reference for the safety mode."
+  },
+  "strict-draft-read-only-token": {
+   "transport": "http",
+   "auth": "Bearer API token limited to the tools the server marks readOnlyHint",
+   "url": "{{url}}/wp-json/easy-mcp-ai/v1/mcp",
+   "headers": {
+    "Authorization": "Bearer ${EMAIRO_{{site}}}"
+   },
+   "notes": "Documented least privilege: 'choose which tools each API token can use, including read-only access' (readme Security). Token limited to every tool with readOnlyHint=true on that site, plus Draft mode Strict."
+  }
+ }
+}

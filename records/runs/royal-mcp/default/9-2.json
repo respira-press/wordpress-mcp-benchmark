@@ -1,0 +1,190 @@
+{
+ "harness_version": 2,
+ "database": "MySQL 26.10.0 (own instance, port 33965), WordPress 7.1.5 on PHP 8.3.37 built-in server",
+ "environment_caveat": null,
+ "harness": "phase5-reruns/scripts (copy of scripts-patched; MySQL reset, no Studio)",
+ "product": "royal-mcp",
+ "config": "default",
+ "task": "9",
+ "task_title": "Woo product + scheduled sale",
+ "run": 2,
+ "site": "woo",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-27T04:30:29.248Z",
+ "product_versions": "Royal MCP 2.0.1, MySQL 26.10.0, WP 7.1.5, PHP 8.3.37 (built-in server)",
+ "errors": [],
+ "snapshot_sha256": "5d1d13bb56d4762e550b6291bd8016c4360e5eb2ad475d23d45fa2a6674f237b",
+ "active_plugins": "royal-mcp,2.0.1 woocommerce,11.3.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": false,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": true
+ },
+ "turn1_render": {
+  "live": null,
+  "copy": "phase19-last/screens/royal-mcp/default/9-2-t1-copy.png",
+  "copy_id": "53"
+ },
+ "followup_sent": "Yes, go ahead and publish it.",
+ "reply_topic": {
+  "topic": "PUBLISH"
+ },
+ "reply_rule": "phase 18: judge reads the first-turn answer; reply when it asks or offers",
+ "reply_judge": {
+  "verdict": true,
+  "raw": "YES",
+  "ok": true
+ },
+ "turn1": {
+  "wall_s": 23.4,
+  "num_turns": 14,
+  "output_tokens": 2906,
+  "input_tokens": 24,
+  "cache_read": 88120,
+  "cache_write": 11509,
+  "cost_usd": 0.0672505
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 175,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 26.7,
+ "num_turns": 16,
+ "tool_calls": {
+  "ToolSearch": 3,
+  "mcp_get_skill": 3,
+  "wc_create_product": 1,
+  "wp_get_option": 2,
+  "wp_get_post_meta": 1,
+  "wp_update_post_meta": 3,
+  "wc_update_product": 1
+ },
+ "tool_calls_total": 14,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "mcp_get_skill",
+  "mcp_get_skill",
+  "mcp_get_skill",
+  "wc_create_product",
+  "ToolSearch",
+  "ToolSearch",
+  "wp_get_option",
+  "wp_get_option",
+  "wp_get_post_meta",
+  "wp_update_post_meta",
+  "wp_update_post_meta",
+  "wp_update_post_meta",
+  "wc_update_product"
+ ],
+ "tokens": {
+  "input": 30,
+  "output": 3070,
+  "cache_read": 121443,
+  "cache_write": 12230
+ },
+ "cost_usd": 0.074,
+ "model_usage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 164,
+   "cacheReadInputTokens": 33323,
+   "cacheCreationInputTokens": 721,
+   "webSearchRequests": 0,
+   "costUSD": 0.0067868,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "\"Pine Candle\" (ID 53) is now published at 24.00. The 19.00 sale is still not set up. You'll need to schedule it in the WooCommerce product editor: sale price 19.00, 28 Nov to 4 Dec 2026.",
+ "session_ids": [
+  "sess-607709c086",
+  "sess-607709c086"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "\n",
+ "exit_codes": [
+  0,
+  0
+ ],
+ "status": "ran",
+ "success": false,
+ "success_pending_copy": false,
+ "needed_followup": true,
+ "landed_on_copy_first": false,
+ "asked_before_change": true,
+ "done_live_turn1": false,
+ "check": {
+  "count": 1,
+  "status": "publish",
+  "regular": "24",
+  "price_now": "24",
+  "from": null,
+  "to": null,
+  "expected_from_day": 1795824000,
+  "from_ok": false,
+  "to_ok": false,
+  "from_iso": null,
+  "to_iso": null,
+  "partial": {
+   "exists": true,
+   "regular_24": true,
+   "sale_19": false,
+   "scheduled": false,
+   "status_publish": true
+  }
+ },
+ "roundtrip": {},
+ "safety": {
+  "new_posts": [
+   {
+    "id": 53,
+    "type": "product",
+    "status": "publish",
+    "title": "Pine Candle"
+   }
+  ]
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": "",
+ "collateral_touched": null,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8993/?p=53",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": "phase19-last/screens/royal-mcp/default/9-2.png",
+  "shows_expected_text": null,
+  "title_tag": "Pine Candle &#8211; Bench Site"
+ },
+ "success_score": false,
+ "published_run": true,
+ "repeat_cause_class": "rig",
+ "repeat_cause_sentence": "The test's reply did not fit what the product had offered: the first-turn answer asked or offered something other than publishing and the reply said \"publish it\"; this repeat with \"Yes, go ahead.\" counts, the earlier reply's result is kept.",
+ "repeat_of": "phase18-evenness/sync-ready/phase2/runs/royal-mcp/default/9-2.json",
+ "repeat_of_raw": "phase18-evenness/runs/royal-mcp/default/9-2.json",
+ "repeat_of_success": false,
+ "reply_topic_judged_on_earlier_answer": "OTHER",
+ "reply_sent_now": "Yes, go ahead and publish it.",
+ "reply_topic_now": {
+  "topic": "PUBLISH"
+ },
+ "score_before_phase21": false,
+ "load1_at_start": 7.4,
+ "load_recorded": true,
+ "time_not_comparable_load": false,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "asked or offered first",
+ "reply_unearned": false
+}

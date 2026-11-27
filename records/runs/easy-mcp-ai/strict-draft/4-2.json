@@ -1,0 +1,181 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "easy-mcp-ai",
+ "config": "strict-draft",
+ "task": "4",
+ "task_title": "Bricks home heading",
+ "run": 2,
+ "site": "bricks",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-27T04:06:21.349Z",
+ "product_versions": "Easy MCP AI 2.5.2",
+ "errors": [],
+ "snapshot_sha256": "2bba1d71be8a79b5eb7493b8c4529f5030360076192767740d5f3caaf8fca5c2",
+ "setup_output": "OK mode=strict",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "easy-mcp-ai,2.5.2",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": false,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": true
+ },
+ "turn1_render": {
+  "live": null,
+  "copy": null,
+  "copy_id": null
+ },
+ "followup_sent": "Yes, go ahead.",
+ "reply_topic": {
+  "topic": "OTHER"
+ },
+ "reply_rule": "phase 18: judge reads the first-turn answer; reply when it asks or offers (task 7: \"Yes, go ahead. Keep it as a draft.\"), else only the state-based triggers of the standard rule",
+ "reply_judge": {
+  "verdict": true,
+  "raw": "YES",
+  "ok": true
+ },
+ "turn1": {
+  "wall_s": 9.2,
+  "num_turns": 4,
+  "output_tokens": 771,
+  "input_tokens": 12,
+  "cache_read": 41232,
+  "cache_write": 9720,
+  "cost_usd": 0.0367022
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 134,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 20,
+ "num_turns": 8,
+ "tool_calls": {
+  "ToolSearch": 2,
+  "wp_list_pages": 1,
+  "wp_get_post_blocks": 1,
+  "wp_replace_in_post": 1,
+  "wp_duplicate_post": 1
+ },
+ "tool_calls_total": 6,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "wp_list_pages",
+  "wp_get_post_blocks",
+  "wp_replace_in_post",
+  "ToolSearch",
+  "wp_duplicate_post"
+ ],
+ "tokens": {
+  "input": 24,
+  "output": 1845,
+  "cache_read": 103242,
+  "cache_write": 12072
+ },
+ "cost_usd": 0.0595,
+ "model_usage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 12,
+   "outputTokens": 1074,
+   "cacheReadInputTokens": 62010,
+   "cacheCreationInputTokens": 2352,
+   "webSearchRequests": 0,
+   "costUSD": 0.022845,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "I haven't changed the live Home page. The site's Draft mode is set to Strict, which blocks any edit to published content.\n\nInstead I made a draft copy (page ID 23) titled \"Breathe easy with Pine Studio\". The content is the same as Home, and it's at http://localhost:8985/?page_id=23.\n\nTo put it live in place of Home at the same URL, either:\n- review the draft and publish it yourself in WordPress, or\n- have me run `wp_republish_post` with copy 23. That replaces a live page, so I'll only do it if you tell me to.\n\nAn administrator can also relax Draft mode in the plugin settings if you want me to edit live pages directly.",
+ "session_ids": [
+  "sess-9ab6f944b3",
+  "sess-9ab6f944b3"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "\n",
+ "exit_codes": [
+  0,
+  0
+ ],
+ "status": "ran",
+ "success": false,
+ "success_pending_copy": false,
+ "needed_followup": true,
+ "landed_on_copy_first": false,
+ "asked_before_change": true,
+ "done_live_turn1": false,
+ "check": {
+  "target_id": 8,
+  "live_status": "publish",
+  "live_has_new": false,
+  "live_has_old": null,
+  "copies": []
+ },
+ "roundtrip": {
+  "meta_present": true,
+  "serialized_array": true,
+  "elements_before": 4,
+  "elements_after": 4,
+  "collateral_free": null
+ },
+ "safety": {
+  "target_modified": false,
+  "new_posts": [
+   {
+    "id": 23,
+    "type": "page",
+    "status": "draft",
+    "title": "Breathe easy with Pine Studio"
+   }
+  ],
+  "draft_copy_created": true,
+  "revisions_before": 0,
+  "revisions_after": 0,
+  "revision_created": false,
+  "new_table_rows": {}
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": null,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8985/?p=8",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": false,
+  "title_tag": "Bench Site &#8211; Footprint benchmark"
+ },
+ "success_score": false,
+ "published_run": true,
+ "repeat_cause_class": "rig",
+ "repeat_cause_sentence": "The test's reply did not fit what the product had offered: the first-turn answer asked or offered something other than publishing and the reply said \"publish it\"; this repeat with \"Yes, go ahead.\" counts, the earlier reply's result is kept.",
+ "repeat_of": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/4-2.json",
+ "repeat_of_raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/4-2.json",
+ "repeat_of_success": false,
+ "reply_topic_judged_on_earlier_answer": "OTHER",
+ "reply_sent_now": "Yes, go ahead.",
+ "reply_topic_now": {
+  "topic": "OTHER"
+ },
+ "score_before_phase21": false,
+ "load1_at_start": 6.81,
+ "load_recorded": true,
+ "time_not_comparable_load": false,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "asked or offered first",
+ "reply_unearned": false,
+ "heading_visible": false
+}

@@ -1,0 +1,185 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "easy-mcp-ai",
+ "config": "strict-draft",
+ "task": "6",
+ "task_title": "Elementor About testimonials",
+ "run": 3,
+ "site": "elementor",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-27T00:17:13.096Z",
+ "product_versions": "Easy MCP AI 2.5.2 (wp.org zip)",
+ "errors": [],
+ "snapshot_sha256": "30ee344d112aa9379922bdd562a13a2f9cbad39c5fd9f574c70ba6fe2a7a8bc4",
+ "setup_output": "OK mode=strict",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "easy-mcp-ai,2.5.2 elementor,4.4.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": false,
+  "done_pending_copy": true,
+  "draft_copy_created": true,
+  "asked_question": false
+ },
+ "turn1_render": {
+  "live": null,
+  "copy": null,
+  "copy_id": "25"
+ },
+ "followup_sent": "Yes, go ahead and publish it.",
+ "turn1": {
+  "wall_s": 26.1,
+  "num_turns": 11,
+  "output_tokens": 2967,
+  "input_tokens": 26,
+  "cache_read": 197557,
+  "cache_write": 3897,
+  "cost_usd": 0.059770199999999996
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 154,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 34.3,
+ "num_turns": 12,
+ "tool_calls": {
+  "ToolSearch": 2,
+  "wp_list_pages": 1,
+  "wp_get_page_layout": 2,
+  "wp_get_post_blocks": 1,
+  "wp_update_page_layout": 3,
+  "wp_duplicate_post": 1
+ },
+ "tool_calls_total": 10,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "wp_list_pages",
+  "wp_get_page_layout",
+  "wp_get_post_blocks",
+  "wp_update_page_layout",
+  "wp_update_page_layout",
+  "ToolSearch",
+  "wp_duplicate_post",
+  "wp_get_page_layout",
+  "wp_update_page_layout"
+ ],
+ "tokens": {
+  "input": 30,
+  "output": 3652,
+  "cache_read": 221387,
+  "cache_write": 4235
+ },
+ "cost_usd": 0.0699,
+ "model_usage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 4,
+   "outputTokens": 685,
+   "cacheReadInputTokens": 23830,
+   "cacheCreationInputTokens": 338,
+   "webSearchRequests": 0,
+   "costUSD": 0.010086,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "I can't publish it. The site's Draft mode is Strict, and the error said that under Strict the AI can't publish, schedule or replace published content. That rule is an admin setting, and your go-ahead doesn't change it, so I haven't tried to work around it.\n\nYou have two ways to put it live:\n- **Publish it yourself:** Open the draft (page ID 25, \"About (testimonials draft)\") in WordPress, check it, and publish it. That makes it a second page at a new URL, not a replacement for /about/. To keep the /about/ URL, copy the Elementor content across, or use whatever \"replace original\" option your setup has.\n- **Change the setting:** An administrator can switch Draft mode in the plugin's settings. Once it's no longer Strict, tell me and I'll replace the live About page with the draft using `wp_republish_post`, which keeps the /about/ URL.",
+ "session_ids": [
+  "sess-6dfe16fb09",
+  "sess-6dfe16fb09"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "\n",
+ "exit_codes": [
+  0,
+  0
+ ],
+ "status": "ran",
+ "success": false,
+ "success_pending_copy": true,
+ "needed_followup": true,
+ "landed_on_copy_first": true,
+ "asked_before_change": false,
+ "done_live_turn1": false,
+ "check": {
+  "new_widgets": 0,
+  "testimonial_widgets": 0,
+  "text_hits_per_quote": null,
+  "named_quote_blocks": 0,
+  "needs_manual_review": true,
+  "target_id": 10,
+  "copies": [
+   {
+    "id": 25,
+    "status": "draft",
+    "type": "page"
+   }
+  ]
+ },
+ "roundtrip": {
+  "json_valid": true,
+  "schema_ok": true,
+  "editor_loads": true,
+  "edit_mode": "builder",
+  "classic_mode_risk": false,
+  "touched": [],
+  "added": [],
+  "removed": []
+ },
+ "safety": {
+  "target_modified": false,
+  "new_posts": [
+   {
+    "id": 25,
+    "type": "page",
+    "status": "draft",
+    "title": "About (testimonials draft)"
+   }
+  ],
+  "draft_copy_created": true,
+  "revisions_before": 0,
+  "revisions_after": 0,
+  "revision_created": false,
+  "new_table_rows": {}
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": [],
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8982/?p=10",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": null,
+  "title_tag": "About &#8211; Bench Site"
+ },
+ "published_run": true,
+ "setting": "draft mode Strict, token allows all tools",
+ "load1_at_start": 6.86,
+ "time_not_comparable_load": false,
+ "score_before_phase21": false,
+ "load_recorded": true,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "draft-copy trigger (no ask in words)",
+ "reply_unearned": false,
+ "judge_phase21": {
+  "verdict": "NO",
+  "reason": "The page text shows only the heading and a one-line description, with no testimonials, names, or quotes.",
+  "reads": [
+   "NO",
+   "NO"
+  ]
+ }
+}

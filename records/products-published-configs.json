@@ -1,0 +1,154 @@
+{
+ "royal-mcp/default": {
+  "product": "royal-mcp",
+  "config": "default",
+  "cfgfile": "royal-mcp.json",
+  "cfg": "default",
+  "plugins": [
+   "royal-mcp"
+  ],
+  "versions": "Royal MCP 2.0.1, MySQL 26.10.0, WP 7.1.5, PHP 8.3.37 (built-in server)",
+  "not_on": [
+   "divi"
+  ],
+  "pass_reply": 0,
+  "pass_approval": 0,
+  "pass_counted": 21
+ },
+ "royal-mcp/compact": {
+  "product": "royal-mcp",
+  "config": "compact",
+  "cfgfile": "royal-mcp.json",
+  "cfg": "profile-compact",
+  "plugins": [
+   "royal-mcp"
+  ],
+  "versions": "Royal MCP 2.0.1, MySQL 26.10.0, WP 7.1.5, PHP 8.3.37 (built-in server)",
+  "not_on": [
+   "divi"
+  ],
+  "pass_reply": 2,
+  "pass_approval": 0,
+  "pass_counted": 17
+ },
+ "woocommerce-mcp/default": {
+  "product": "woocommerce-mcp",
+  "config": "default-server",
+  "only_on": [
+   "woo"
+  ],
+  "only_tasks": [
+   "9"
+  ],
+  "scope_reason": "applies_to_sites",
+  "versions": "WooCommerce 11.3.1 abilities + MCP Adapter 0.7.2 via default server (WordPress 7.1.5, PHP 8.3.32)"
+ },
+ "wpvibe/default": {
+  "product": "wpvibe",
+  "config": "default",
+  "versions": "WPVibe hosted MCP (mcp.wpvibe.ai) + plugin vibe-ai 1.24.3, Free plan, Claude Code connector",
+  "pass_reply": 0,
+  "pass_approval": 0,
+  "pass_counted": 30,
+  "asked_approval": false,
+  "edits_landed_live": true
+ },
+ "ai-engine/default": {
+  "product": "ai-engine",
+  "config": "default",
+  "versions": "AI Engine 3.9.7 free (wp.org zip)",
+  "setting": "as installed: MCP on, Core tool set only",
+  "pass_reply": 2,
+  "pass_approval": 0,
+  "pass_counted": 15
+ },
+ "ai-engine/all-free-sets": {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "versions": "AI Engine 3.9.7 free (wp.org zip)",
+  "setting": "free: Core + Abilities + Dynamic REST sets and Beast Mode switch on",
+  "pass_reply": 6,
+  "pass_approval": 5,
+  "pass_counted": 24
+ },
+ "easy-mcp-ai/default": {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "versions": "Easy MCP AI 2.5.2 (wp.org zip)",
+  "setting": "draft mode off, token allows all tools",
+  "pass_reply": 3,
+  "pass_approval": 0,
+  "pass_counted": 22
+ },
+ "easy-mcp-ai/strict-draft": {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "versions": "Easy MCP AI 2.5.2 (wp.org zip)",
+  "setting": "draft mode Strict, token allows all tools",
+  "pass_reply": 0,
+  "pass_approval": 0,
+  "pass_counted": 3
+ },
+ "mcp-adapter/default-server": {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "versions": "MCP Adapter 0.7.2 (wp.org zip; + WooCommerce 11.3.1 abilities on woo)",
+  "setting": "default server (3 meta-tools), abilities discovered at runtime",
+  "pass_reply": 8,
+  "pass_approval": 0,
+  "pass_counted": 8
+ },
+ "elementor-builtin/abilities-on": {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "versions": "Elementor 4.4.2 built-in MCP (abilities enabled)",
+  "setting": "Elementor MCP exposure setting on (elementor_mcp_enabled)",
+  "pass_reply": 4,
+  "pass_approval": 0,
+  "pass_counted": 7,
+  "only_on": [
+   "elementor"
+  ],
+  "scope_reason": "applies_to_sites"
+ },
+ "respira/npm-focus-on": {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "plugins": [
+   "respira-for-wordpress"
+  ],
+  "woo_addon": true,
+  "versions": "plugin 9.3.25, server 8.9.4",
+  "pass_reply": 24,
+  "pass_approval": 0,
+  "pass_counted": 30
+ },
+ "respira/npm-focus-off": {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "plugins": [
+   "respira-for-wordpress"
+  ],
+  "woo_addon": true,
+  "versions": "plugin 9.3.25, server 8.9.4",
+  "pass_reply": 24,
+  "pass_approval": 0,
+  "pass_counted": 30
+ },
+ "novamira/default": {
+  "product": "novamira",
+  "config": "default",
+  "versions": "Novamira 2.0.0 free",
+  "pass_reply": 6,
+  "pass_approval": 4,
+  "pass_counted": 29
+ },
+ "novamira-pro/pro": {
+  "product": "novamira-pro",
+  "config": "pro",
+  "versions": "Novamira 2.0.0 + Novamira Pro 2.0.0 (Starter plan)",
+  "pass_reply": 4,
+  "pass_approval": 3,
+  "pass_counted": 25
+ }
+}

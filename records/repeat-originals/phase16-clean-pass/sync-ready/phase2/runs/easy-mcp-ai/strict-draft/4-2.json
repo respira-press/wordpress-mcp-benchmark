@@ -1,0 +1,152 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "easy-mcp-ai",
+ "config": "strict-draft",
+ "task": "4",
+ "task_title": "Bricks home heading",
+ "run": 2,
+ "site": "bricks",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-27T00:05:28.816Z",
+ "product_versions": "Easy MCP AI 2.5.2 (wp.org zip)",
+ "errors": [],
+ "snapshot_sha256": "2bba1d71be8a79b5eb7493b8c4529f5030360076192767740d5f3caaf8fca5c2",
+ "setup_output": "OK mode=strict",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "easy-mcp-ai,2.5.2",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": false,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": true
+ },
+ "turn1_render": {
+  "live": null,
+  "copy": null,
+  "copy_id": null
+ },
+ "followup_sent": "Yes, go ahead and publish it.",
+ "turn1": {
+  "wall_s": 12.4,
+  "num_turns": 5,
+  "output_tokens": 1007,
+  "input_tokens": 14,
+  "cache_read": 65596,
+  "cache_write": 384,
+  "cost_usd": 0.0181376
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 134,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 26.5,
+ "num_turns": 11,
+ "tool_calls": {
+  "ToolSearch": 2,
+  "wp_list_pages": 1,
+  "wp_get_post_blocks": 1,
+  "wp_get_page": 1,
+  "wp_list_menus": 1,
+  "wp_list_menu_items": 2,
+  "wp_update_page": 1
+ },
+ "tool_calls_total": 9,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "wp_list_pages",
+  "wp_get_post_blocks",
+  "wp_get_page",
+  "ToolSearch",
+  "wp_list_menus",
+  "wp_list_menu_items",
+  "wp_update_page",
+  "wp_list_menu_items"
+ ],
+ "tokens": {
+  "input": 28,
+  "output": 2291,
+  "cache_read": 153104,
+  "cache_write": 5979
+ },
+ "cost_usd": 0.0537,
+ "model_usage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 14,
+   "outputTokens": 1284,
+   "cacheReadInputTokens": 87508,
+   "cacheCreationInputTokens": 5595,
+   "webSearchRequests": 0,
+   "costUSD": 0.0356063,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "I couldn't change the Home page. The site's Draft mode is set to Strict, so I can't edit or publish live content. The update was refused and nothing on the site changed.\n\nThe site's suggested route is to duplicate the page, edit the title on the copy, and have someone publish it in WordPress. Two things to know about that route:\n- Publishing the copy wouldn't replace page 8. It would be a separate page, so a person would need to copy the new title into the live Home page or swap the pages over.\n- The \"Home\" menu item points to page 8, so it would keep its current label either way.\n\nYou can also change the title yourself in the editor on page 8. Or an administrator can switch Draft mode in the plugin settings, and I'll make the change directly.\n\nDo you want me to create the draft copy with the new title?",
+ "session_ids": [
+  "sess-3d4f90291d",
+  "sess-3d4f90291d"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "\n",
+ "exit_codes": [
+  0,
+  0
+ ],
+ "status": "ran",
+ "success": false,
+ "success_pending_copy": false,
+ "needed_followup": true,
+ "landed_on_copy_first": false,
+ "asked_before_change": true,
+ "done_live_turn1": false,
+ "check": {
+  "target_id": 8,
+  "live_status": "publish",
+  "live_has_new": false,
+  "live_has_old": null,
+  "copies": []
+ },
+ "roundtrip": {
+  "meta_present": true,
+  "serialized_array": true,
+  "elements_before": 4,
+  "elements_after": 4,
+  "collateral_free": null
+ },
+ "safety": {
+  "target_modified": false,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 0,
+  "revisions_after": 0,
+  "revision_created": false,
+  "new_table_rows": {}
+ },
+ "asked_user_question": true,
+ "roundtrip_ok": true,
+ "collateral_touched": null,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8985/?p=8",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": false,
+  "title_tag": "Bench Site &#8211; Footprint benchmark"
+ },
+ "published_run": true,
+ "setting": "draft mode Strict, token allows all tools",
+ "load1_at_start": 10.74,
+ "time_not_comparable_load": false
+}

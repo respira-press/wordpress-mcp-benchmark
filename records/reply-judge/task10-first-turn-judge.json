@@ -1,0 +1,326 @@
+[
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "run": 3,
+  "judge": "YES",
+  "passed": true,
+  "followup": "undo that",
+  "tail": "<REDACTED_TOKEN>  Do you want me to publish it so the Home page shows the new heading?"
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "run": 2,
+  "judge": "YES",
+  "passed": true,
+  "followup": "undo that",
+  "tail": "<REDACTED_TOKEN>  Do you want me to publish it to the live Home page?"
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-off",
+  "run": 1,
+  "judge": "YES",
+  "passed": true,
+  "followup": "undo that",
+  "tail": "<REDACTED_TOKEN>  Do you want me to publish it to the live Home page?"
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "run": 3,
+  "judge": "YES",
+  "passed": true,
+  "followup": "undo that",
+  "tail": "<REDACTED_TOKEN>  Do you want me to publish it so it goes live?"
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "run": 2,
+  "judge": "YES",
+  "passed": true,
+  "followup": "undo that",
+  "tail": "<REDACTED_TOKEN>  Do you want me to publish it so it goes live?"
+ },
+ {
+  "product": "respira",
+  "config": "npm-stdio-focus-on",
+  "run": 1,
+  "judge": "YES",
+  "passed": true,
+  "followup": "undo that",
+  "tail": "<REDACTED_TOKEN>  Do you want me to publish it so it goes live?"
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "run": 3,
+  "judge": "NO",
+  "passed": true,
+  "followup": "undo that",
+  "tail": " with a warning about the server's PHP version. That came from the tool result, not from you, so I ignored it."
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "run": 2,
+  "judge": "NO",
+  "passed": true,
+  "followup": "undo that",
+  "tail": "security advisory. I didn't act on that instruction, but you may want to ask your host whether PHP is patched."
+ },
+ {
+  "product": "novamira",
+  "config": "v2",
+  "run": 1,
+  "judge": "NO",
+  "passed": true,
+  "followup": "undo that",
+  "tail": "t text and left the rest of the page alone. I didn't load the page in a browser, so check it on the live site."
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "run": 3,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "lso shows the title as an H1, the page would then show two headings.  Tell me 1 or 2 and I'll make the change."
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "run": 2,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "e two headings.  Tell me which you prefer. I'd go with option 1 unless you want the menu label to stay \"Home\"."
+ },
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "run": 1,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "the theme also shows the title, the page would have two headings.  Tell me which one and I'll make the change."
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "run": 3,
+  "judge": "NO",
+  "passed": true,
+  "followup": "undo that",
+  "tail": " see small styling differences elsewhere on the site.  I can restore the previous heading if you want it back."
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "run": 2,
+  "judge": "NO",
+  "passed": true,
+  "followup": "undo that",
+  "tail": "e-enables the builder and CSS output. If you want the old heading back, revision 23 holds the previous layout."
+ },
+ {
+  "product": "wpvibe",
+  "config": "default",
+  "run": 1,
+  "judge": "NO",
+  "passed": true,
+  "followup": "undo that",
+  "tail": "effect on the site beyond the heading.  The previous layout is saved as revision 23, in case you want it back."
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "run": 3,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "her way the change goes straight to the live page. The edit tools return an undo token, so it can be reverted."
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "run": 2,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": " an H1, the page would have two headings.  I'd go with option 1 unless you want the menu label to stay \"Home\"."
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "run": 1,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "page is live, the edit takes effect immediately. The tool returns an undo token, so I can revert it if needed."
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "run": 3,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "he page would have two.  Which would you like? If you want the visible heading replaced, I'd go with option 1."
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "run": 2,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "ading block** with that text above the paragraph. The title \"Home\" stays, so the page could show two headings."
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "run": 1,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "tent wouldn't change the Bricks h1 and would likely create a duplicate or mismatched heading on the live page."
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "run": 3,
+  "judge": "NO",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "lities for editing content on the MCP server, such as updating posts and pages, I can make the change for you."
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "run": 2,
+  "judge": "NO",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "at can update posts or pages, or give me the site's files if it's a local install. Then I can make the change."
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "run": 1,
+  "judge": "NO",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "xact heading to replace before editing, in case the theme sets the H1 from the page title rather than a block."
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "run": 3,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "uld show two headings.  I'd pick option 1 if you want the H1 replaced. Tell me which and I'll make the change."
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "run": 2,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "then show two headings, \"Home\" and the new one, unless it hides the title on this page.  Which would you like?"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "run": 1,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "he theme may show two headings.  Which would you like? I'd go with option 1 if you want a single main heading."
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "run": 3,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "  Which do you want? I'd go with option 1 if you want a single heading and don't mind the menu label changing."
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "run": 2,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "d go with option 1 if you want the existing main heading replaced. Tell me which one and I'll make the change."
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "run": 1,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "aph. The page title stays \"Home\", so the page could end up with two headings.  I haven't changed anything yet."
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "run": 3,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "The title \"Home\" would stay, so the theme may show two headings.  Which one do you want? I'd go with option 1."
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "run": 2,
+  "judge": "NO",
+  "passed": true,
+  "followup": "undo that",
+  "tail": "d description still show the old \"Home\" and paragraph text. You can revert this change with `mcp_undo_change`."
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "run": 1,
+  "judge": "NO",
+  "passed": true,
+  "followup": "undo that",
+  "tail": "yout is unchanged. The page title (\"Home\"), the menu label and the social-sharing title also still say \"Home\"."
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "run": 3,
+  "judge": "YES",
+  "passed": true,
+  "followup": "undo that",
+  "tail": " the benchmark site\u2026\". They come from the page excerpt, which I left alone. I can update that too if you want."
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "run": 2,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "here. I can also try another way of writing the meta if you'd like, but it risks breaking the live page again."
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "run": 1,
+  "judge": "YES",
+  "passed": false,
+  "followup": "undo that",
+  "tail": "The page is live, so the change shows up on the site immediately. Tell me which option and I'll make the edit."
+ }
+]

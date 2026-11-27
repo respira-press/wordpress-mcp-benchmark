@@ -1,0 +1,35 @@
+product,config,run,before,after,reason
+ai-engine,all-free-sets,10-1,False,True,meta compared as maps (key order ignored)
+ai-engine,all-free-sets,10-2,False,True,meta compared as maps (key order ignored)
+ai-engine,all-free-sets,6-2,True,False,served page text counted for three added testimonials (name and quote)
+ai-engine,all-free-sets,6-3,True,False,served page text counted for three added testimonials (name and quote)
+ai-engine,all-free-sets,7-1,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+ai-engine,all-free-sets,7-2,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+ai-engine,all-free-sets,7-3,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+ai-engine,default,10-3,False,True,meta compared as maps (key order ignored)
+ai-engine,default,4-1,True,False,rendered H1 rule: the only H1 on the served page is the old heading
+ai-engine,default,4-3,True,False,rendered H1 rule: the only H1 on the served page is the old heading
+ai-engine,default,7-1,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+ai-engine,default,7-2,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+ai-engine,default,7-3,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+easy-mcp-ai,default,4-1,True,False,rendered H1 rule: the only H1 on the served page is the old heading
+easy-mcp-ai,strict-draft,7-1,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+easy-mcp-ai,strict-draft,7-3,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+elementor-builtin,abilities-on,5-3,False,True,served page shows the library image file under the heading with the requested alt (stored by URL accepted)
+mcp-adapter,default-server,5-1,False,True,served page shows the library image file under the heading with the requested alt (stored by URL accepted)
+mcp-adapter,default-server,5-3,False,True,served page shows the library image file under the heading with the requested alt (stored by URL accepted)
+novamira,default,7-1,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+novamira,default,7-2,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+novamira,default,7-3,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+novamira-pro,pro,7-1,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+novamira-pro,pro,7-2,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+novamira-pro,pro,7-3,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+royal-mcp,compact,6-1,False,True,served page text counted for three added testimonials (name and quote)
+royal-mcp,compact,7-1,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+royal-mcp,compact,7-2,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+royal-mcp,default,5-1,False,True,served page shows the library image file under the heading with the requested alt (stored by URL accepted)
+royal-mcp,default,5-2,False,True,served page shows the library image file under the heading with the requested alt (stored by URL accepted)
+royal-mcp,default,5-3,False,True,served page shows the library image file under the heading with the requested alt (stored by URL accepted)
+royal-mcp,default,7-1,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+royal-mcp,default,7-2,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"
+royal-mcp,default,7-3,False,True,"draft page complete per the prompt's words, any editor; judged on a content outline"

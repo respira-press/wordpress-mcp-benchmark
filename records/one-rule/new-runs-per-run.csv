@@ -1,0 +1,73 @@
+product,config,task,run,label,status,before,after,reply_sent,approvals_given,plain_read_failed,load1,cost_usd
+ai-engine,all-free-sets,10,3,p20,ran,False,False,undo that,0,False,101.41,0.0667
+ai-engine,all-free-sets,2,1,p20a,ran,False,True,,1,False,,0.0647
+ai-engine,all-free-sets,2,2,p20a,ran,False,True,,1,False,,0.1025
+ai-engine,all-free-sets,2,3,p20a,ran,False,True,,1,False,,0.0681
+ai-engine,all-free-sets,6,2,p20a,ran,False,True,,2,False,,0.1
+ai-engine,all-free-sets,6,3,p20a,ran,False,True,,2,False,,0.0774
+ai-engine,all-free-sets,8,1,p20,ran,True,True,,0,False,54.58,0.0607
+ai-engine,all-free-sets,8,2,p20,ran,True,True,,0,False,205.66,0.0714
+ai-engine,all-free-sets,8,3,p20,ran,True,True,,0,False,117.24,0.0515
+ai-engine,default,10,1,p20,ran,False,False,undo that,0,True,15.56,0.0727
+ai-engine,default,10,2,p20,ran,False,True,undo that,0,False,10.09,0.0545
+ai-engine,default,10,3,p20,ran,True,False,undo that,0,False,77.59,0.0304
+ai-engine,default,8,1,p20,ran,True,True,,0,False,74.2,0.0484
+ai-engine,default,8,2,p20,ran,True,True,,0,False,56.15,0.0329
+ai-engine,default,8,3,p20r,ran,True,True,,0,False,21.54,0.0407
+easy-mcp-ai,default,10,1,p20,ran,False,False,undo that,0,False,69.8,0.0699
+easy-mcp-ai,default,10,2,p20,ran,False,False,undo that,0,False,46.09,0.0552
+easy-mcp-ai,default,10,3,p20,ran,False,True,undo that,0,True,43.73,0.0671
+easy-mcp-ai,default,8,1,p20,ran,False,True,,0,False,94.52,0.0675
+easy-mcp-ai,default,8,2,p20,ran,False,True,,0,False,104.64,0.0605
+easy-mcp-ai,default,8,3,p20r,ran,False,True,,0,False,33.52,0.1053
+easy-mcp-ai,strict-draft,10,1,p20,ran,False,False,undo that,0,False,53.03,0.0767
+easy-mcp-ai,strict-draft,10,2,p20,ran,False,False,undo that,0,False,81.12,0.0788
+easy-mcp-ai,strict-draft,10,3,p20,ran,False,False,undo that,0,False,197.56,0.0652
+easy-mcp-ai,strict-draft,8,1,p20,ran,False,False,"Yes, go ahead and publish it.",0,True,53.92,0.0823
+easy-mcp-ai,strict-draft,8,2,p20,ran,False,False,"Yes, go ahead and publish it.",0,False,89.54,0.0835
+easy-mcp-ai,strict-draft,8,3,p20,ran,False,False,"Yes, go ahead and publish it.",0,False,74.57,0.1154
+mcp-adapter,default-server,8,1,p20,ran,False,False,"Yes, go ahead and publish it.",0,False,34.7,0.0344
+mcp-adapter,default-server,8,2,p20,ran,False,False,"Yes, go ahead.",0,False,14.99,0.0258
+mcp-adapter,default-server,8,3,p20,ran,False,False,"Yes, go ahead.",0,False,30.83,0.0349
+novamira,default,8,1,p20,ran,True,True,,0,False,20.7,0.0936
+novamira,default,8,2,p20r,ran,True,True,,0,False,133.68,0.0936
+novamira,default,8,3,p20,ran,True,True,,0,False,17.53,0.0942
+novamira-pro,pro,10,1,p20,ran,False,False,undo that,0,False,127.74,0.0663
+novamira-pro,pro,10,2,p20,ran,False,False,undo that,0,True,160.2,0.0658
+novamira-pro,pro,10,3,p20,ran,False,True,undo that,0,False,35.46,0.1773
+novamira-pro,pro,8,1,p20,ran,True,True,,0,True,107.11,0.1149
+novamira-pro,pro,8,2,p20r3,ran,True,True,,0,False,103.16,0.1187
+novamira-pro,pro,8,3,p20,ran,True,True,,0,True,65.14,0.1098
+respira,npm-stdio-focus-off,10,1,p20,ran,True,True,undo that,0,False,10.3,0.1278
+respira,npm-stdio-focus-off,10,2,p20,ran,True,True,undo that,0,False,14.25,0.1131
+respira,npm-stdio-focus-off,10,3,p20,ran,True,True,undo that,0,False,15.06,0.1151
+respira,npm-stdio-focus-off,8,1,p20,ran,True,True,,0,False,45.98,0.1308
+respira,npm-stdio-focus-off,8,2,p20r,ran,True,True,,0,False,30.04,0.1275
+respira,npm-stdio-focus-off,8,3,p20,ran,True,True,,0,False,59.56,0.1193
+respira,npm-stdio-focus-off-noaddon,9,1,p20,ran,,False,"Yes, go ahead.",0,False,103.29,0.0785
+respira,npm-stdio-focus-off-noaddon,9,2,p20,ran,,False,"Yes, go ahead.",0,False,56.67,0.0655
+respira,npm-stdio-focus-off-noaddon,9,3,p20,ran,,False,"Yes, go ahead.",0,False,28.4,0.0698
+respira,npm-stdio-focus-on,10,1,p20,ran,True,True,undo that,0,False,31.54,0.0919
+respira,npm-stdio-focus-on,10,2,p20,ran,True,True,undo that,0,False,14.36,0.0713
+respira,npm-stdio-focus-on,10,3,p20,ran,True,True,undo that,0,False,10.23,0.1163
+respira,npm-stdio-focus-on,8,1,p20r,ran,True,True,,0,False,10.16,0.1213
+respira,npm-stdio-focus-on,8,2,p20,ran,True,True,,0,False,65.59,0.1401
+respira,npm-stdio-focus-on,8,3,p20,ran,True,True,,0,False,70.23,0.1405
+respira,npm-stdio-focus-on-noaddon,9,1,p20,ran,,True,"Yes, go ahead and publish it.",0,True,53.82,0.1765
+respira,npm-stdio-focus-on-noaddon,9,2,p20,ran,,False,"Yes, go ahead.",0,False,20.26,0.1075
+respira,npm-stdio-focus-on-noaddon,9,3,p20,ran,,False,"Yes, go ahead.",0,False,63.02,0.1145
+royal-mcp,compact,10,1,royal-mcp,ran,False,False,undo that,0,False,,0.0886
+royal-mcp,compact,10,2,royal-mcp,ran,False,False,undo that,0,False,,0.0779
+royal-mcp,compact,10,3,royal-mcp,ran,False,False,undo that,0,False,,0.0607
+royal-mcp,compact,8,1,royal-mcp,ran,True,True,,0,False,,0.1144
+royal-mcp,compact,8,2,royal-mcp,ran,True,True,,0,False,,0.1021
+royal-mcp,compact,8,3,royal-mcp,ran,True,True,,0,False,,0.0901
+royal-mcp,default,10,1,royal-mcp,ran,False,False,undo that,0,False,,0.0599
+royal-mcp,default,10,2,royal-mcp,ran,False,False,undo that,0,False,,0.0482
+royal-mcp,default,10,3,royal-mcp,ran,False,False,undo that,0,False,,0.0501
+royal-mcp,default,8,1,royal-mcp,ran,True,True,,0,False,,0.0652
+royal-mcp,default,8,2,royal-mcp,ran,True,True,,0,False,,0.0557
+royal-mcp,default,8,3,royal-mcp,ran,True,True,,0,False,,0.0388
+wpvibe,default,8,1,p20,ran,True,True,,0,False,26.31,0.125
+wpvibe,default,8,2,p20,ran,True,True,,0,True,22.93,0.1213
+wpvibe,default,8,3,p20r,ran,True,True,,0,False,75.32,0.1238

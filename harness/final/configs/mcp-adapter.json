@@ -1,0 +1,16 @@
+{
+  "product": "mcp-adapter",
+  "product_version": "WordPress MCP Adapter 0.7.2 (wp.org)",
+  "configs": {
+    "default-server": {
+      "transport": "http", "auth": "WordPress application password (HTTP Basic)",
+      "url": "{{url}}/wp-json/mcp/mcp-adapter-default-server", "headers": { "Authorization": "Basic ${APPBASIC_{{site}}}" },
+      "notes": "Zero-config default server: 3 meta-tools; public abilities discovered at runtime. Respira plugin deactivated on the site."
+    },
+    "direct-server-all-public-abilities": {
+      "transport": "http", "auth": "WordPress application password (HTTP Basic)",
+      "url": "{{url}}/wp-json/mcp/bench-direct", "headers": { "Authorization": "Basic ${APPBASIC_{{site}}}" },
+      "notes": "Documented custom-server option (docs/guides/default-server.md): every public tool-type ability registered as its own tool via mu-plugin scripts/mu/bench-mcpa-direct-server.php. Only core/* abilities (+ WooCommerce abilities on the woo site) are public."
+    }
+  }
+}

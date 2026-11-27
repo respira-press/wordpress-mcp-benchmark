@@ -1,0 +1,33 @@
+{
+ "product": "royal-mcp",
+ "product_version": "Royal MCP 2.0.1 (wp.org free)",
+ "configs": {
+  "default": {
+   "transport": "http",
+   "auth": "Bearer API key",
+   "url": "{{url}}/wp-json/royal-mcp/v1/mcp",
+   "headers": {
+    "Authorization": "Bearer ${ROYAL_{{site}}}"
+   },
+   "notes": "Enabled, API key auth, no profile header."
+  },
+  "profile-compact": {
+   "transport": "http",
+   "auth": "Bearer API key",
+   "url": "{{url}}/wp-json/royal-mcp/v1/mcp?tools=compact",
+   "headers": {
+    "Authorization": "Bearer ${ROYAL_{{site}}}"
+   },
+   "notes": "Documented endpoint tool profile (?tools=compact, Tool_Profiles in plugin source, readme 2.0.x changelog): compact: 3 routing tools plus a short list of everyday read tools; the rest via execute_tool"
+  },
+  "profile-core": {
+   "transport": "http",
+   "auth": "Bearer API key",
+   "url": "{{url}}/wp-json/royal-mcp/v1/mcp?tools=core",
+   "headers": {
+    "Authorization": "Bearer ${ROYAL_{{site}}}"
+   },
+   "notes": "Documented endpoint tool profile (?tools=core, Tool_Profiles in plugin source, readme 2.0.x changelog): core: wp_*, royal_mcp_*, mcp_* plus routing tools"
+  }
+ }
+}

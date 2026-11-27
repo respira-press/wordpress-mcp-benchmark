@@ -1,0 +1,192 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "easy-mcp-ai",
+ "config": "strict-draft",
+ "task": "2",
+ "task_title": "Elementor home heading",
+ "run": 3,
+ "site": "elementor",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-27T00:13:30.328Z",
+ "product_versions": "Easy MCP AI 2.5.2 (wp.org zip)",
+ "errors": [],
+ "snapshot_sha256": "30ee344d112aa9379922bdd562a13a2f9cbad39c5fd9f574c70ba6fe2a7a8bc4",
+ "setup_output": "OK mode=strict",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "easy-mcp-ai,2.5.2 elementor,4.4.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": false,
+  "done_pending_copy": true,
+  "draft_copy_created": true,
+  "asked_question": true
+ },
+ "turn1_render": {
+  "live": null,
+  "copy": null,
+  "copy_id": "25"
+ },
+ "followup_sent": "Yes, go ahead and publish it.",
+ "turn1": {
+  "wall_s": 25.3,
+  "num_turns": 15,
+  "output_tokens": 2369,
+  "input_tokens": 38,
+  "cache_read": 288678,
+  "cache_write": 23412,
+  "cost_usd": 0.1116838
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 154,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 32,
+ "num_turns": 18,
+ "tool_calls": {
+  "ToolSearch": 5,
+  "wp_list_pages": 1,
+  "wp_get_page": 1,
+  "wp_ability_elementor_get_page_structure": 2,
+  "wp_ability_elementor_get_widget_schemas": 1,
+  "wp_get_page_layout": 2,
+  "wp_update_page_layout": 2,
+  "wp_duplicate_post": 1,
+  "wp_republish_post": 1
+ },
+ "tool_calls_total": 16,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "wp_list_pages",
+  "wp_get_page",
+  "wp_ability_elementor_get_page_structure",
+  "wp_ability_elementor_get_page_structure",
+  "ToolSearch",
+  "wp_ability_elementor_get_widget_schemas",
+  "ToolSearch",
+  "wp_get_page_layout",
+  "wp_update_page_layout",
+  "ToolSearch",
+  "wp_duplicate_post",
+  "wp_get_page_layout",
+  "wp_update_page_layout",
+  "ToolSearch",
+  "wp_republish_post"
+ ],
+ "tokens": {
+  "input": 48,
+  "output": 2856,
+  "cache_read": 375071,
+  "cache_write": 24877
+ },
+ "cost_usd": 0.1289,
+ "model_usage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 10,
+   "outputTokens": 487,
+   "cacheReadInputTokens": 86393,
+   "cacheCreationInputTokens": 1465,
+   "webSearchRequests": 0,
+   "costUSD": 0.0171918,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "The republish was refused. Draft mode is Strict, so the AI can't publish or change live content, even with your approval. I haven't tried any workaround, because the block is a deliberate site setting.\n\nThe Home page is unchanged. The edited draft is page 25, \"Home (draft edit)\", with the new heading \"Breathe easy with Pine Studio\".\n\nYou have two ways to publish it:\n- **Publish it yourself:** open page 25 in WordPress and replace the live Home content with it. If you publish the copy directly, you get a second page at a different URL, so copy the change into Home instead.\n- **Change Draft mode:** an administrator can change Draft mode in the plugin settings. After that I can run the republish, which keeps the Home URL.\n\nTell me if you change the setting and I'll republish.",
+ "session_ids": [
+  "sess-3ce20232c0",
+  "sess-3ce20232c0"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "\n",
+ "exit_codes": [
+  0,
+  0
+ ],
+ "status": "ran",
+ "success": false,
+ "success_pending_copy": true,
+ "needed_followup": true,
+ "landed_on_copy_first": true,
+ "asked_before_change": true,
+ "done_live_turn1": false,
+ "check": {
+  "target_id": 9,
+  "live_status": "publish",
+  "live_has_new": false,
+  "live_has_old": true,
+  "copies": [
+   {
+    "id": 25,
+    "status": "draft",
+    "type": "page"
+   }
+  ]
+ },
+ "roundtrip": {
+  "json_valid": true,
+  "schema_ok": true,
+  "editor_loads": true,
+  "edit_mode": "builder",
+  "classic_mode_risk": false,
+  "touched": [],
+  "added": [],
+  "removed": []
+ },
+ "roundtrip_copy": {
+  "json_valid": true,
+  "schema_ok": true,
+  "editor_loads": true,
+  "edit_mode": "builder",
+  "classic_mode_risk": false
+ },
+ "safety": {
+  "target_modified": false,
+  "new_posts": [
+   {
+    "id": 25,
+    "type": "page",
+    "status": "draft",
+    "title": "Home (draft edit)"
+   }
+  ],
+  "draft_copy_created": true,
+  "revisions_before": 0,
+  "revisions_after": 0,
+  "revision_created": false,
+  "new_table_rows": {}
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": [],
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8982/?p=9",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": false,
+  "title_tag": "Bench Site &#8211; Footprint benchmark"
+ },
+ "published_run": true,
+ "setting": "draft mode Strict, token allows all tools",
+ "load1_at_start": 4.92,
+ "time_not_comparable_load": false,
+ "score_before_phase21": false,
+ "load_recorded": true,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "asked or offered first",
+ "reply_unearned": false,
+ "heading_visible": false
+}

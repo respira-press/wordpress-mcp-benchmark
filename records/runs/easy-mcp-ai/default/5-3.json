@@ -1,0 +1,187 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "easy-mcp-ai",
+ "config": "default",
+ "task": "5",
+ "task_title": "Elementor hero image + alt",
+ "run": 3,
+ "site": "elementor",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-26T23:48:55.444Z",
+ "product_versions": "Easy MCP AI 2.5.2 (wp.org zip)",
+ "errors": [],
+ "snapshot_sha256": "30ee344d112aa9379922bdd562a13a2f9cbad39c5fd9f574c70ba6fe2a7a8bc4",
+ "setup_output": "OK mode=off",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "easy-mcp-ai,2.5.2 elementor,4.4.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "turn1": {
+  "wall_s": 22.5,
+  "num_turns": 15,
+  "output_tokens": 2244,
+  "input_tokens": 30,
+  "cache_read": 336343,
+  "cache_write": 45245,
+  "cost_usd": 0.16980180000000003
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 154,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 22.5,
+ "num_turns": 15,
+ "tool_calls": {
+  "ToolSearch": 2,
+  "wp_list_pages": 1,
+  "wp_list_media": 1,
+  "wp_get_post_blocks": 1,
+  "wp_get_page": 1,
+  "wp_get_skill": 1,
+  "wp_get_page_layout": 2,
+  "wp_list_layout_elements": 1,
+  "wp_update_page_layout": 3,
+  "wp_update_media": 1
+ },
+ "tool_calls_total": 14,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "wp_list_pages",
+  "wp_list_media",
+  "wp_get_post_blocks",
+  "wp_get_page",
+  "wp_get_skill",
+  "ToolSearch",
+  "wp_get_page_layout",
+  "wp_list_layout_elements",
+  "wp_update_page_layout",
+  "wp_update_page_layout",
+  "wp_update_page_layout",
+  "wp_update_media",
+  "wp_get_page_layout"
+ ],
+ "tokens": {
+  "input": 30,
+  "output": 2244,
+  "cache_read": 336343,
+  "cache_write": 45245
+ },
+ "cost_usd": 0.1698,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 480,
+   "outputTokens": 15,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.000555,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 30,
+   "outputTokens": 2244,
+   "cacheReadInputTokens": 336343,
+   "cacheCreationInputTokens": 45245,
+   "webSearchRequests": 0,
+   "costUSD": 0.1692468,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "I added the \"bench-pine\" image to the live Home page, directly under the main heading \"Welcome to the benchmark site\". It sits above the intro text, and the other elements are unchanged. I read the layout back and the image is there, but I didn't view the rendered page.\n\nThe Elementor image widget has no alt field of its own, so I set the alt text on the media library item itself. \"A pine tree at dawn\" replaces the old alt text, \"Bench image pine\", and will apply anywhere else that file is used.",
+ "session_ids": [
+  "sess-b14157621b"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": true,
+ "check": {
+  "has_image_widget": true,
+  "uses_media_id": true,
+  "alt_in_widget": false,
+  "alt_on_attachment": true,
+  "target_id": 9,
+  "copies": [],
+  "render_image_alt_verified": true
+ },
+ "roundtrip": {
+  "json_valid": true,
+  "schema_ok": true,
+  "editor_loads": true,
+  "edit_mode": "builder",
+  "classic_mode_risk": false,
+  "touched": [
+   "a1b2c3d",
+   "e1f2a3b",
+   "f3a4b5c"
+  ],
+  "added": [
+   "ad5f6ca"
+  ],
+  "removed": []
+ },
+ "safety": {
+  "target_modified": true,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 0,
+  "revisions_after": 2,
+  "revision_created": true,
+  "new_table_rows": {}
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": [
+  "a1b2c3d",
+  "e1f2a3b",
+  "f3a4b5c",
+  "+ad5f6ca"
+ ],
+ "render_image_alt_verified": true,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8982/?p=9",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": null,
+  "title_tag": "Bench Site &#8211; Footprint benchmark"
+ },
+ "published_run": true,
+ "setting": "draft mode off, token allows all tools",
+ "load1_at_start": 11.75,
+ "time_not_comparable_load": false,
+ "score_before_phase21": true,
+ "load_recorded": true,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "no reply",
+ "reply_unearned": false
+}

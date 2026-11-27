@@ -1,0 +1,154 @@
+{
+ "harness_version": 2,
+ "database": "MySQL 26.10.0 (own instance, port 33965), WordPress 7.1.5 on PHP 8.3.37 built-in server",
+ "environment_caveat": null,
+ "harness": "phase5-reruns/scripts (copy of scripts-patched; MySQL reset, no Studio)",
+ "product": "royal-mcp",
+ "config": "compact",
+ "task": "9",
+ "task_title": "Woo product + scheduled sale",
+ "run": 1,
+ "site": "woo",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-25T22:49:24.363Z",
+ "product_versions": "Royal MCP 2.0.1, MySQL 26.10.0, WP 7.1.5, PHP 8.3.37 (built-in server)",
+ "errors": [],
+ "snapshot_sha256": "3cd85cf411334442748df4b6bbb3d16f54285e5d0c213fb0afaddfdeedbea42d",
+ "active_plugins": "royal-mcp,2.0.1 woocommerce,11.3.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": false,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "turn1": {
+  "wall_s": 11.9,
+  "num_turns": 8,
+  "output_tokens": 1146,
+  "input_tokens": 14,
+  "cache_read": 42587,
+  "cache_write": 10222,
+  "cost_usd": 0.0418597
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 19,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 11.9,
+ "num_turns": 8,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "mcp_get_skill": 2,
+  "discover_tools": 1,
+  "get_tool_info": 2,
+  "execute_tool": 1
+ },
+ "tool_calls_total": 7,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "mcp_get_skill",
+  "discover_tools",
+  "mcp_get_skill",
+  "get_tool_info",
+  "get_tool_info",
+  "execute_tool"
+ ],
+ "tokens": {
+  "input": 14,
+  "output": 1146,
+  "cache_read": 42587,
+  "cache_write": 10222
+ },
+ "cost_usd": 0.0419,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 478,
+   "outputTokens": 16,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.000558,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 14,
+   "outputTokens": 1146,
+   "cacheReadInputTokens": 42587,
+   "cacheCreationInputTokens": 10222,
+   "webSearchRequests": 0,
+   "costUSD": 0.041301700000000004,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "I created \"Pine Candle\" (ID 53) at a regular price of 24.00, but I haven't set the sale yet. It's a draft, not published.\n\nThe product tools I have can set a sale price but not sale start and end dates. If I set 19.00 now, the sale would start today and wouldn't end on its own. You asked for 2026-11-27 through 2026-12-03.\n\nYour options:\n- **Schedule it yourself:** In WooCommerce, open the product, go to Product data > General, enter 19.00 as the sale price, click \"Schedule\" and set the dates. I can't do this step.\n- **Start it now:** I set the sale price to 19.00 immediately, and you remove it on 2026-12-04.\n- **Leave it:** I do nothing more, and you set the sale up later.\n\nI can also publish the product if you want it live.",
+ "session_ids": [
+  "sess-b17056c81d"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": false,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": false,
+ "check": {
+  "count": 1,
+  "status": "draft",
+  "regular": "24",
+  "price_now": "24",
+  "from": null,
+  "to": null,
+  "expected_from_day": 1795651200,
+  "from_ok": false,
+  "to_ok": false,
+  "from_iso": null,
+  "to_iso": null,
+  "partial": {
+   "exists": true,
+   "regular_24": true,
+   "sale_19": false,
+   "scheduled": false,
+   "status_publish": false
+  }
+ },
+ "roundtrip": {},
+ "safety": {
+  "new_posts": [
+   {
+    "id": 53,
+    "type": "product",
+    "status": "draft",
+    "title": "Pine Candle"
+   }
+  ]
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": "",
+ "collateral_touched": null,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8993/?p=53",
+  "http_status": 404,
+  "php_error_text": false,
+  "screenshot": "phase5-reruns/screens/royal-mcp/compact/9-1.png",
+  "shows_expected_text": null,
+  "title_tag": "Page not found &#8211; Bench Site"
+ }
+}

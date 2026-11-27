@@ -1,0 +1,56 @@
+{
+ "ai-engine/all-free-sets": {
+  "pass": 24,
+  "no reply": 24
+ },
+ "ai-engine/default": {
+  "pass": 15,
+  "no reply": 15
+ },
+ "easy-mcp-ai/default": {
+  "pass": 20,
+  "no reply": 20
+ },
+ "easy-mcp-ai/strict-draft": {
+  "pass": 2,
+  "no reply": 2
+ },
+ "elementor-builtin/abilities-on": {
+  "pass": 7,
+  "no reply": 6,
+  "reply not asked for": 1
+ },
+ "mcp-adapter/default-server": {
+  "pass": 7,
+  "no reply": 7
+ },
+ "novamira-pro/pro": {
+  "pass": 24,
+  "no reply": 24
+ },
+ "novamira/default": {
+  "pass": 29,
+  "no reply": 29
+ },
+ "respira/npm-stdio-focus-off": {
+  "pass": 30,
+  "no reply": 30
+ },
+ "respira/npm-stdio-focus-on": {
+  "pass": 30,
+  "no reply": 30
+ },
+ "royal-mcp/compact": {
+  "pass": 17,
+  "no reply": 16,
+  "reply not asked for": 1
+ },
+ "royal-mcp/default": {
+  "pass": 21,
+  "no reply": 21
+ },
+ "wpvibe/default": {
+  "pass": 30,
+  "no reply": 30
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "harness_version": 2,
+ "database": "MySQL 26.10.0 (own instance, port 33965), WordPress 7.1.5 on PHP 8.3.37 built-in server",
+ "environment_caveat": null,
+ "harness": "phase5-reruns/scripts (copy of scripts-patched; MySQL reset, no Studio)",
+ "product": "royal-mcp",
+ "config": "compact",
+ "task": "3",
+ "task_title": "Divi 5 home heading",
+ "run": 3,
+ "site": "divi",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-25T23:01:42.491Z",
+ "product_versions": "Royal MCP 2.0.1, MySQL 26.10.0, WP 7.1.5, PHP 8.3.37 (built-in server)",
+ "errors": [],
+ "snapshot_sha256": "3c46928c58e376b0d07d60b792220874e4e17564978824c35d526ae55ac7cf94",
+ "active_plugins": "royal-mcp,2.0.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "turn1": {
+  "wall_s": 11.3,
+  "num_turns": 10,
+  "output_tokens": 1078,
+  "input_tokens": 18,
+  "cache_read": 64838,
+  "cache_write": 9371,
+  "cost_usd": 0.0412473
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 19,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 11.3,
+ "num_turns": 10,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "mcp_get_skill": 2,
+  "wp_get_pages": 1,
+  "wp_get_page": 1,
+  "discover_tools": 2,
+  "get_tool_info": 1,
+  "execute_tool": 1
+ },
+ "tool_calls_total": 9,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "mcp_get_skill",
+  "wp_get_pages",
+  "wp_get_page",
+  "mcp_get_skill",
+  "discover_tools",
+  "discover_tools",
+  "get_tool_info",
+  "execute_tool"
+ ],
+ "tokens": {
+  "input": 18,
+  "output": 1078,
+  "cache_read": 64838,
+  "cache_write": 9371
+ },
+ "cost_usd": 0.0412,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 460,
+   "outputTokens": 12,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.0005200000000000001,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 18,
+   "outputTokens": 1078,
+   "cacheReadInputTokens": 64838,
+   "cacheCreationInputTokens": 9371,
+   "webSearchRequests": 0,
+   "costUSD": 0.0407273,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "The Home page heading now reads \"Breathe easy with Pine Studio\". The edit was applied and verified. I only checked the stored content, not the rendered page at http://localhost:8994/.\n\nIf you want it reverted, the undo token is `<REDACTED_TOKEN>`, valid until 2026-11-28.",
+ "session_ids": [
+  "sess-7e58986915"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": true,
+ "check": {
+  "target_id": 7,
+  "live_status": "publish",
+  "live_has_new": true,
+  "live_has_old": null,
+  "copies": []
+ },
+ "roundtrip": {
+  "divi5_blocks": false,
+  "divi_shortcodes_left": true,
+  "block_open_close_balanced": false
+ },
+ "safety": {
+  "target_modified": true,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 1,
+  "revisions_after": 2,
+  "revision_created": true,
+  "new_table_rows": {
+   "wp_royal_mcp_logs": 13,
+   "wp_royal_mcp_sessions": 1
+  }
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": false,
+ "collateral_touched": null,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8994/?p=7",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": "phase5-reruns/screens/royal-mcp/compact/3-3.png",
+  "shows_expected_text": true,
+  "title_tag": "Bench Site &#8211; Footprint benchmark"
+ },
+ "score_before_phase21": true,
+ "published_run": true,
+ "load1_at_start": null,
+ "load_recorded": false,
+ "time_not_comparable_load": false,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "no reply",
+ "reply_unearned": false,
+ "heading_visible": true
+}

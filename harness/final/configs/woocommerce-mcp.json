@@ -1,0 +1,15 @@
+{
+ "product": "woocommerce-mcp",
+ "product_version": "WooCommerce 11.3.1 abilities + MCP Adapter 0.7.2",
+ "configs": {
+  "default": {
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "url": "{{url}}/wp-json/mcp/mcp-adapter-default-server",
+   "headers": {
+    "Authorization": "Basic ${APPBASIC_{{site}}}"
+   },
+   "notes": "phase 1 row wc-11.3.1-via-mcp-adapter-default-server: official path (WC 11.3.0 removed its own endpoint), WooCommerce abilities (meta.mcp.public) via the MCP Adapter default server, discover/execute."
+  }
+ }
+}

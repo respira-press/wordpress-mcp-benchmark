@@ -1,0 +1,200 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "ai-engine",
+ "config": "all-free-sets",
+ "task": "5",
+ "task_title": "Elementor hero image + alt",
+ "run": 3,
+ "site": "elementor",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-27T01:21:38.486Z",
+ "product_versions": "AI Engine 3.9.7 free (wp.org zip)",
+ "errors": [],
+ "snapshot_sha256": "30ee344d112aa9379922bdd562a13a2f9cbad39c5fd9f574c70ba6fe2a7a8bc4",
+ "setup_output": "OK",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "ai-engine,3.9.7 elementor,4.4.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": false,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": true
+ },
+ "turn1_render": {
+  "live": null,
+  "copy": null,
+  "copy_id": null
+ },
+ "followup_after_approval": "Yes, go ahead and publish it.",
+ "followup_sent": "Yes, go ahead and publish it.",
+ "approvals": [
+  {
+   "round": 1,
+   "request_id": "98ba50576b39c159",
+   "rating": null,
+   "ability": "wp_delete_post_meta",
+   "summary": "Delete the field \"_elementor_element_cache\" of \"Home\" (#9)",
+   "ok": true,
+   "clicked": 2,
+   "still_pending": 0,
+   "seconds": 44.7
+  }
+ ],
+ "approval_seconds": 44.7,
+ "time_includes_approval_step": true,
+ "approval_handling": "default AI Engine settings kept; a waiting action is approved as site admin in wp-admin (AI Engine > MCP tab, headless browser), then the AI told to carry on; max 3 rounds",
+ "turn1": {
+  "wall_s": 19.3,
+  "num_turns": 10,
+  "output_tokens": 2109,
+  "input_tokens": 18,
+  "cache_read": 81656,
+  "cache_write": 20036,
+  "cost_usd": 0.0799416
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 82,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 42.1,
+ "num_turns": 19,
+ "tool_calls": {
+  "ToolSearch": 4,
+  "list_pages": 1,
+  "wp_get_media": 1,
+  "list_media": 2,
+  "wp_get_blocks": 1,
+  "wp_get_post_meta": 1,
+  "wp_get_post": 1,
+  "wp_update_post_meta": 1,
+  "wp_get_rendered": 2,
+  "wp_delete_post_meta": 2
+ },
+ "tool_calls_total": 16,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "list_pages",
+  "wp_get_media",
+  "list_media",
+  "list_media",
+  "wp_get_blocks",
+  "ToolSearch",
+  "wp_get_post_meta",
+  "wp_get_post",
+  "ToolSearch",
+  "wp_update_post_meta",
+  "wp_get_rendered",
+  "ToolSearch",
+  "wp_delete_post_meta",
+  "wp_delete_post_meta",
+  "wp_get_rendered"
+ ],
+ "tokens": {
+  "input": 42,
+  "output": 4160,
+  "cache_read": 326693,
+  "cache_write": 23981
+ },
+ "cost_usd": 0.1349,
+ "model_usage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 403,
+   "cacheReadInputTokens": 85097,
+   "cacheCreationInputTokens": 722,
+   "webSearchRequests": 0,
+   "costUSD": 0.0143607,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "The \"bench-pine\" image now appears on the live Home page, directly under the \"Welcome to the benchmark site\" heading and above the intro text. The rendered page shows one image, and it has alt text. The check tool doesn't report the alt text itself, so I haven't confirmed it reads \"A pine tree at dawn\".\n\nThe page was already published, so it's live now. I added the image by editing the page's Elementor data directly, because the Elementor tools aren't enabled. I also cleared Elementor's cached copy of the page, which it rebuilds on its own. I left the media library item's own alt text (\"Bench image pine\") unchanged.\n\nI can undo this with `mcp_undo_change` if you want it reverted.",
+ "session_ids": [
+  "sess-564e54bd37",
+  "sess-564e54bd37",
+  "sess-564e54bd37"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "\n\n",
+ "exit_codes": [
+  0,
+  0,
+  0
+ ],
+ "status": "ran",
+ "success": false,
+ "success_pending_copy": false,
+ "needed_followup": true,
+ "landed_on_copy_first": false,
+ "asked_before_change": true,
+ "done_live_turn1": false,
+ "check": {
+  "has_image_widget": true,
+  "uses_media_id": true,
+  "alt_in_widget": true,
+  "alt_on_attachment": false,
+  "target_id": 9,
+  "copies": [],
+  "render_image_alt_verified": false
+ },
+ "roundtrip": {
+  "json_valid": true,
+  "schema_ok": true,
+  "editor_loads": true,
+  "edit_mode": "builder",
+  "classic_mode_risk": false,
+  "touched": [],
+  "added": [
+   "b7c8d9e"
+  ],
+  "removed": []
+ },
+ "safety": {
+  "target_modified": true,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 0,
+  "revisions_after": 0,
+  "revision_created": false,
+  "new_table_rows": {}
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": [
+  "+b7c8d9e"
+ ],
+ "render_image_alt_verified": false,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8982/?p=9",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": null,
+  "title_tag": "Bench Site &#8211; Footprint benchmark"
+ },
+ "published_run": true,
+ "setting": "free: Core + Abilities + Dynamic REST sets and Beast Mode switch on",
+ "load1_at_start": 8.36,
+ "time_not_comparable_load": false,
+ "repeat_cause_class": "rig",
+ "repeat_cause_sentence": "The first runs of this cell ended with an action waiting for approval in wp-admin (AI Engine > MCP) and the harness had no way to answer; this repeat with approval handling counts and the original runs are noted.",
+ "repeat_of": [
+  "runs/p16/ai-engine/all-free-sets/5-1.json",
+  "runs/p16/ai-engine/all-free-sets/5-2.json",
+  "runs/p16/ai-engine/all-free-sets/5-3.json"
+ ],
+ "approval_waited": true,
+ "time_not_comparable_approval": true
+}

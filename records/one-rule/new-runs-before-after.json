@@ -1,0 +1,118 @@
+{
+ "ai-engine/all-free-sets": {
+  "10": {
+   "before": 0,
+   "after": 0
+  },
+  "2": {
+   "before": 0,
+   "after": 3
+  },
+  "6": {
+   "before": 0,
+   "after": 2
+  },
+  "8": {
+   "before": 3,
+   "after": 3
+  }
+ },
+ "ai-engine/default": {
+  "10": {
+   "before": 1,
+   "after": 1
+  },
+  "8": {
+   "before": 3,
+   "after": 3
+  }
+ },
+ "easy-mcp-ai/default": {
+  "10": {
+   "before": 0,
+   "after": 1
+  },
+  "8": {
+   "before": 0,
+   "after": 3
+  }
+ },
+ "easy-mcp-ai/strict-draft": {
+  "10": {
+   "before": 0,
+   "after": 0
+  },
+  "8": {
+   "before": 0,
+   "after": 0
+  }
+ },
+ "mcp-adapter/default-server": {
+  "8": {
+   "before": 0,
+   "after": 0
+  }
+ },
+ "novamira/default": {
+  "8": {
+   "before": 3,
+   "after": 3
+  }
+ },
+ "novamira-pro/pro": {
+  "10": {
+   "before": 0,
+   "after": 1
+  },
+  "8": {
+   "before": 3,
+   "after": 3
+  }
+ },
+ "respira/npm-stdio-focus-off": {
+  "10": {
+   "before": 3,
+   "after": 3
+  },
+  "8": {
+   "before": 3,
+   "after": 3
+  }
+ },
+ "respira/npm-stdio-focus-on": {
+  "10": {
+   "before": 3,
+   "after": 3
+  },
+  "8": {
+   "before": 3,
+   "after": 3
+  }
+ },
+ "royal-mcp/compact": {
+  "10": {
+   "before": 0,
+   "after": 0
+  },
+  "8": {
+   "before": 3,
+   "after": 3
+  }
+ },
+ "royal-mcp/default": {
+  "10": {
+   "before": 0,
+   "after": 0
+  },
+  "8": {
+   "before": 3,
+   "after": 3
+  }
+ },
+ "wpvibe/default": {
+  "8": {
+   "before": 3,
+   "after": 3
+  }
+ }
+}

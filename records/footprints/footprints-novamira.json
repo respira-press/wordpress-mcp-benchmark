@@ -1,0 +1,225 @@
+{
+ "products": [
+  "novamira",
+  "novamira-pro"
+ ],
+ "results": [
+  {
+   "product": "novamira-pro",
+   "version": "Novamira 2.0.0 + Novamira Pro 2.0.0 (Starter plan)",
+   "config": "pro",
+   "site": "elementor",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 4,
+   "bytes": {
+    "initialize": 299,
+    "instructions": 66,
+    "tools_list": 10181,
+    "total": 10480
+   },
+   "tokens": {
+    "estimate_4_55": 2303,
+    "o200k": 2337,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 3174,
+     "baseline": 9,
+     "difference": 3165
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T02:17:01.424Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens claude-sonnet-5-5",
+   "notes": "Pro adds no tools (same list as Free)",
+   "raw": "raw/novamira-pro/pro/elementor.json"
+  },
+  {
+   "product": "novamira-pro",
+   "version": "Novamira 2.0.0 + Novamira Pro 2.0.0 (Starter plan)",
+   "config": "pro",
+   "site": "woo",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 4,
+   "bytes": {
+    "initialize": 299,
+    "instructions": 66,
+    "tools_list": 10181,
+    "total": 10480
+   },
+   "tokens": {
+    "estimate_4_55": 2303,
+    "o200k": 2337,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 3174,
+     "baseline": 9,
+     "difference": 3165
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T02:17:31.700Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens claude-sonnet-5-5",
+   "notes": "Pro adds no tools (same list as Free)",
+   "raw": "raw/novamira-pro/pro/woo.json"
+  },
+  {
+   "product": "novamira",
+   "version": "Novamira 2.0.0 (GitHub release zip, free)",
+   "config": "default",
+   "site": "bricks",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 4,
+   "bytes": {
+    "initialize": 299,
+    "instructions": 66,
+    "tools_list": 10181,
+    "total": 10480
+   },
+   "tokens": {
+    "estimate_4_55": 2303,
+    "o200k": 2337,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 3174,
+     "baseline": 9,
+     "difference": 3165
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T02:16:32.389Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/novamira/default/bricks.json"
+  },
+  {
+   "product": "novamira",
+   "version": "Novamira 2.0.0 (GitHub release zip, free)",
+   "config": "default",
+   "site": "divi",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 4,
+   "bytes": {
+    "initialize": 299,
+    "instructions": 66,
+    "tools_list": 10181,
+    "total": 10480
+   },
+   "tokens": {
+    "estimate_4_55": 2303,
+    "o200k": 2337,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 3174,
+     "baseline": 9,
+     "difference": 3165
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T02:16:13.196Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/novamira/default/divi.json"
+  },
+  {
+   "product": "novamira",
+   "version": "Novamira 2.0.0 (GitHub release zip, free)",
+   "config": "default",
+   "site": "elementor",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 4,
+   "bytes": {
+    "initialize": 299,
+    "instructions": 66,
+    "tools_list": 10181,
+    "total": 10480
+   },
+   "tokens": {
+    "estimate_4_55": 2303,
+    "o200k": 2337,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 3174,
+     "baseline": 9,
+     "difference": 3165
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T02:15:30.064Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/novamira/default/elementor.json"
+  },
+  {
+   "product": "novamira",
+   "version": "Novamira 2.0.0 (GitHub release zip, free)",
+   "config": "default",
+   "site": "plain",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 4,
+   "bytes": {
+    "initialize": 299,
+    "instructions": 66,
+    "tools_list": 10181,
+    "total": 10480
+   },
+   "tokens": {
+    "estimate_4_55": 2303,
+    "o200k": 2337,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 3174,
+     "baseline": 9,
+     "difference": 3165
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T02:15:10.038Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/novamira/default/plain.json"
+  },
+  {
+   "product": "novamira",
+   "version": "Novamira 2.0.0 (GitHub release zip, free)",
+   "config": "default",
+   "site": "woo",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 4,
+   "bytes": {
+    "initialize": 299,
+    "instructions": 66,
+    "tools_list": 10181,
+    "total": 10480
+   },
+   "tokens": {
+    "estimate_4_55": 2303,
+    "o200k": 2337,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 3174,
+     "baseline": 9,
+     "difference": 3165
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T02:15:50.913Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/novamira/default/woo.json"
+  }
+ ]
+}

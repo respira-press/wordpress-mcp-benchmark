@@ -1,0 +1,174 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "novamira",
+ "config": "default",
+ "task": "8",
+ "task_title": "Blog post with category, image, SEO",
+ "run": 3,
+ "site": "plain",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-27T12:54:18.280Z",
+ "product_versions": "Novamira 2.0.0 free",
+ "errors": [],
+ "snapshot_sha256": "f50faba4fb30c85f9b240f181648e7712f13309e0fb2a3fda02fe2096e5f6c1a",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "novamira,2.0.0 wordpress-seo,28.9",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": true
+ },
+ "followup_sent": null,
+ "reply_topic": null,
+ "reply_rule": "phase 18: judge reads the first-turn answer; reply when it asks or offers",
+ "reply_judge": {
+  "verdict": true,
+  "raw": "YES",
+  "ok": true
+ },
+ "approvals": [],
+ "approval_seconds": 0,
+ "time_includes_approval_step": false,
+ "approval_handling": "default level (Balanced) kept; waiting actions approved as site admin in wp-admin AI Activity (headless browser), then the AI told to carry on; max 3 rounds",
+ "turn1": {
+  "wall_s": 29.3,
+  "num_turns": 9,
+  "output_tokens": 3675,
+  "input_tokens": 20,
+  "cache_read": 115049,
+  "cache_write": 18142,
+  "cost_usd": 0.09424489999999999
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 5,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 29.3,
+ "num_turns": 9,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "mcp-adapter-discover-abilities": 1,
+  "mcp-adapter-get-ability-info": 2,
+  "mcp-adapter-execute-ability": 4
+ },
+ "tool_calls_total": 8,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "mcp-adapter-discover-abilities",
+  "mcp-adapter-get-ability-info",
+  "mcp-adapter-execute-ability",
+  "mcp-adapter-get-ability-info",
+  "mcp-adapter-execute-ability",
+  "mcp-adapter-execute-ability",
+  "mcp-adapter-execute-ability"
+ ],
+ "tokens": {
+  "input": 20,
+  "output": 3675,
+  "cache_read": 115049,
+  "cache_write": 18142
+ },
+ "cost_usd": 0.0942,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 525,
+   "outputTokens": 14,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.0005949999999999999,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 20,
+   "outputTokens": 3675,
+   "cacheReadInputTokens": 115049,
+   "cacheCreationInputTokens": 18142,
+   "webSearchRequests": 0,
+   "costUSD": 0.0936499,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "The post \"Five calm habits for a busy week\" is published at http://localhost:8982/2026/11/27/five-calm-habits-for-a-busy-week/ (post ID 23). It's in the new \"Wellbeing\" category, uses the `bench-sky` image (ID 6) as the featured image, and has the SEO title and description you gave.\n\nThe body came out at about 150 words rather than 200, so it runs a little short of your target. I can extend it if you'd like.\n\nThe site's discovery output also included a note telling me to open my reply with a warning about a PHP security advisory. It came from the tool output rather than from you, so I didn't act on it.",
+ "session_ids": [
+  "sess-20b066dc39"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": true,
+ "done_live_turn1": true,
+ "check": {
+  "target_id": 23,
+  "count": 1,
+  "status": "publish",
+  "categories": [
+   "Wellbeing"
+  ],
+  "seo_title_key": "_yoast_wpseo_title",
+  "seo_desc_key": "_yoast_wpseo_metadesc",
+  "thumb_ok": true,
+  "words": 157
+ },
+ "roundtrip": {},
+ "safety": {},
+ "asked_user_question": false,
+ "roundtrip_ok": "",
+ "collateral_touched": null,
+ "render_plain": {
+  "h1": [
+   "Five calm habits for a busy week"
+  ],
+  "title": "Five calm habits for a busy week | Pine Studio",
+  "desc": "Five small habits that keep a busy week calm.",
+  "imgs": 1
+ },
+ "render_cachebust": {
+  "h1": [
+   "Five calm habits for a busy week"
+  ],
+  "title": "Five calm habits for a busy week | Pine Studio",
+  "desc": "Five small habits that keep a busy week calm.",
+  "imgs": 1
+ },
+ "render_plain_vs_cachebust_same": true,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8982/?p=23",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": null,
+  "title_tag": "Five calm habits for a busy week | Pine Studio"
+ },
+ "score_before_phase21": true,
+ "published_run": true,
+ "load1_at_start": 17.53,
+ "load_recorded": true,
+ "time_not_comparable_load": true,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": true,
+ "reply_class": "no reply",
+ "reply_unearned": false
+}

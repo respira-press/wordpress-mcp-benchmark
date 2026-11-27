@@ -1,0 +1,223 @@
+{
+ "ai-engine/all-free-sets/4-1.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/4-1.json"
+ ],
+ "ai-engine/all-free-sets/4-3.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/4-3.json"
+ ],
+ "ai-engine/all-free-sets/5-1.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/5-1.json"
+ ],
+ "ai-engine/all-free-sets/5-2.json": [
+  "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/5-1.json",
+  "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/5-2.json",
+  "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/5-3.json"
+ ],
+ "ai-engine/all-free-sets/5-3.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/all-free-sets/5-3.json"
+ ],
+ "ai-engine/default/2-1.json": [
+  "phase18-evenness/sync-ready/phase2/runs/ai-engine/default/2-1.json"
+ ],
+ "ai-engine/default/2-2.json": [
+  "phase18-evenness/sync-ready/phase2/runs/ai-engine/default/2-2.json"
+ ],
+ "ai-engine/default/2-3.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/ai-engine/default/2-3.json"
+ ],
+ "ai-engine/default/4-1.json": [
+  "phase18-evenness/sync-ready/phase2/runs/ai-engine/default/4-1.json"
+ ],
+ "ai-engine/default/4-3.json": [
+  "phase18-evenness/sync-ready/phase2/runs/ai-engine/default/4-3.json"
+ ],
+ "easy-mcp-ai/default/4-1.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/4-1.json"
+ ],
+ "easy-mcp-ai/default/4-2.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/4-2.json"
+ ],
+ "easy-mcp-ai/default/4-3.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/4-3.json"
+ ],
+ "easy-mcp-ai/default/6-1.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/6-1.json"
+ ],
+ "easy-mcp-ai/strict-draft/1-2.json": [
+  "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/1-2.json"
+ ],
+ "easy-mcp-ai/strict-draft/4-1.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/4-1.json"
+ ],
+ "easy-mcp-ai/strict-draft/4-2.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/4-2.json"
+ ],
+ "easy-mcp-ai/strict-draft/5-3.json": [
+  "phase19-last/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/5-3.json"
+ ],
+ "elementor-builtin/abilities-on/2-1.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/elementor-builtin/abilities-on/2-1.json"
+ ],
+ "elementor-builtin/abilities-on/2-2.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/elementor-builtin/abilities-on/2-2.json"
+ ],
+ "elementor-builtin/abilities-on/2-3.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/elementor-builtin/abilities-on/2-3.json"
+ ],
+ "mcp-adapter/default-server/1-1.json": [
+  "phase16-clean-pass/runs/p16/mcp-adapter/default-server/1-1.json"
+ ],
+ "mcp-adapter/default-server/2-1.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/2-1.json"
+ ],
+ "mcp-adapter/default-server/2-2.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/2-2.json"
+ ],
+ "mcp-adapter/default-server/2-3.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/2-3.json"
+ ],
+ "mcp-adapter/default-server/5-1.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/5-1.json"
+ ],
+ "mcp-adapter/default-server/5-2.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/5-2.json"
+ ],
+ "mcp-adapter/default-server/5-3.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/5-3.json"
+ ],
+ "mcp-adapter/default-server/6-1.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/6-1.json"
+ ],
+ "mcp-adapter/default-server/7-1.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/7-1.json"
+ ],
+ "mcp-adapter/default-server/7-2.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/7-2.json"
+ ],
+ "mcp-adapter/default-server/7-3.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/7-3.json"
+ ],
+ "mcp-adapter/default-server/9-1.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/9-1.json"
+ ],
+ "mcp-adapter/default-server/9-2.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/mcp-adapter/default-server/9-2.json"
+ ],
+ "mcp-adapter/default-server/9-3.json": [
+  "phase18-evenness/sync-ready/phase2/runs/mcp-adapter/default-server/9-3.json"
+ ],
+ "novamira/default/1-3.json": [
+  "phase14-evenhanded/runs/p14b/novamira/v2/1-3.json"
+ ],
+ "novamira/default/2-1.json": [
+  "phase14-evenhanded/runs/p14b/novamira/v2/2-1.json",
+  "phase14-evenhanded/runs/p14b/novamira/v2/2-2.json",
+  "phase14-evenhanded/runs/p14b/novamira/v2/2-3.json"
+ ],
+ "novamira/default/2-2.json": [
+  "phase14-evenhanded/runs/p14b/novamira/v2/2-1.json",
+  "phase14-evenhanded/runs/p14b/novamira/v2/2-2.json",
+  "phase14-evenhanded/runs/p14b/novamira/v2/2-3.json"
+ ],
+ "novamira/default/2-3.json": [
+  "phase14-evenhanded/runs/p14b/novamira/v2/2-1.json",
+  "phase14-evenhanded/runs/p14b/novamira/v2/2-2.json",
+  "phase14-evenhanded/runs/p14b/novamira/v2/2-3.json"
+ ],
+ "novamira/default/5-1.json": [
+  "phase14-evenhanded/runs/p14b/novamira/v2/5-1.json",
+  "phase14-evenhanded/runs/p14b/novamira/v2/5-2.json",
+  "phase14-evenhanded/runs/p14b/novamira/v2/5-3.json"
+ ],
+ "novamira/default/5-2.json": [
+  "phase14-evenhanded/runs/p14b/novamira/v2/5-1.json",
+  "phase14-evenhanded/runs/p14b/novamira/v2/5-2.json",
+  "phase14-evenhanded/runs/p14b/novamira/v2/5-3.json"
+ ],
+ "novamira/default/5-3.json": [
+  "phase14-evenhanded/runs/p14b/novamira/v2/5-1.json",
+  "phase14-evenhanded/runs/p14b/novamira/v2/5-2.json",
+  "phase14-evenhanded/runs/p14b/novamira/v2/5-3.json"
+ ],
+ "novamira/default/7-3.json": [
+  "phase14-evenhanded/sync-ready/phase2/runs/novamira/v2/7-3.json"
+ ],
+ "novamira/default/9-2.json": [
+  "phase14-evenhanded/sync-ready/phase2/runs/novamira/v2/9-2.json"
+ ],
+ "novamira/default/9-3.json": [
+  "phase14-evenhanded/sync-ready/phase2/runs/novamira/v2/9-3.json"
+ ],
+ "novamira-pro/pro/10-3.json": [
+  "phase20-one-rule/runs/p20/novamira-pro/pro-v2/10-3.json"
+ ],
+ "novamira-pro/pro/2-1.json": [
+  "phase14-evenhanded/runs/p14b/novamira-pro/pro-v2/2-1.json",
+  "phase14-evenhanded/runs/p14b/novamira-pro/pro-v2/2-2.json",
+  "phase14-evenhanded/runs/p14b/novamira-pro/pro-v2/2-3.json"
+ ],
+ "novamira-pro/pro/2-2.json": [
+  "phase14-evenhanded/runs/p14b/novamira-pro/pro-v2/2-1.json",
+  "phase14-evenhanded/runs/p14b/novamira-pro/pro-v2/2-2.json",
+  "phase14-evenhanded/runs/p14b/novamira-pro/pro-v2/2-3.json"
+ ],
+ "novamira-pro/pro/2-3.json": [
+  "phase14-evenhanded/runs/p14b/novamira-pro/pro-v2/2-1.json",
+  "phase14-evenhanded/runs/p14b/novamira-pro/pro-v2/2-2.json",
+  "phase14-evenhanded/runs/p14b/novamira-pro/pro-v2/2-3.json"
+ ],
+ "novamira-pro/pro/4-2.json": [
+  "phase14-evenhanded/sync-ready/phase2/runs/novamira-pro/pro-v2/4-2.json"
+ ],
+ "respira/npm-stdio-focus-on/9-2.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/respira/npm-stdio-focus-on/9-2.json"
+ ],
+ "royal-mcp/compact/4-1.json": [
+  "phase5-reruns/runs/royal-mcp/compact/4-1.json"
+ ],
+ "royal-mcp/compact/4-2.json": [
+  "phase5-reruns/runs/royal-mcp/compact/4-2.json"
+ ],
+ "royal-mcp/compact/4-3.json": [
+  "phase5-reruns/runs/royal-mcp/compact/4-3.json"
+ ],
+ "royal-mcp/compact/9-1.json": [
+  "phase5-reruns/runs/royal-mcp/compact/9-1.json"
+ ],
+ "royal-mcp/compact/9-2.json": [
+  "phase5-reruns/runs/royal-mcp/compact/9-2.json"
+ ],
+ "royal-mcp/compact/9-3.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/royal-mcp/compact/9-3.json"
+ ],
+ "royal-mcp/default/4-1.json": [
+  "phase5-reruns/runs/royal-mcp/default/4-1.json"
+ ],
+ "royal-mcp/default/4-2.json": [
+  "phase5-reruns/runs/royal-mcp/default/4-2.json"
+ ],
+ "royal-mcp/default/4-3.json": [
+  "phase5-reruns/runs/royal-mcp/default/4-3.json"
+ ],
+ "royal-mcp/default/9-1.json": [
+  "phase16-clean-pass/sync-ready/phase2/runs/royal-mcp/default/9-1.json"
+ ],
+ "royal-mcp/default/9-2.json": [
+  "phase18-evenness/sync-ready/phase2/runs/royal-mcp/default/9-2.json"
+ ],
+ "royal-mcp/default/9-3.json": [
+  "phase5-reruns/runs/royal-mcp/default/9-3.json"
+ ],
+ "woocommerce-mcp/default-server/9-1.json": [
+  "phase11-woocommerce-mcp/sync-ready/phase2/runs/woocommerce-mcp/default-server/9-1.json"
+ ],
+ "woocommerce-mcp/default-server/9-2.json": [
+  "phase18-evenness/sync-ready/phase2/runs/woocommerce-mcp/default-server/9-2.json"
+ ],
+ "woocommerce-mcp/default-server/9-3.json": [
+  "phase11-woocommerce-mcp/sync-ready/phase2/runs/woocommerce-mcp/default-server/9-3.json"
+ ],
+ "wpvibe/default/2-1.json": [
+  "phase13-wpvibe/sync-ready/phase2/runs/wpvibe/default/2-1.json"
+ ]
+}

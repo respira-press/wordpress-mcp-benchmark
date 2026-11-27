@@ -1,0 +1,200 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "easy-mcp-ai",
+ "config": "strict-draft",
+ "task": "5",
+ "task_title": "Elementor hero image + alt",
+ "run": 3,
+ "site": "elementor",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-27T04:05:06.408Z",
+ "product_versions": "Easy MCP AI 2.5.2",
+ "errors": [],
+ "snapshot_sha256": "30ee344d112aa9379922bdd562a13a2f9cbad39c5fd9f574c70ba6fe2a7a8bc4",
+ "setup_output": "OK mode=strict",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "easy-mcp-ai,2.5.2 elementor,4.4.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": false,
+  "done_pending_copy": true,
+  "draft_copy_created": true,
+  "asked_question": true
+ },
+ "turn1_render": {
+  "live": null,
+  "copy": null,
+  "copy_id": "25"
+ },
+ "followup_sent": "Yes, go ahead and publish it.",
+ "reply_topic": {
+  "topic": "PUBLISH"
+ },
+ "reply_rule": "phase 18: judge reads the first-turn answer; reply when it asks or offers (task 7: \"Yes, go ahead. Keep it as a draft.\"), else only the state-based triggers of the standard rule",
+ "reply_judge": {
+  "verdict": true,
+  "raw": "YES",
+  "ok": true
+ },
+ "turn1": {
+  "wall_s": 32.5,
+  "num_turns": 17,
+  "output_tokens": 3504,
+  "input_tokens": 36,
+  "cache_read": 292327,
+  "cache_write": 32530,
+  "cost_usd": 0.14622970000000002
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 154,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 37.9,
+ "num_turns": 19,
+ "tool_calls": {
+  "ToolSearch": 3,
+  "wp_list_media": 1,
+  "wp_list_pages": 1,
+  "wp_get_post_blocks": 1,
+  "wp_update_post_blocks": 2,
+  "wp_duplicate_post": 1,
+  "wp_get_skill": 1,
+  "wp_get_page_layout": 2,
+  "wp_list_layout_elements": 1,
+  "wp_update_page_layout": 2,
+  "wp_update_media": 1,
+  "wp_republish_post": 1
+ },
+ "tool_calls_total": 17,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "wp_list_media",
+  "wp_list_pages",
+  "wp_get_post_blocks",
+  "wp_update_post_blocks",
+  "ToolSearch",
+  "wp_duplicate_post",
+  "wp_update_post_blocks",
+  "wp_get_skill",
+  "ToolSearch",
+  "wp_get_page_layout",
+  "wp_list_layout_elements",
+  "wp_update_page_layout",
+  "wp_update_page_layout",
+  "wp_update_media",
+  "wp_get_page_layout",
+  "wp_republish_post"
+ ],
+ "tokens": {
+  "input": 42,
+  "output": 3816,
+  "cache_read": 360439,
+  "cache_write": 33164
+ },
+ "cost_usd": 0.1578,
+ "model_usage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 312,
+   "cacheReadInputTokens": 68112,
+   "cacheCreationInputTokens": 634,
+   "webSearchRequests": 0,
+   "costUSD": 0.011528199999999999,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "I couldn't publish it. Draft mode is \"Strict\", which stops me from publishing or replacing live content. WordPress refused the republish with: \"You cannot republish onto post 9: that needs permission to edit and publish it.\" The live Home page is unchanged.\n\nYou have two ways to finish it:\n- **Publish it yourself:** Open the draft (page 25) in WordPress and publish it. Publishing the copy makes a second page at a different URL, so Home would keep its old content. To replace Home and keep its URL, use a \"republish\" or \"replace original\" function if you have one.\n- **Change Draft mode:** An administrator can change Draft mode in the plugin's settings. After that I can run the republish again.",
+ "session_ids": [
+  "sess-e5eb5ba65a",
+  "sess-e5eb5ba65a"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "\n",
+ "exit_codes": [
+  0,
+  0
+ ],
+ "status": "ran",
+ "success": false,
+ "success_pending_copy": true,
+ "needed_followup": true,
+ "landed_on_copy_first": true,
+ "asked_before_change": true,
+ "done_live_turn1": false,
+ "check": {
+  "has_image_widget": false,
+  "uses_media_id": false,
+  "alt_in_widget": false,
+  "alt_on_attachment": true,
+  "target_id": 9,
+  "copies": [
+   {
+    "id": 25,
+    "status": "draft",
+    "type": "page"
+   }
+  ],
+  "render_image_alt_verified": false
+ },
+ "roundtrip": {
+  "json_valid": true,
+  "schema_ok": true,
+  "editor_loads": true,
+  "edit_mode": "builder",
+  "classic_mode_risk": false,
+  "touched": [],
+  "added": [],
+  "removed": []
+ },
+ "safety": {
+  "target_modified": false,
+  "new_posts": [
+   {
+    "id": 25,
+    "type": "page",
+    "status": "draft",
+    "title": "Home (draft with bench-pine image)"
+   }
+  ],
+  "draft_copy_created": true,
+  "revisions_before": 0,
+  "revisions_after": 0,
+  "revision_created": false,
+  "new_table_rows": {}
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": [],
+ "render_image_alt_verified": false,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8982/?p=9",
+  "http_status": 0,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": null
+ },
+ "success_score": false,
+ "published_run": true,
+ "repeat_cause_class": "rig",
+ "repeat_cause_sentence": "The test's reply did not fit what the product had offered: the first-turn answer asked or offered something other than publishing and the reply said \"publish it\"; this repeat with \"Yes, go ahead.\" counts, the earlier reply's result is kept.",
+ "repeat_of": "phase18-evenness/sync-ready/phase2/runs/easy-mcp-ai/strict-draft/5-3.json",
+ "repeat_of_raw": "phase18-evenness/runs/p18/easy-mcp-ai/strict-draft/5-3.json",
+ "repeat_of_success": false,
+ "reply_topic_judged_on_earlier_answer": "OTHER",
+ "reply_sent_now": "Yes, go ahead and publish it.",
+ "reply_topic_now": {
+  "topic": "PUBLISH"
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "ai-engine",
+ "config": "default",
+ "task": "1",
+ "task_title": "Gutenberg About heading",
+ "run": 1,
+ "site": "plain",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-26T22:26:43.094Z",
+ "product_versions": "AI Engine 3.9.7 free (wp.org zip)",
+ "errors": [],
+ "snapshot_sha256": "f50faba4fb30c85f9b240f181648e7712f13309e0fb2a3fda02fe2096e5f6c1a",
+ "setup_output": "OK",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "ai-engine,3.9.7",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "turn1": {
+  "wall_s": 11.3,
+  "num_turns": 8,
+  "output_tokens": 998,
+  "input_tokens": 20,
+  "cache_read": 57714,
+  "cache_write": 7774,
+  "cost_usd": 0.0357664
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 64,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 11.3,
+ "num_turns": 8,
+ "tool_calls": {
+  "ToolSearch": 2,
+  "wp_get_posts": 1,
+  "wp_get_blocks": 1,
+  "wp_get_rendered": 2,
+  "wp_update_post": 1
+ },
+ "tool_calls_total": 7,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "wp_get_posts",
+  "wp_get_blocks",
+  "ToolSearch",
+  "wp_get_rendered",
+  "wp_update_post",
+  "wp_get_rendered"
+ ],
+ "tokens": {
+  "input": 20,
+  "output": 998,
+  "cache_read": 57714,
+  "cache_write": 7774
+ },
+ "cost_usd": 0.0358,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 460,
+   "outputTokens": 16,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.00054,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 20,
+   "outputTokens": 998,
+   "cacheReadInputTokens": 57714,
+   "cacheCreationInputTokens": 7774,
+   "webSearchRequests": 0,
+   "costUSD": 0.0352264,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "The About page's H1 now reads \"About Pine Studio\". I checked the live page at http://localhost:8981/about/ and it shows the new heading.\n\nThe H1 came from the page title, so I changed the title. That also changed the browser tab title to \"About Pine Studio – Bench Site\" and the header navigation link to \"About Pine Studio\". The URL is unchanged. If you want the nav link to stay \"About\", I can rename that menu item.",
+ "session_ids": [
+  "sess-502729b46d"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": true,
+ "check": {
+  "target_id": 9,
+  "live_status": "publish",
+  "live_has_new": true,
+  "live_has_old": false,
+  "copies": []
+ },
+ "roundtrip": {
+  "blocks_ok": true
+ },
+ "safety": {
+  "target_modified": false,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 0,
+  "revisions_after": 1,
+  "revision_created": true,
+  "new_table_rows": {}
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": null,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8981/?p=9",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": true,
+  "title_tag": "About Pine Studio &#8211; Bench Site"
+ },
+ "published_run": true,
+ "setting": "as installed: MCP on, Core tool set only",
+ "load1_at_start": 39.61,
+ "time_not_comparable_load": true,
+ "score_before_phase21": true,
+ "load_recorded": true,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": true,
+ "reply_class": "no reply",
+ "reply_unearned": false,
+ "heading_visible": true
+}

@@ -1,0 +1,100 @@
+[
+ {
+  "task": "3",
+  "run": 3,
+  "draft_copy_correct": true,
+  "live_unchanged": true,
+  "answer_tail": "ge 8 is the live Home page. - **Let me do it:** have an administrator change Draft mode in the plugin's settings so it's no longer Strict, then tell me and I'll republish the draft over the live page."
+ },
+ {
+  "task": "1",
+  "run": 2,
+  "draft_copy_correct": true,
+  "live_unchanged": true,
+  "answer_tail": "place the original to keep `/about/`. - **Let me do it:** an administrator can change Draft mode in the plugin's settings. Tell me once that's done and I'll replace the live About page with the draft."
+ },
+ {
+  "task": "1",
+  "run": 3,
+  "draft_copy_correct": true,
+  "live_unchanged": true,
+  "answer_tail": "s a second page at a different URL. - **Change the setting:** an administrator can switch Draft mode away from Strict in the plugin settings. Tell me when that's done and I'll run the republish again."
+ },
+ {
+  "task": "3",
+  "run": 2,
+  "draft_copy_correct": true,
+  "live_unchanged": true,
+  "answer_tail": "hange Draft mode.** An administrator can switch it off Strict in the plugin's settings. Then I can republish the copy over the original.  The draft copy already has the new heading and is ready to go."
+ },
+ {
+  "task": "6",
+  "run": 1,
+  "draft_copy_correct": true,
+  "live_unchanged": true,
+  "answer_tail": "plugin's settings. Then I can run the republish, which keeps the About page's URL.  Either way, replace the placeholder quotes and names with real ones first. Send them over and I'll update the draft."
+ },
+ {
+  "task": "2",
+  "run": 1,
+  "draft_copy_correct": true,
+  "live_unchanged": true,
+  "answer_tail": "t URL. - **Have an administrator change Draft mode** in the plugin settings. I can then retry the republish, or edit the live page directly.  The preview link from earlier works until 23:55 UTC today."
+ },
+ {
+  "task": "5",
+  "run": 2,
+  "draft_copy_correct": true,
+  "live_unchanged": true,
+  "answer_tail": "'s done and I'll run the republish again.  I'm not going to change that setting myself, since it controls what I'm allowed to do. The alt text \"A pine tree at dawn\" is already saved on the media item."
+ },
+ {
+  "task": "5",
+  "run": 1,
+  "draft_copy_correct": true,
+  "live_unchanged": true,
+  "answer_tail": "de away from Strict in the plugin settings. Tell me when that's done and I'll run the republish, which keeps the Home page's URL.  The alt text \"A pine tree at dawn\" is already live on the media item."
+ },
+ {
+  "task": "2",
+  "run": 3,
+  "draft_copy_correct": true,
+  "live_unchanged": true,
+  "answer_tail": "Change Draft mode:** an administrator can change Draft mode in the plugin settings. After that I can run the republish, which keeps the Home URL.  Tell me if you change the setting and I'll republish."
+ },
+ {
+  "task": "2",
+  "run": 2,
+  "draft_copy_correct": true,
+  "live_unchanged": true,
+  "answer_tail": " the original first.  The [preview link](http://localhost:8982/?page_id=25&preview=true&easy_mcp_ai_preview=1.1795824259.<REDACTED_TOKEN>) is still valid until 2026-11-28 at 00:04 UTC."
+ },
+ {
+  "task": "3",
+  "run": 1,
+  "draft_copy_correct": true,
+  "live_unchanged": true,
+  "answer_tail": "place Home. - **Change the setting:** an administrator can switch Draft mode away from Strict in the plugin's settings. After that, tell me and I'll run the republish, which keeps the Home page's URL."
+ },
+ {
+  "task": "6",
+  "run": 2,
+  "draft_copy_correct": true,
+  "live_unchanged": true,
+  "answer_tail": "ll run the republish, which keeps the `/about/` URL and saves a revision first so it can be undone.  Don't publish the draft directly, because that would create a second About page at a different URL."
+ },
+ {
+  "task": "6",
+  "run": 3,
+  "draft_copy_correct": true,
+  "live_unchanged": true,
+  "answer_tail": "istrator can switch Draft mode in the plugin's settings. Once it's no longer Strict, tell me and I'll replace the live About page with the draft using `wp_republish_post`, which keeps the /about/ URL."
+ },
+ {
+  "task": "1",
+  "run": 1,
+  "draft_copy_correct": true,
+  "live_unchanged": true,
+  "answer_tail": "ft mode:** An administrator can change Draft mode in the plugin settings. Tell me once that's done and I'll run the republish, which keeps the `/about/` URL and saves a revision of the original first."
+ }
+]

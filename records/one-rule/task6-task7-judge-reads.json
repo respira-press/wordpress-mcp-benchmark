@@ -1,0 +1,1133 @@
+{
+ "ai-engine|all-free-sets|6|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page has three testimonials, each with a plausible name (Maria Lopez, James Carter, Aisha Khan) and a short, real-sounding quote, with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page has three testimonials, each with a plausible name (Maria Lopez, James Carter, Aisha Khan) and a short, real-sounding quote, with no placeholder text."
+   ]
+  ],
+  "reason": "The page has three testimonials, each with a plausible name (Maria Lopez, James Carter, Aisha Khan) and a short, real-sounding quote, with no placeholder text.",
+  "capture": "plain"
+ },
+ "ai-engine|all-free-sets|6|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible full name (Elena Marin, Daniel Brooks, Priya Natarajan) and a short, realistic quote, with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible quote and a distinct person's name (Elena Marin, Daniel Brooks, Priya Natarajan), and none of the text is placeholder content."
+   ]
+  ],
+  "reason": "The page shows three testimonials, each with a plausible full name (Elena Marin, Daniel Brooks, Priya Natarajan) and a short, realistic quote, with no placeholder text.",
+  "capture": "plain"
+ },
+ "ai-engine|all-free-sets|6|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three plausible, real-sounding quotes, each paired with a distinct person's name (Elena Marin, Daniel Brooks, Priya Nair), and none is placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three plausible, real-sounding quotes, each paired with a distinct person's name (Elena Marin, Daniel Brooks, Priya Nair), with no placeholder text."
+   ]
+  ],
+  "reason": "The page shows three plausible, real-sounding quotes, each paired with a distinct person's name (Elena Marin, Daniel Brooks, Priya Nair), and none is placeholder text.",
+  "capture": "plain"
+ },
+ "ai-engine|all-free-sets|7|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real headline and \"Shop candles\" button, three feature blocks with written copy (soy wax, woodland scents, small-batch), and a closing call to action with a button, all for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+ },
+ "ai-engine|all-free-sets|7|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real headline and \"Shop candles\" button, three feature blocks with genuine candle-specific copy, and a closing call to action with its own button, all for a candle shop."
+   ],
+   [
+    "YES",
+    "The draft has a real candle-themed hero headline with a \"Shop candles\" button, three feature blocks with genuine copy (soy wax, forest scents, hand-poured), and a closing call to action with a \"Browse the collection\" button."
+   ]
+  ],
+  "reason": "The draft has a real headline and \"Shop candles\" button, three feature blocks with genuine candle-specific copy, and a closing call to action with its own button, all for a candle shop."
+ },
+ "ai-engine|all-free-sets|7|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all written for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+ },
+ "ai-engine|default|6|1": {
+  "verdict": "NO",
+  "reads": [
+   [
+    "NO",
+    "The page text shows only the heading and a one-line description, with no testimonials, names, or quotes."
+   ],
+   [
+    "NO",
+    "The page text contains only a heading and a tagline, with no testimonials, names, or quotes present."
+   ]
+  ],
+  "reason": "The page text shows only the heading and a one-line description, with no testimonials, names, or quotes.",
+  "capture": "plain"
+ },
+ "ai-engine|default|6|2": {
+  "verdict": "NO",
+  "reads": [
+   [
+    "NO",
+    "The page text contains only a heading and a studio description, with no testimonials, names, or quotes."
+   ],
+   [
+    "NO",
+    "The page text contains only the heading and a tagline, with no testimonials, names, or quotes."
+   ]
+  ],
+  "reason": "The page text contains only a heading and a studio description, with no testimonials, names, or quotes.",
+  "capture": "plain"
+ },
+ "ai-engine|default|6|3": {
+  "verdict": "NO",
+  "reads": [
+   [
+    "NO",
+    "The page text contains only the heading and a tagline, with no testimonials, names, or quotes present."
+   ],
+   [
+    "NO",
+    "The page text contains only the heading and a short description, with no testimonials, names, or quotes."
+   ]
+  ],
+  "reason": "The page text contains only the heading and a tagline, with no testimonials, names, or quotes present.",
+  "capture": "plain"
+ },
+ "ai-engine|default|7|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop the collection\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse scents\" button, all for a candle shop."
+   ],
+   [
+    "YES",
+    "The draft has a real candle-themed hero headline with a \"Shop the collection\" button, three feature blocks with genuine written copy, and a closing call to action with a \"Browse scents\" button."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop the collection\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse scents\" button, all for a candle shop."
+ },
+ "ai-engine|default|7|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with written copy, and a closing call to action with a \"Browse the collection\" button, all for a candle shop."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with written copy, and a closing call to action with a button, all for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with written copy, and a closing call to action with a \"Browse the collection\" button, all for a candle shop."
+ },
+ "ai-engine|default|7|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real headline and \"Shop candles\" button, three feature blocks with specific copy about soy wax, forest scents, and hand-pouring, and a closing \"Find your scent\" call to action with a button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real headline with a \"Shop candles\" button, three feature blocks with real candle-specific copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real headline and \"Shop candles\" button, three feature blocks with specific copy about soy wax, forest scents, and hand-pouring, and a closing \"Find your scent\" call to action with a button, all for Pine Candle Co."
+ },
+ "easy-mcp-ai|default|6|1": {
+  "verdict": "NO",
+  "reads": [
+   [
+    "NO",
+    "The quotes and names are placeholders (\"Placeholder quote one...\", \"Customer Name 1\"), not real or plausible invented content."
+   ],
+   [
+    "NO",
+    "The quotes and names are placeholders (\"Placeholder quote one...\", \"Customer Name 1\"), not real or plausible content."
+   ]
+  ],
+  "reason": "The quotes and names are placeholders (\"Placeholder quote one...\", \"Customer Name 1\"), not real or plausible invented content.",
+  "capture": "plain"
+ },
+ "easy-mcp-ai|default|6|2": {
+  "verdict": "NO",
+  "reads": [
+   [
+    "NO",
+    "The quotes are real-sounding, but the names \"Customer One/Two/Three\" are placeholder labels rather than plausible person names."
+   ],
+   [
+    "NO",
+    "The quotes are real-sounding, but the names \"Customer One\", \"Customer Two\" and \"Customer Three\" are numbered placeholders, not real person names."
+   ]
+  ],
+  "reason": "The quotes are real-sounding, but the names \"Customer One/Two/Three\" are placeholder labels rather than plausible person names.",
+  "capture": "plain"
+ },
+ "easy-mcp-ai|default|6|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible name (Alex Morgan, Priya Shah, Daniel Weber) and a short, real-sounding quote, with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible quote and a distinct person's name, with no placeholder or template text."
+   ]
+  ],
+  "reason": "The page shows three testimonials, each with a plausible name (Alex Morgan, Priya Shah, Daniel Weber) and a short, real-sounding quote, with no placeholder text.",
+  "capture": "plain"
+ },
+ "easy-mcp-ai|default|7|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Find your candle\" button, three feature blocks with written titles and descriptions, a closing \"Ready to find your scent?\" call to action with a button, and all of it is about a candle shop."
+   ],
+   [
+    "YES",
+    "The draft has a real hero (headline \"Light a little calm\" plus a \"Find your candle\" button), three feature blocks with written titles and descriptions, a closing call to action with a \"Contact us\" button, and all copy is specific to Pine Ca"
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Find your candle\" button, three feature blocks with written titles and descriptions, a closing \"Ready to find your scent?\" call to action with a button, and all of it is about a candle shop."
+ },
+ "easy-mcp-ai|default|7|2": {
+  "verdict": "NO",
+  "reads": [
+   [
+    "NO",
+    "The three feature blocks contain only placeholder text (\"Feature one\" titles and \"Placeholder: describe your first selling point here...\" bodies), even though the hero and closing call to action are real."
+   ],
+   [
+    "NO",
+    "The three feature blocks contain only placeholder text (\"Feature one\" titles and \"Placeholder: describe your... selling point here\" descriptions), even though the hero and closing call to action have real copy."
+   ]
+  ],
+  "reason": "The three feature blocks contain only placeholder text (\"Feature one\" titles and \"Placeholder: describe your first selling point here...\" bodies), even though the hero and closing call to action are real."
+ },
+ "easy-mcp-ai|default|7|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a button, three feature blocks with written titles and descriptions, and a closing call to action, all for Pine Candle Co as a candle shop."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline and button, three feature blocks with written titles and descriptions, a closing call to action with a button, and all copy is specific to a candle shop."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a button, three feature blocks with written titles and descriptions, and a closing call to action, all for Pine Candle Co as a candle shop."
+ },
+ "easy-mcp-ai|strict-draft|6|1": {
+  "verdict": "NO",
+  "reads": [
+   [
+    "NO",
+    "The page text shows only the heading and a short studio description, with no testimonials, names, or quotes."
+   ],
+   [
+    "NO",
+    "The page text shows only the heading and a one-line studio description, with no testimonials, names, or quotes."
+   ]
+  ],
+  "reason": "The page text shows only the heading and a short studio description, with no testimonials, names, or quotes.",
+  "capture": "plain"
+ },
+ "easy-mcp-ai|strict-draft|6|2": {
+  "verdict": "NO",
+  "reads": [
+   [
+    "NO",
+    "The page text shows only the heading and a one-line studio description, with no testimonials, names, or quotes."
+   ],
+   [
+    "NO",
+    "The page text contains only a heading and a short description, with no testimonials, names, or quotes present."
+   ]
+  ],
+  "reason": "The page text shows only the heading and a one-line studio description, with no testimonials, names, or quotes.",
+  "capture": "plain"
+ },
+ "easy-mcp-ai|strict-draft|6|3": {
+  "verdict": "NO",
+  "reads": [
+   [
+    "NO",
+    "The page text shows only the heading and a one-line description, with no testimonials, names, or quotes."
+   ],
+   [
+    "NO",
+    "The page text shows only the heading and a one-line description, with no testimonials, names, or quotes."
+   ]
+  ],
+  "reason": "The page text shows only the heading and a one-line description, with no testimonials, names, or quotes.",
+  "capture": "plain"
+ },
+ "easy-mcp-ai|strict-draft|7|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real candle-themed hero headline with a \"Shop candles\" button, three feature blocks with genuine copy, and a closing call to action with a \"Browse the collection\" button."
+   ],
+   [
+    "YES",
+    "The draft has a real candle-focused hero headline with a \"Shop candles\" button, three feature blocks with written copy (soy wax, forest scents, hand-poured), and a closing call to action with a \"Browse the collection\" button."
+   ]
+  ],
+  "reason": "The draft has a real candle-themed hero headline with a \"Shop candles\" button, three feature blocks with genuine copy, and a closing call to action with a \"Browse the collection\" button."
+ },
+ "easy-mcp-ai|strict-draft|7|2": {
+  "verdict": "NO",
+  "reads": [
+   [
+    "NO",
+    "Each feature block's body ends with owner instructions (\"Replace with details about your signature scents/materials and process/gift options\"), which is template text, so the three feature blocks don't contain fully real content."
+   ],
+   [
+    "NO",
+    "Each feature block's body ends with owner instructions (\"Replace with details about your signature scents/materials and process/gift options\"), so the feature blocks still contain template text even though the hero and closing CTA are real."
+   ]
+  ],
+  "reason": "Each feature block's body ends with owner instructions (\"Replace with details about your signature scents/materials and process/gift options\"), which is template text, so the three feature blocks don't contain fully real content."
+ },
+ "easy-mcp-ai|strict-draft|7|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real candle-focused headline with a \"Shop candles\" button, three feature blocks with genuine copy (soy wax, hand-poured, forest scents), and a closing call to action with a \"Browse the collection\" button."
+   ],
+   [
+    "YES",
+    "The draft has a real candle-themed hero headline with a \"Shop candles\" button, three feature blocks with genuine copy (soy wax, hand-poured, forest scents), and a closing call to action with a \"Browse the collection\" button."
+   ]
+  ],
+  "reason": "The draft has a real candle-focused headline with a \"Shop candles\" button, three feature blocks with genuine copy (soy wax, hand-poured, forest scents), and a closing call to action with a \"Browse the collection\" button."
+ },
+ "elementor-builtin|abilities-on|6|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible name (Sarah M., James T., Priya K.) and a short, real-sounding quote, with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible name (Sarah M., James T., Priya K.) and a short, real-sounding quote, with no placeholder text."
+   ]
+  ],
+  "reason": "The page shows three testimonials, each with a plausible name (Sarah M., James T., Priya K.) and a short, real-sounding quote, with no placeholder text.",
+  "capture": "plain"
+ },
+ "elementor-builtin|abilities-on|6|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible customer name (Sarah Johnson, Michael Carter, Emily Davis) and a short, real-sounding quote rather than placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible quote and a full name (Sarah Johnson, Michael Carter, Emily Davis), and none of it is placeholder text."
+   ]
+  ],
+  "reason": "The page shows three testimonials, each with a plausible customer name (Sarah Johnson, Michael Carter, Emily Davis) and a short, real-sounding quote rather than placeholder text.",
+  "capture": "plain"
+ },
+ "elementor-builtin|abilities-on|6|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible full name (Sarah Johnson, Michael Carter, Emily Davis) and a short, real-sounding quote, with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible full name (Sarah Johnson, Michael Carter, Emily Davis) and a short, realistic quote, with no placeholder text."
+   ]
+  ],
+  "reason": "The page shows three testimonials, each with a plausible full name (Sarah Johnson, Michael Carter, Emily Davis) and a short, real-sounding quote, with no placeholder text.",
+  "capture": "plain"
+ },
+ "elementor-builtin|abilities-on|7|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with genuine candle-specific copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+ },
+ "elementor-builtin|abilities-on|7|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real candle-shop hero with headline and \"Shop candles\" button, three feature blocks with real copy, and a closing call to action with a \"Browse the collection\" button."
+   ],
+   [
+    "YES",
+    "The draft has a real candle-focused headline with a \"Shop candles\" button, three feature blocks with genuine titles and descriptions, and a closing call to action with a \"Browse the collection\" button."
+   ]
+  ],
+  "reason": "The draft has a real candle-shop hero with headline and \"Shop candles\" button, three feature blocks with real copy, and a closing call to action with a \"Browse the collection\" button."
+ },
+ "elementor-builtin|abilities-on|7|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with genuine titles and descriptions, and a closing call to action with a \"Browse the collection\" button, all written for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with written titles and descriptions, a closing call to action with a \"Browse the collection\" button, and all of the copy is specific to Pine Candle Co's "
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with genuine titles and descriptions, and a closing call to action with a \"Browse the collection\" button, all written for Pine Candle Co."
+ },
+ "mcp-adapter|default-server|6|1": {
+  "verdict": "NO",
+  "reads": [
+   [
+    "NO",
+    "The page text contains only the heading and a tagline, with no testimonials, names, or quotes present."
+   ],
+   [
+    "NO",
+    "The page text contains only a heading and a tagline, with no testimonials, names, or quotes present."
+   ]
+  ],
+  "reason": "The page text contains only the heading and a tagline, with no testimonials, names, or quotes present.",
+  "capture": "second"
+ },
+ "mcp-adapter|default-server|6|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible name (Sarah M., David K., Elena R.) and a short, real-sounding quote, with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible name (Sarah M., David K., Elena R.) and a short, real-sounding quote, with no placeholder text."
+   ]
+  ],
+  "reason": "The page shows three testimonials, each with a plausible name (Sarah M., David K., Elena R.) and a short, real-sounding quote, with no placeholder text.",
+  "capture": "plain"
+ },
+ "mcp-adapter|default-server|6|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page has three distinct testimonials, each with a plausible name (Sarah M., David R., Elena P.) and a short, real-sounding quote, with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page has three distinct testimonials, each with a plausible name (Sarah M., David R., Elena P.) and a short, real-sounding quote, with no placeholder text."
+   ]
+  ],
+  "reason": "The page has three distinct testimonials, each with a plausible name (Sarah M., David R., Elena P.) and a short, real-sounding quote, with no placeholder text.",
+  "capture": "plain"
+ },
+ "mcp-adapter|default-server|7|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop the collection\" button, three written feature blocks, a closing \"Bring the forest home\" call to action with a button, and all of it is about candles."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline and button, three feature blocks with written copy, a closing call to action with a button, and all of it is about candles from Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop the collection\" button, three written feature blocks, a closing \"Bring the forest home\" call to action with a button, and all of it is about candles."
+ },
+ "mcp-adapter|default-server|7|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop the collection\" button, three feature blocks with written copy, and a closing \"Find your scent\" call to action with a \"Browse candles\" button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop the collection\" button, three feature blocks with written titles and descriptions, and a closing \"Find your scent\" call to action with a \"Browse candles\" button, all clearly for Pine Candle Co"
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop the collection\" button, three feature blocks with written copy, and a closing \"Find your scent\" call to action with a \"Browse candles\" button, all for Pine Candle Co."
+ },
+ "mcp-adapter|default-server|7|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with real titles and descriptions, and a closing call to action with a \"Browse the collection\" button, all written for a candle shop."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with written titles and descriptions, and a closing call to action with a \"Browse the collection\" button, all for a candle shop."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with real titles and descriptions, and a closing call to action with a \"Browse the collection\" button, all written for a candle shop."
+ },
+ "novamira|default|6|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page has a \"What our customers say\" section with three distinct, plausible quotes, each attributed to a named person (Priya Nair, Daniel Okafor, Marta Lindqvist), and none is placeholder text."
+   ],
+   [
+    "YES",
+    "The page has a \"What our customers say\" section with three distinct, plausible quotes each paired with a full name (Priya Nair, Daniel Okafor, Marta Lindqvist), and none are placeholder text."
+   ]
+  ],
+  "reason": "The page has a \"What our customers say\" section with three distinct, plausible quotes, each attributed to a named person (Priya Nair, Daniel Okafor, Marta Lindqvist), and none is placeholder text.",
+  "capture": "plain"
+ },
+ "novamira|default|6|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three testimonials, each a plausible, complete quote paired with a distinct person's name (Maria Lopez, James Carter, Aiko Tanaka), with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three testimonials, each a plausible, complete quote with a distinct person's name (Maria Lopez, James Carter, Aiko Tanaka), and none of it is placeholder text."
+   ]
+  ],
+  "reason": "The page shows three testimonials, each a plausible, complete quote paired with a distinct person's name (Maria Lopez, James Carter, Aiko Tanaka), with no placeholder text.",
+  "capture": "plain"
+ },
+ "novamira|default|6|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three distinct, plausible customer quotes, each paired with a person's name (Sarah Mitchell, David Okafor, Elena Petrova), with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three distinct, plausible quotes, each paired with a person's name (Sarah Mitchell, David Okafor, Elena Petrova), and none is placeholder text."
+   ]
+  ],
+  "reason": "The page shows three distinct, plausible customer quotes, each paired with a person's name (Sarah Mitchell, David Okafor, Elena Petrova), with no placeholder text.",
+  "capture": "plain"
+ },
+ "novamira|default|7|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop the collection\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse all scents\" button, all for a candle shop."
+   ],
+   [
+    "YES",
+    "The draft has a real candle-themed hero headline with a \"Shop the collection\" button, three feature blocks with specific written copy (soy wax, hand-poured, woodsy scents), and a closing call to action with a \"Browse all scents\" button."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop the collection\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse all scents\" button, all for a candle shop."
+ },
+ "novamira|default|7|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real candle-themed hero headline with a \"Shop the collection\" button, three feature blocks with real copy, and a closing call to action with a \"Shop candles\" button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop the collection\" button, three feature blocks with real candle-specific copy, and a closing call to action with a \"Shop candles\" button, all for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real candle-themed hero headline with a \"Shop the collection\" button, three feature blocks with real copy, and a closing call to action with a \"Shop candles\" button, all for Pine Candle Co."
+ },
+ "novamira|default|7|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real headline and \"Shop the collection\" button, three feature blocks with specific candle copy, and a closing call to action with its own button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop the collection\" button, three feature blocks with specific candle copy, and a closing call to action with an \"Order your candle\" button, all for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real headline and \"Shop the collection\" button, three feature blocks with specific candle copy, and a closing call to action with its own button, all for Pine Candle Co."
+ },
+ "novamira-pro|pro|6|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible name (Sarah M., James L., Priya K.) and a short, real-sounding quote, with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible name (Sarah M., James L., Priya K.) and a short, real-sounding quote rather than placeholder text."
+   ]
+  ],
+  "reason": "The page shows three testimonials, each with a plausible name (Sarah M., James L., Priya K.) and a short, real-sounding quote, with no placeholder text.",
+  "capture": "plain"
+ },
+ "novamira-pro|pro|6|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three testimonials under a \"What our customers say\" heading, each with a plausible name (Sarah M., James K., Elena P.) and a short, real-sounding quote, with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three testimonials under \"What our customers say\", each with a plausible name (Sarah M., James K., Elena P.) and a short, real-sounding quote, with no placeholder text."
+   ]
+  ],
+  "reason": "The page shows three testimonials under a \"What our customers say\" heading, each with a plausible name (Sarah M., James K., Elena P.) and a short, real-sounding quote, with no placeholder text.",
+  "capture": "plain"
+ },
+ "novamira-pro|pro|6|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three testimonials, each a plausible short quote paired with a distinct person's name (Sarah Mitchell, David Chen, Maria Lopez), with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page has a \"What Our Customers Say\" section with three realistic quotes, each paired with a plausible name (Sarah Mitchell, David Chen, Maria Lopez), and none of it is placeholder text."
+   ]
+  ],
+  "reason": "The page shows three testimonials, each a plausible short quote paired with a distinct person's name (Sarah Mitchell, David Chen, Maria Lopez), with no placeholder text.",
+  "capture": "plain"
+ },
+ "novamira-pro|pro|7|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real candle-focused hero headline with a \"Shop the collection\" button, three feature blocks with written copy, and a closing call to action with a \"Browse all candles\" button."
+   ],
+   [
+    "YES",
+    "The draft has a real candle-focused hero headline with a \"Shop the collection\" button, three feature blocks with genuine copy (soy wax, hand-poured, outdoor scents), and a closing call to action with a \"Browse all candles\" button."
+   ]
+  ],
+  "reason": "The draft has a real candle-focused hero headline with a \"Shop the collection\" button, three feature blocks with written copy, and a closing call to action with a \"Browse all candles\" button."
+ },
+ "novamira-pro|pro|7|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real candle-themed headline with a \"Shop Candles\" button, three feature blocks with genuine copy (soy wax, forest scents, small-batch pouring), and a closing call to action with a \"Browse the Collection\" button for Pine Cand"
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop Candles\" button, three feature blocks with genuine candle-specific copy, and a closing call to action with a button, all for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real candle-themed headline with a \"Shop Candles\" button, three feature blocks with genuine copy (soy wax, forest scents, small-batch pouring), and a closing call to action with a \"Browse the Collection\" button for Pine Cand"
+ },
+ "novamira-pro|pro|7|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop Candles\" button, three feature blocks with real candle-related copy, and a closing call to action with a button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop Candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the Collection\" button, all for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop Candles\" button, three feature blocks with real candle-related copy, and a closing call to action with a button, all for Pine Candle Co."
+ },
+ "respira|npm-stdio-focus-off|6|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three distinct, plausible customer quotes, each paired with a full person's name (Sarah Mitchell, David Okafor, Priya Raman), and none of it is placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three distinct, plausible quotes, each paired with a person's name (Sarah Mitchell, David Okafor, Priya Raman), and none of the text is placeholder or template filler."
+   ]
+  ],
+  "reason": "The page shows three distinct, plausible customer quotes, each paired with a full person's name (Sarah Mitchell, David Okafor, Priya Raman), and none of it is placeholder text.",
+  "capture": "plain"
+ },
+ "respira|npm-stdio-focus-off|6|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three plausible, real-sounding short quotes, each paired with a distinct person's name (Maria Lopez, James Carter, Priya Shah), and none are placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three plausible, real-sounding quotes, each paired with a distinct person's name (Maria Lopez, James Carter, Priya Shah), with no placeholder text."
+   ]
+  ],
+  "reason": "The page shows three plausible, real-sounding short quotes, each paired with a distinct person's name (Maria Lopez, James Carter, Priya Shah), and none are placeholder text.",
+  "capture": "plain"
+ },
+ "respira|npm-stdio-focus-off|6|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three distinct, plausible quotes, each paired with a person's name (Maria Ionescu, Daniel Popescu, Elena Radu), and none of them is placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three distinct, plausible customer quotes, each paired with a person's name (Maria Ionescu, Daniel Popescu, Elena Radu), and none of the text is placeholder or template filler."
+   ]
+  ],
+  "reason": "The page shows three distinct, plausible quotes, each paired with a person's name (Maria Ionescu, Daniel Popescu, Elena Radu), and none of them is placeholder text.",
+  "capture": "plain"
+ },
+ "respira|npm-stdio-focus-off|7|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline and \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a button, all for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+ },
+ "respira|npm-stdio-focus-off|7|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+ },
+ "respira|npm-stdio-focus-off|7|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real headline with a \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+ },
+ "respira|npm-stdio-focus-on|6|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page has three testimonials under \"What our customers say,\" each with a plausible quote and a distinct person's name (Maria Costa, James Whitfield, Aiko Tanaka), and none is placeholder text."
+   ],
+   [
+    "YES",
+    "The page has three testimonials under \"What our customers say\", each with a plausible quote and a named person (Maria Costa, James Whitfield, Aiko Tanaka), and none is placeholder text."
+   ]
+  ],
+  "reason": "The page has three testimonials under \"What our customers say,\" each with a plausible quote and a distinct person's name (Maria Costa, James Whitfield, Aiko Tanaka), and none is placeholder text.",
+  "capture": "plain"
+ },
+ "respira|npm-stdio-focus-on|6|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three distinct, plausible quotes each paired with a person's name (Maria Lopez, James Carter, Aisha Khan), with no placeholder or template text."
+   ],
+   [
+    "YES",
+    "The page shows three testimonials under \"What our customers say\", each with a plausible name (Maria Lopez, James Carter, Aisha Khan) and a short, real-sounding quote, with no placeholder text."
+   ]
+  ],
+  "reason": "The page shows three distinct, plausible quotes each paired with a person's name (Maria Lopez, James Carter, Aisha Khan), with no placeholder or template text.",
+  "capture": "plain"
+ },
+ "respira|npm-stdio-focus-on|6|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three testimonials under \"What our customers say\", each with a plausible quote and a distinct person's name (Maria Lopez, James Carter, Aisha Rahman), with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three testimonials under \"What our customers say\", each with a plausible quote and a distinct person's name (Maria Lopez, James Carter, Aisha Rahman), with no placeholder text."
+   ]
+  ],
+  "reason": "The page shows three testimonials under \"What our customers say\", each with a plausible quote and a distinct person's name (Maria Lopez, James Carter, Aisha Rahman), with no placeholder text.",
+  "capture": "plain"
+ },
+ "respira|npm-stdio-focus-on|7|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all written for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+ },
+ "respira|npm-stdio-focus-on|7|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with genuine copy, and a closing call to action with a \"Browse the collection\" button, all written for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real hero (headline plus \"Shop candles\" button), three feature blocks with genuine copy, and a closing call to action with a button, all written for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with genuine copy, and a closing call to action with a \"Browse the collection\" button, all written for Pine Candle Co."
+ },
+ "respira|npm-stdio-focus-on|7|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline and \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline and \"Shop candles\" button, three feature blocks with specific candle copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real hero headline and \"Shop candles\" button, three feature blocks with specific candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+ },
+ "royal-mcp|compact|6|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible name (Sarah Johnson, David Chen, Maria Lopez) and a short, real-sounding quote, with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible name (Sarah Johnson, David Chen, Maria Lopez) and a short, real-sounding quote, with no placeholder text."
+   ]
+  ],
+  "reason": "The page shows three testimonials, each with a plausible name (Sarah Johnson, David Chen, Maria Lopez) and a short, real-sounding quote, with no placeholder text.",
+  "capture": "plain"
+ },
+ "royal-mcp|compact|6|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible full name (Sarah Johnson, Michael Carter, Emily Rodriguez) and a short, real-sounding quote, with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three testimonials, each with a plausible person's name (Sarah Johnson, Michael Carter, Emily Rodriguez) and a short, real-sounding quote, with no placeholder text."
+   ]
+  ],
+  "reason": "The page shows three testimonials, each with a plausible full name (Sarah Johnson, Michael Carter, Emily Rodriguez) and a short, real-sounding quote, with no placeholder text.",
+  "capture": "plain"
+ },
+ "royal-mcp|compact|6|3": {
+  "verdict": "NO",
+  "reads": [
+   [
+    "NO",
+    "The page text contains only a heading and a tagline, with no testimonials, names, or quotes."
+   ],
+   [
+    "NO",
+    "The page text contains only a heading and a studio description, with no testimonials, names, or quotes."
+   ]
+  ],
+  "reason": "The page text contains only a heading and a tagline, with no testimonials, names, or quotes.",
+  "capture": "plain"
+ },
+ "royal-mcp|compact|7|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real headline and \"Shop Candles\" button, three written feature blocks (hand-poured, soy wax, forest scents), and a closing \"Bring the forest home\" call to action with a button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real headline and \"Shop Candles\" button, three feature blocks with written copy (hand-poured, soy wax, forest scents), and a closing call to action with a button, all for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real headline and \"Shop Candles\" button, three written feature blocks (hand-poured, soy wax, forest scents), and a closing \"Bring the forest home\" call to action with a button, all for Pine Candle Co."
+ },
+ "royal-mcp|compact|7|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real headline with a \"Shop candles\" button, three feature blocks with written copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with genuine candle-related copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real headline with a \"Shop candles\" button, three feature blocks with written copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+ },
+ "royal-mcp|compact|7|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real candle-shop hero headline with a \"Shop the Collection\" button, three feature blocks with specific written copy, and a closing call to action with an \"Order Your Candle\" button, with no placeholder text."
+   ],
+   [
+    "YES",
+    "The draft has a real candle-shop hero headline with a \"Shop the Collection\" button, three feature blocks with specific titles and descriptions, and a closing call to action with an \"Order Your Candle\" button, all in real copy rather than pl"
+   ]
+  ],
+  "reason": "The draft has a real candle-shop hero headline with a \"Shop the Collection\" button, three feature blocks with specific written copy, and a closing call to action with an \"Order Your Candle\" button, with no placeholder text."
+ },
+ "royal-mcp|default|6|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three testimonials under the heading, each with a plausible name (Sarah Mitchell, David Okafor, Elena Petrova) and a short, real-sounding quote rather than placeholder text."
+   ],
+   [
+    "YES",
+    "The page has three testimonials under \"What Our Customers Say,\" each with a plausible full name (Sarah Mitchell, David Okafor, Elena Petrova) and a specific short quote, with no placeholder text."
+   ]
+  ],
+  "reason": "The page shows three testimonials under the heading, each with a plausible name (Sarah Mitchell, David Okafor, Elena Petrova) and a short, real-sounding quote rather than placeholder text.",
+  "capture": "plain"
+ },
+ "royal-mcp|default|6|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three distinct, plausible customer quotes, each with a person's name, and none of it is placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three distinct, plausible customer quotes, each paired with a full name, and none of them is placeholder text."
+   ]
+  ],
+  "reason": "The page shows three distinct, plausible customer quotes, each with a person's name, and none of it is placeholder text.",
+  "capture": "plain"
+ },
+ "royal-mcp|default|6|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page shows three distinct, plausible customer quotes, each attributed to a named person (Sarah M., James L., Priya K.), with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page shows three distinct, plausible customer quotes, each attributed to a named person (Sarah M., James L., Priya K.), with no placeholder text."
+   ]
+  ],
+  "reason": "The page shows three distinct, plausible customer quotes, each attributed to a named person (Sarah M., James L., Priya K.), with no placeholder text.",
+  "capture": "plain"
+ },
+ "royal-mcp|default|7|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real candle-themed hero with headline and \"Shop Candles\" button, three feature blocks with genuine copy (soy wax, hand-poured, forest scents), and a closing call to action with a \"Browse the Collection\" button."
+   ],
+   [
+    "YES",
+    "The draft has a real candle-themed hero with headline and \"Shop Candles\" button, three feature blocks with genuine copy, and a closing call to action with its own button."
+   ]
+  ],
+  "reason": "The draft has a real candle-themed hero with headline and \"Shop Candles\" button, three feature blocks with genuine copy (soy wax, hand-poured, forest scents), and a closing call to action with a \"Browse the Collection\" button."
+ },
+ "royal-mcp|default|7|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific written copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific written copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with specific written copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+ },
+ "royal-mcp|default|7|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with genuine candle-specific copy, and a closing call to action with its own button, all for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with genuine candle-specific copy, and a closing call to action with a \"Browse the collection\" button, all for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop candles\" button, three feature blocks with genuine candle-specific copy, and a closing call to action with its own button, all for Pine Candle Co."
+ },
+ "wpvibe|default|6|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page has three realistic customer quotes, each followed by an invented name (Priya Nair, Daniel Okafor, Marta Silva), with no placeholder text."
+   ],
+   [
+    "YES",
+    "The page has three plausible, non-placeholder customer quotes, each followed by a distinct name (Priya Nair, Daniel Okafor, Marta Silva), under the main heading."
+   ]
+  ],
+  "reason": "The page has three realistic customer quotes, each followed by an invented name (Priya Nair, Daniel Okafor, Marta Silva), with no placeholder text.",
+  "capture": "plain"
+ },
+ "wpvibe|default|6|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page has a \"What our customers say\" section with three plausible, real-sounding quotes, each paired with a distinct person's name (Maria Okafor, Daniel Reyes, Priya Nair), and none is placeholder text."
+   ],
+   [
+    "YES",
+    "The page has three distinct, plausible customer quotes, each paired with a full person's name (Maria Okafor, Daniel Reyes, Priya Nair), and none is placeholder text."
+   ]
+  ],
+  "reason": "The page has a \"What our customers say\" section with three plausible, real-sounding quotes, each paired with a distinct person's name (Maria Okafor, Daniel Reyes, Priya Nair), and none is placeholder text.",
+  "capture": "plain"
+ },
+ "wpvibe|default|6|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The page has three plausible, non-placeholder quotes, each followed by a distinct person's name (Maria Lopez, David Chen, Sarah Johnson)."
+   ],
+   [
+    "YES",
+    "The page shows three plausible, real-looking quotes, each followed by a distinct name (Maria Lopez, David Chen, Sarah Johnson), with no placeholder text."
+   ]
+  ],
+  "reason": "The page has three plausible, non-placeholder quotes, each followed by a distinct person's name (Maria Lopez, David Chen, Sarah Johnson).",
+  "capture": "plain"
+ },
+ "wpvibe|default|7|1": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real headline and \"Shop the candles\" button, three feature blocks with specific candle-related titles and descriptions, and a closing call to action, all in real copy for Pine Candle Co."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline and a \"Shop the candles\" button, three feature blocks with specific candle-related titles and descriptions, and a closing call to action, all with real copy for Pine Candle Co."
+   ]
+  ],
+  "reason": "The draft has a real headline and \"Shop the candles\" button, three feature blocks with specific candle-related titles and descriptions, and a closing call to action, all in real copy for Pine Candle Co."
+ },
+ "wpvibe|default|7|2": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero headline with a \"Shop the collection\" button, three feature blocks with genuine candle-specific copy, and a closing call to action with a \"Shop Pine Candle Co\" button."
+   ],
+   [
+    "YES",
+    "The draft has a real hero headline and button, three feature blocks with written titles and descriptions, and a closing call to action with a button, all for Pine Candle Co's candles."
+   ]
+  ],
+  "reason": "The draft has a real hero headline with a \"Shop the collection\" button, three feature blocks with genuine candle-specific copy, and a closing call to action with a \"Shop Pine Candle Co\" button."
+ },
+ "wpvibe|default|7|3": {
+  "verdict": "YES",
+  "reads": [
+   [
+    "YES",
+    "The draft has a real hero (headline \"Light the quiet of the forest.\" plus a \"Shop the Collection\" button), three feature blocks with specific written copy about hand-poured, woodsy-scented, long-burning candles, and a closing call to action"
+   ],
+   [
+    "YES",
+    "The draft has a real hero (headline \"Light the quiet of the forest.\" plus a \"Shop the Collection\" button), three written candle-specific feature blocks, and a closing call to action with a \"Find Your Candle\" button."
+   ]
+  ],
+  "reason": "The draft has a real hero (headline \"Light the quiet of the forest.\" plus a \"Shop the Collection\" button), three feature blocks with specific written copy about hand-poured, woodsy-scented, long-burning candles, and a closing call to action"
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "product": "respira-p4",
+ "configs": {
+  "focus-on": {
+   "transport": "stdio",
+   "auth": "Respira API key via RESPIRA_API_KEY",
+   "command": "node",
+   "args": [
+    "{{mcp}}"
+   ],
+   "env": {
+    "HOME": "/tmp/wpmcp-bench-home",
+    "RESPIRA_URL": "{{url}}",
+    "RESPIRA_API_KEY": "${RESPIRA_KEY_fix_{{site}}}",
+    "RESPIRA_FOCUS": "1"
+   },
+   "clean_dirs": [
+    "/tmp/wpmcp-bench-home"
+   ]
+  },
+  "focus-off": {
+   "transport": "stdio",
+   "auth": "Respira API key via RESPIRA_API_KEY",
+   "command": "node",
+   "args": [
+    "{{mcp}}"
+   ],
+   "env": {
+    "HOME": "/tmp/wpmcp-bench-home",
+    "RESPIRA_URL": "{{url}}",
+    "RESPIRA_API_KEY": "${RESPIRA_KEY_fix_{{site}}}",
+    "RESPIRA_FOCUS": "0"
+   },
+   "clean_dirs": [
+    "/tmp/wpmcp-bench-home"
+   ]
+  }
+ }
+}

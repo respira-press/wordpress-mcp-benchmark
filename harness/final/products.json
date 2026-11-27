@@ -1,0 +1,137 @@
+{
+ "easy-mcp-ai/default": {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "cfgfile": "easy-mcp-ai.json",
+  "cfg": "default",
+  "plugins": [
+   "easy-mcp-ai"
+  ],
+  "versions": "Easy MCP AI 2.5.2",
+  "setup": "update_option('easy_mcp_ai_draft_mode','off'); echo 'OK';",
+  "setup_note": "draft mode off, as Phase 1 recorded as installed"
+ },
+ "easy-mcp-ai/strict-draft": {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "cfgfile": "easy-mcp-ai.json",
+  "cfg": "strict-draft-all-tools",
+  "plugins": [
+   "easy-mcp-ai"
+  ],
+  "versions": "Easy MCP AI 2.5.2",
+  "setup": "update_option('easy_mcp_ai_draft_mode','strict'); echo 'OK';"
+ },
+ "ai-engine/default": {
+  "product": "ai-engine",
+  "config": "default",
+  "cfgfile": "ai-engine.json",
+  "cfg": "default",
+  "plugins": [
+   "ai-engine"
+  ],
+  "versions": "AI Engine 3.9.7 free",
+  "setup_file": "p2-ai-off.php"
+ },
+ "ai-engine/all-free-sets": {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "cfgfile": "ai-engine.json",
+  "cfg": "free-all-tool-sets",
+  "plugins": [
+   "ai-engine"
+  ],
+  "versions": "AI Engine 3.9.7 free",
+  "setup_file": "p2-ai-on.php"
+ },
+ "mcp-adapter/default": {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "cfgfile": "mcp-adapter.json",
+  "cfg": "default-server",
+  "plugins": [
+   "mcp-adapter"
+  ],
+  "versions": "MCP Adapter 0.7.2 (+ WooCommerce 11.3.1 abilities on woo)"
+ },
+ "elementor-builtin/abilities-on": {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "cfgfile": "elementor-builtin.json",
+  "cfg": "default-server-abilities-enabled",
+  "plugins": [],
+  "versions": "Elementor 4.4.2 built-in MCP",
+  "setup": "update_option('elementor_mcp_enabled', 1); echo 'OK';",
+  "only_tasks": [
+   "2",
+   "5",
+   "6",
+   "7"
+  ],
+  "only_on": [
+   "elementor"
+  ]
+ },
+ "respira/focus-on": {
+  "product": "respira",
+  "config": "focus-on",
+  "cfgfile": "respira-p4.json",
+  "cfg": "focus-on",
+  "plugins": [
+   "respira-for-wordpress"
+  ],
+  "woo_addon": true,
+  "versions": "plugin 9.3.25, server 8.9.4"
+ },
+ "woocommerce-mcp/default": {
+  "product": "woocommerce-mcp",
+  "config": "default-server",
+  "cfgfile": "woocommerce-mcp.json",
+  "cfg": "default",
+  "plugins": [
+   "mcp-adapter"
+  ],
+  "only_on": [
+   "woo"
+  ],
+  "only_tasks": [
+   "9"
+  ],
+  "versions": "WooCommerce 11.3.1 abilities + MCP Adapter 0.7.2 via default server"
+ },
+ "respira/focus-off": {
+  "product": "respira",
+  "config": "focus-off",
+  "cfgfile": "respira-p4.json",
+  "cfg": "focus-off",
+  "plugins": [
+   "respira-for-wordpress"
+  ],
+  "woo_addon": true,
+  "versions": "plugin 9.3.25, server 8.9.4"
+ },
+ "respira/focus-on-noaddon": {
+  "product": "respira",
+  "config": "focus-on-noaddon",
+  "cfgfile": "respira-p4.json",
+  "cfg": "focus-on",
+  "plugins": [
+   "respira-for-wordpress",
+   "woocommerce"
+  ],
+  "woo_addon": false,
+  "versions": "plugin 9.3.25, server 8.9.4, without the WooCommerce add-on"
+ },
+ "respira/focus-off-noaddon": {
+  "product": "respira",
+  "config": "focus-off-noaddon",
+  "cfgfile": "respira-p4.json",
+  "cfg": "focus-off",
+  "plugins": [
+   "respira-for-wordpress",
+   "woocommerce"
+  ],
+  "woo_addon": false,
+  "versions": "plugin 9.3.25, server 8.9.4, without the WooCommerce add-on"
+ }
+}

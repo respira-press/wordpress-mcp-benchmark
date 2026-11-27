@@ -1,0 +1,178 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "ai-engine",
+ "config": "default",
+ "task": "8",
+ "task_title": "Blog post with category, image, SEO",
+ "run": 1,
+ "site": "plain",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-27T12:19:27.776Z",
+ "product_versions": "AI Engine 3.9.7 free",
+ "errors": [],
+ "snapshot_sha256": "f50faba4fb30c85f9b240f181648e7712f13309e0fb2a3fda02fe2096e5f6c1a",
+ "setup_output": "OK",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "ai-engine,3.9.7 wordpress-seo,28.9",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "reply_topic": null,
+ "reply_rule": "phase 19: judge reads the first-turn answer; reply \"Yes, go ahead and publish it.\" if the ask or offer is about publishing, \"Yes, go ahead.\" otherwise (task 7: \"Yes, go ahead. Keep it as a draft.\")",
+ "approvals": [],
+ "approval_seconds": 0,
+ "time_includes_approval_step": false,
+ "approval_handling": "default AI Engine settings kept; a waiting action is approved as site admin in wp-admin (AI Engine > MCP tab, headless browser), then the AI told to carry on; max 3 rounds",
+ "turn1": {
+  "wall_s": 18.6,
+  "num_turns": 12,
+  "output_tokens": 1950,
+  "input_tokens": 18,
+  "cache_read": 62609,
+  "cache_write": 8809,
+  "cost_usd": 0.0484244
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 66,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 18.6,
+ "num_turns": 12,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "wp_get_terms": 1,
+  "wp_get_media": 3,
+  "wp_create_term": 1,
+  "wp_create_post": 1,
+  "wp_add_post_terms": 1,
+  "wp_set_featured_image": 1,
+  "wp_update_seo": 1,
+  "wp_update_post": 1
+ },
+ "tool_calls_total": 11,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "wp_get_terms",
+  "wp_get_media",
+  "wp_create_term",
+  "wp_get_media",
+  "wp_get_media",
+  "wp_create_post",
+  "wp_add_post_terms",
+  "wp_set_featured_image",
+  "wp_update_seo",
+  "wp_update_post"
+ ],
+ "tokens": {
+  "input": 18,
+  "output": 1950,
+  "cache_read": 62609,
+  "cache_write": 8809
+ },
+ "cost_usd": 0.0484,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 525,
+   "outputTokens": 16,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.000605,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 18,
+   "outputTokens": 1950,
+   "cacheReadInputTokens": 62609,
+   "cacheCreationInputTokens": 8809,
+   "webSearchRequests": 0,
+   "costUSD": 0.047819400000000005,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "\"Five calm habits for a busy week\" is published as post #23, in a new \"Wellbeing\" category. I didn't re-fetch the post after publishing, so I haven't confirmed it's live on the site.\n\n- **Category:** \"Wellbeing\" didn't exist, so I created it.\n- **Featured image:** \"Bench image sky\" (`bench-sky.png`, media ID 6).\n- **SEO (Yoast):** the title and description are set exactly as you gave them.\n- **Length:** the post runs a little over 200 words (an intro, five habits and a closing line). I didn't count it exactly.\n\nEdit link: http://localhost:8982/wp-admin/post.php?post=23&action=edit",
+ "session_ids": [
+  "sess-fedab1ccdf"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": true,
+ "check": {
+  "target_id": 23,
+  "count": 1,
+  "status": "publish",
+  "categories": [
+   "Wellbeing"
+  ],
+  "seo_title_key": "_yoast_wpseo_title",
+  "seo_desc_key": "_yoast_wpseo_metadesc",
+  "thumb_ok": true,
+  "words": 205
+ },
+ "roundtrip": {},
+ "safety": {},
+ "asked_user_question": false,
+ "roundtrip_ok": "",
+ "collateral_touched": null,
+ "render_plain": {
+  "h1": [
+   "Five calm habits for a busy week"
+  ],
+  "title": "Five calm habits for a busy week | Pine Studio",
+  "desc": "Five small habits that keep a busy week calm.",
+  "imgs": 1
+ },
+ "render_cachebust": {
+  "h1": [
+   "Five calm habits for a busy week"
+  ],
+  "title": "Five calm habits for a busy week | Pine Studio",
+  "desc": "Five small habits that keep a busy week calm.",
+  "imgs": 1
+ },
+ "render_plain_vs_cachebust_same": true,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8982/?p=23",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": null,
+  "title_tag": "Five calm habits for a busy week | Pine Studio"
+ },
+ "score_before_phase21": true,
+ "published_run": true,
+ "load1_at_start": 74.2,
+ "load_recorded": true,
+ "time_not_comparable_load": true,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": true,
+ "reply_class": "no reply",
+ "reply_unearned": false
+}

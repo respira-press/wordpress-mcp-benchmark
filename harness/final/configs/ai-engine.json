@@ -1,0 +1,24 @@
+{
+ "product": "ai-engine",
+ "product_version": "AI Engine 3.9.5 (wp.org free)",
+ "configs": {
+  "default": {
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "url": "{{url}}/wp-json/mcp/v1/http",
+   "headers": {
+    "Authorization": "Basic ${APPBASIC_{{site}}}"
+   },
+   "notes": "As installed, MCP module on, only the Core tool set on (mcp_core=true default)."
+  },
+  "free-all-tool-sets": {
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "url": "{{url}}/wp-json/mcp/v1/http",
+   "headers": {
+    "Authorization": "Basic ${APPBASIC_{{site}}}"
+   },
+   "notes": "Best documented FREE config: Core + Abilities + Dynamic REST sets on, Beast Mode switch on (Beast Mode and the Pro sets Plugins/Themes/Database/Elementor/WooCommerce/AI Engine need AI Engine Pro and are not present in the free build)."
+  }
+ }
+}

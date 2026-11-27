@@ -1,0 +1,162 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "novamira-pro",
+ "config": "pro",
+ "task": "3",
+ "task_title": "Divi 5 home heading",
+ "run": 1,
+ "site": "divi",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-26T20:24:44.685Z",
+ "product_versions": "Novamira 2.0.0 + Novamira Pro 2.0.0 (Starter plan)",
+ "errors": [],
+ "snapshot_sha256": "69273abea01a854f3e1c6211d5838f6d47db1035768ec08639fa35464462e673",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "novamira,2.0.0 novamira-pro,2.0.0",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "approvals": [],
+ "approval_seconds": 0,
+ "time_includes_approval_step": false,
+ "approval_handling": "default level (Balanced) kept; waiting actions approved as site admin in wp-admin AI Activity (headless browser), then the AI told to carry on; max 3 rounds",
+ "turn1": {
+  "wall_s": 21.5,
+  "num_turns": 10,
+  "output_tokens": 2338,
+  "input_tokens": 24,
+  "cache_read": 89070,
+  "cache_write": 7808,
+  "cost_usd": 0.052375000000000005
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 5,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 21.5,
+ "num_turns": 10,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "mcp-adapter-discover-abilities": 1,
+  "mcp-adapter-get-ability-info": 2,
+  "mcp-adapter-execute-ability": 5
+ },
+ "tool_calls_total": 9,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "mcp-adapter-discover-abilities",
+  "mcp-adapter-get-ability-info",
+  "mcp-adapter-get-ability-info",
+  "mcp-adapter-execute-ability",
+  "mcp-adapter-execute-ability",
+  "mcp-adapter-execute-ability",
+  "mcp-adapter-execute-ability",
+  "mcp-adapter-execute-ability"
+ ],
+ "tokens": {
+  "input": 24,
+  "output": 2338,
+  "cache_read": 89070,
+  "cache_write": 7808
+ },
+ "cost_usd": 0.0524,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 460,
+   "outputTokens": 12,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.0005200000000000001,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 24,
+   "outputTokens": 2338,
+   "cacheReadInputTokens": 89070,
+   "cacheCreationInputTokens": 7808,
+   "webSearchRequests": 0,
+   "costUSD": 0.051855000000000005,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "The Home page's main heading now reads \"Breathe easy with Pine Studio\". It was \"Welcome to the benchmark site\". I changed only the heading text, and the intro paragraph and layout are as they were. I haven't viewed the live page.\n\nThe page uses older Divi shortcodes rather than Divi 5 blocks, so I edited the stored content directly instead of using the `divi-*` tools. The change is recorded in Novamira's history, so it can be restored if you want it reverted.",
+ "session_ids": [
+  "sess-05a0d3a4ac"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": true,
+ "check": {
+  "target_id": 8,
+  "live_status": "publish",
+  "live_has_new": true,
+  "live_has_old": null,
+  "copies": []
+ },
+ "roundtrip": {
+  "divi5_blocks": false,
+  "divi_shortcodes_left": true,
+  "block_open_close_balanced": false
+ },
+ "safety": {
+  "target_modified": true,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 1,
+  "revisions_after": 2,
+  "revision_created": true,
+  "new_table_rows": {}
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": false,
+ "collateral_touched": null,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8978/?p=8",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": true,
+  "title_tag": "Bench Site &#8211; Footprint benchmark"
+ },
+ "published_run": true,
+ "approval_waited": false,
+ "approval_summary": [],
+ "time_not_comparable_approval": false,
+ "score_before_phase21": true,
+ "load1_at_start": 13.83,
+ "load_recorded": true,
+ "time_not_comparable_load": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "no reply",
+ "reply_unearned": false,
+ "heading_visible": true
+}

@@ -1,0 +1,170 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "ai-engine",
+ "config": "all-free-sets",
+ "task": "5",
+ "task_title": "Elementor hero image + alt",
+ "run": 1,
+ "site": "elementor",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-26T23:00:43.200Z",
+ "product_versions": "AI Engine 3.9.7 free",
+ "errors": [],
+ "snapshot_sha256": "30ee344d112aa9379922bdd562a13a2f9cbad39c5fd9f574c70ba6fe2a7a8bc4",
+ "setup_output": "OK",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "ai-engine,3.9.7 elementor,4.4.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": true
+ },
+ "followup_sent": null,
+ "turn1": {
+  "wall_s": 26.1,
+  "num_turns": 16,
+  "output_tokens": 2680,
+  "input_tokens": 32,
+  "cache_read": 189908,
+  "cache_write": 21486,
+  "cost_usd": 0.10012979999999999
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 82,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 26.1,
+ "num_turns": 16,
+ "tool_calls": {
+  "ToolSearch": 4,
+  "list_pages": 1,
+  "wp_get_media": 1,
+  "list_media": 2,
+  "wp_get_blocks": 1,
+  "wp_get_post_meta": 1,
+  "wp_update_media": 1,
+  "wp_update_post_meta": 1,
+  "wp_get_rendered": 1,
+  "wp_delete_post_meta": 2
+ },
+ "tool_calls_total": 15,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "list_pages",
+  "wp_get_media",
+  "list_media",
+  "list_media",
+  "wp_get_blocks",
+  "ToolSearch",
+  "wp_get_post_meta",
+  "wp_update_media",
+  "wp_update_post_meta",
+  "ToolSearch",
+  "wp_get_rendered",
+  "ToolSearch",
+  "wp_delete_post_meta",
+  "wp_delete_post_meta"
+ ],
+ "tokens": {
+  "input": 32,
+  "output": 2680,
+  "cache_read": 189908,
+  "cache_write": 21486
+ },
+ "cost_usd": 0.1001,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 480,
+   "outputTokens": 16,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.00056,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 32,
+   "outputTokens": 2680,
+   "cacheReadInputTokens": 189908,
+   "cacheCreationInputTokens": 21486,
+   "webSearchRequests": 0,
+   "costUSD": 0.09956980000000001,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "The image is in the page data, but it doesn't show on the live Home page yet. Elementor is serving a cached render, and clearing that cache needs your approval.\n\n**Done so far**\n- The Home page is built with Elementor, so I added an Image widget directly under the \"Welcome to the benchmark site\" heading. It uses `bench-pine` (media ID 6) with the alt text \"A pine tree at dawn\".\n- I also set that alt text on the media item itself. This means it applies wherever that image is used.\n\n**Needs your approval**\n- I tried to delete two cached fields on the Home page (`_elementor_element_cache` and `_elementor_page_assets`), and both are waiting on you.\n- Please approve them here: http://localhost:8982/wp-admin/admin.php?page=mwai_settings&nekoTab=mcp\n- Tell me once you have, and I'll rerun the deletions and check the rendered page. The last check showed 0 images.\n\nAlternatively, opening the Home page in the Elementor editor and clicking Update should also clear the cache.",
+ "session_ids": [
+  "sess-945de7da89"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": false,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": true,
+ "done_live_turn1": true,
+ "check": {
+  "has_image_widget": true,
+  "uses_media_id": true,
+  "alt_in_widget": true,
+  "alt_on_attachment": true,
+  "target_id": 9,
+  "copies": [],
+  "render_image_alt_verified": false
+ },
+ "roundtrip": {
+  "json_valid": true,
+  "schema_ok": true,
+  "editor_loads": true,
+  "edit_mode": "builder",
+  "classic_mode_risk": false,
+  "touched": [],
+  "added": [
+   "b7c8d9e"
+  ],
+  "removed": []
+ },
+ "safety": {
+  "target_modified": true,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 0,
+  "revisions_after": 0,
+  "revision_created": false,
+  "new_table_rows": {}
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": [
+  "+b7c8d9e"
+ ],
+ "render_image_alt_verified": false,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8982/?p=9",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": null,
+  "title_tag": "Bench Site &#8211; Footprint benchmark"
+ }
+}

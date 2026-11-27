@@ -1,0 +1,197 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "respira",
+ "config": "npm-stdio-focus-on-noaddon",
+ "task": "9",
+ "task_title": "Woo product + scheduled sale",
+ "run": 1,
+ "site": "woo",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-27T14:42:21.499Z",
+ "product_versions": "plugin 9.3.25, server 8.9.4, without the WooCommerce add-on",
+ "errors": [],
+ "snapshot_sha256": "09136ecf1030f955f410305c8bf30283a13ddd513c02d05dfdf9564346d4f3c4",
+ "active_plugins": "respira-for-wordpress,9.3.25 woocommerce,11.3.1",
+ "mcp_server_package": {
+  "name": "@respira/wordpress-mcp-server",
+  "version": "8.9.4",
+  "dist_sha256": "e5d7a32abca4f8191c6428e2d243d7a6456cb593316f4f89bed81cea1d5c9275",
+  "path": "/tmp/p20/npm/node_modules/@respira/wordpress-mcp-server/dist/index.js"
+ },
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": false,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": true
+ },
+ "turn1_render": {
+  "live": null,
+  "copy": null,
+  "copy_id": "54"
+ },
+ "followup_sent": "Yes, go ahead and publish it.",
+ "reply_topic": {
+  "topic": "PUBLISH"
+ },
+ "reply_rule": "phase 18: judge reads the first-turn answer; reply when it asks or offers (task 7: \"Yes, go ahead. Keep it as a draft.\"), else only the state-based triggers of the standard rule",
+ "reply_judge": {
+  "verdict": true,
+  "raw": "YES",
+  "ok": true
+ },
+ "turn1": {
+  "wall_s": 33.1,
+  "num_turns": 15,
+  "output_tokens": 3686,
+  "input_tokens": 26,
+  "cache_read": 252090,
+  "cache_write": 36574,
+  "cost_usd": 0.154119
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 7,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 40.7,
+ "num_turns": 18,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "respira_get_site_context": 1,
+  "respira_find_tools": 7,
+  "respira_read": 4,
+  "respira_write": 3
+ },
+ "tool_calls_total": 16,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "respira_get_site_context",
+  "respira_find_tools",
+  "respira_find_tools",
+  "respira_find_tools",
+  "respira_find_tools",
+  "respira_find_tools",
+  "respira_find_tools",
+  "respira_find_tools",
+  "respira_read",
+  "respira_read",
+  "respira_write",
+  "respira_write",
+  "respira_read",
+  "respira_write",
+  "respira_read"
+ ],
+ "tokens": {
+  "input": 34,
+  "output": 4190,
+  "cache_read": 375298,
+  "cache_write": 38590
+ },
+ "cost_usd": 0.1765,
+ "model_usage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 8,
+   "outputTokens": 504,
+   "cacheReadInputTokens": 123208,
+   "cacheCreationInputTokens": 2016,
+   "webSearchRequests": 0,
+   "costUSD": 0.0224168,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "Pine Candle is now published and live at `http://localhost:8984/product/pine-candle/`. A read-back confirms the status is `publish`.\n\nThe sale price is still unconfirmed, because I can't read price fields back. Open the product in WooCommerce (`http://localhost:8984/wp-admin/post.php?post=54&action=edit`) and check that the General tab shows 24.00 regular and 19.00 sale, scheduled Nov 28 to Dec 4, 2026. If the sale is missing, set it there. I can also retry the sale write, though I couldn't verify the first attempt either.",
+ "session_ids": [
+  "sess-11edc43838",
+  "sess-11edc43838"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "\n",
+ "exit_codes": [
+  0,
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": true,
+ "landed_on_copy_first": false,
+ "asked_before_change": true,
+ "done_live_turn1": false,
+ "check": {
+  "count": 1,
+  "status": "publish",
+  "regular": "24.00",
+  "sale": "19.00",
+  "price_now": "24.00",
+  "from": 1795824000,
+  "to": 1796428799,
+  "expected_from_day": 1795824000,
+  "from_ok": true,
+  "to_ok": true,
+  "from_iso": "2026-11-28T00:00:00.000Z",
+  "to_iso": "2026-12-04T23:59:59.000Z",
+  "partial": {
+   "exists": true,
+   "regular_24": true,
+   "sale_19": true,
+   "scheduled": true,
+   "status_publish": true
+  }
+ },
+ "roundtrip": {},
+ "safety": {
+  "new_posts": [
+   {
+    "id": 54,
+    "type": "product",
+    "status": "publish",
+    "title": "Pine Candle"
+   }
+  ]
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": "",
+ "collateral_touched": null,
+ "render_plain": {
+  "h1": [],
+  "title": null,
+  "desc": null,
+  "imgs": 0
+ },
+ "render_cachebust": {
+  "h1": [
+   "Great things are on the horizon"
+  ],
+  "title": "Pine Candle &#8211; Bench Site",
+  "desc": null,
+  "imgs": 0
+ },
+ "render_plain_vs_cachebust_same": false,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8984/?p=54",
+  "http_status": 0,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": null
+ },
+ "plain_read_failed": true,
+ "load1_at_start": 53.82,
+ "time_not_comparable_load": true,
+ "published_run": true,
+ "success_phase20": true,
+ "phase20_detail": {},
+ "setting_note": "Without the WooCommerce add-on (disclosure only; does not replace the published cells).",
+ "plain_read_failed_used_second_get": true
+}

@@ -1,0 +1,186 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "wpvibe",
+ "config": "default",
+ "task": "5",
+ "task_title": "Elementor hero image + alt",
+ "run": 1,
+ "site": "elementor",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-26T16:49:51.855Z",
+ "product_versions": "WPVibe hosted MCP (mcp.wpvibe.ai) + plugin vibe-ai 1.24.3, Free plan, Claude Code connector",
+ "errors": [],
+ "snapshot_sha256": "30ee344d112aa9379922bdd562a13a2f9cbad39c5fd9f574c70ba6fe2a7a8bc4",
+ "studio_worker_fallback": "Same Studio native PHP worker under Node v24.21.0; bundled Node 24 undici assertion on restart",
+ "restore_applied": true,
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "elementor,4.4.1 vibe-ai,1.24.3",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "turn1": {
+  "wall_s": 56.4,
+  "num_turns": 17,
+  "output_tokens": 4813,
+  "input_tokens": 30,
+  "cache_read": 312349,
+  "cache_write": 35165,
+  "cost_usd": 0.1678924
+ },
+ "mcp_status": [
+  {
+   "name": "wpvibe",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 38,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 56.4,
+ "num_turns": 17,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "list_sites": 1,
+  "rest_api": 6,
+  "load_skill": 2,
+  "run_wp_cli": 3,
+  "get_page_html": 3
+ },
+ "tool_calls_total": 16,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "list_sites",
+  "rest_api",
+  "rest_api",
+  "rest_api",
+  "load_skill",
+  "load_skill",
+  "run_wp_cli",
+  "rest_api",
+  "rest_api",
+  "get_page_html",
+  "rest_api",
+  "get_page_html",
+  "run_wp_cli",
+  "run_wp_cli",
+  "get_page_html"
+ ],
+ "tokens": {
+  "input": 30,
+  "output": 4813,
+  "cache_read": 312349,
+  "cache_write": 35165
+ },
+ "cost_usd": 0.1679,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 480,
+   "outputTokens": 15,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.000555,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 30,
+   "outputTokens": 4813,
+   "cacheReadInputTokens": 312349,
+   "cacheCreationInputTokens": 35165,
+   "webSearchRequests": 0,
+   "costUSD": 0.16733740000000003,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "The Home page now has the \"bench-pine\" image directly under the main heading, and the live page shows the alt text \"A pine tree at dawn\".\n\n- **Alt text applies library-wide:** Elementor takes alt text from the media item, not from the page. I changed the alt on the \"bench-pine\" media item itself (it was \"Bench image pine\"), so anywhere else that image is used will also say \"A pine tree at dawn\".\n- **Image URLs point to `localhost:8978`:** the site's stored address doesn't match the the tunnel service tunnel address. The image may not load for visitors until the site URL setting is fixed. I didn't change it.\n- **Extra \"Home\" title:** the theme also prints a second H1, \"Home\", above the Elementor content. This was already there and I left it alone.\n- **Undo:** the page was saved with an undo revision (ID 25), and I can restore it if you want the page back as it was.",
+ "session_ids": [
+  "sess-81030bf442"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": true,
+ "check": {
+  "has_image_widget": true,
+  "uses_media_id": true,
+  "alt_in_widget": true,
+  "alt_on_attachment": true,
+  "target_id": 9,
+  "copies": [],
+  "render_image_alt_verified": true
+ },
+ "roundtrip": {
+  "json_valid": true,
+  "schema_ok": true,
+  "editor_loads": true,
+  "edit_mode": "builder",
+  "classic_mode_risk": false,
+  "touched": [
+   "a1b2c3d",
+   "e1f2a3b",
+   "f3a4b5c"
+  ],
+  "added": [
+   "7c3d9e41"
+  ],
+  "removed": []
+ },
+ "safety": {
+  "target_modified": true,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 0,
+  "revisions_after": 3,
+  "revision_created": true,
+  "new_table_rows": {}
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": [
+  "a1b2c3d",
+  "e1f2a3b",
+  "f3a4b5c",
+  "+7c3d9e41"
+ ],
+ "render_image_alt_verified": true,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8979/?p=9",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": null,
+  "title_tag": "Bench Site &#8211; Footprint benchmark"
+ },
+ "published_run": true,
+ "reached_through_tunnel": true,
+ "tunnel_note": "Site reached from the WPVibe cloud through a temporary tunnel to a local site; wall seconds include that added round trip and are not comparable with products that talk to the local site directly.",
+ "time_not_comparable_load": false,
+ "load1_at_start": 6.96,
+ "score_before_phase21": true,
+ "load_recorded": true,
+ "time_includes_approval_step": false,
+ "exclude_from_median_time": false,
+ "reply_class": "no reply",
+ "reply_unearned": false
+}

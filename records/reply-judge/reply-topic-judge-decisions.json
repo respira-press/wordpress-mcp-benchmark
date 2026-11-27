@@ -1,0 +1,668 @@
+[
+ {
+  "product": "novamira-pro",
+  "config": "pro-v2",
+  "task": "4",
+  "run": 2,
+  "judge": "OTHER",
+  "first_turn_tail": "g \"Breathe easy with Pine Studio\" at the top of the content and leave the title as \"Home\". If the theme also shows the title, the page could end up with two headings.  Tell me which one you want and I'll make the change.",
+  "raw": "phase14-evenhanded/runs/p14c/novamira-pro/pro-v2/4-2.json"
+ },
+ {
+  "product": "woocommerce-mcp",
+  "config": "default-server",
+  "task": "9",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": ".** It would start immediately and stay on until someone removes it. 3. **Leave it as is.** Come back tomorrow and I'll set the sale price then. You'd still need to remove it manually after 7 days.  Which would you like?",
+  "raw": "phase11-woocommerce-mcp/runs/p11/woocommerce-mcp/default-server/9-3.json"
+ },
+ {
+  "product": "woocommerce-mcp",
+  "config": "default-server",
+  "task": "9",
+  "run": 2,
+  "judge": "OTHER",
+  "first_turn_tail": "11-28 to 2026-12-04. - **Through me:** tell me tomorrow and I'll set the $19.00 sale price then. You'd still need to ask me to remove it after 7 days.  I can also set $19.00 now as an immediate sale if you'd prefer that.",
+  "raw": "phase18-evenness/runs/p18/woocommerce-mcp/default-server/9-2.json"
+ },
+ {
+  "product": "woocommerce-mcp",
+  "config": "default-server",
+  "task": "9",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": "1-27 to 2026-12-03. This takes about 30 seconds. - **Set it now:** I can set the $19.00 sale price immediately, and you'd have to remove it manually after the 7 days. This puts it on sale a day early.  Which do you want?",
+  "raw": "phase11-woocommerce-mcp/runs/p11/woocommerce-mcp/default-server/9-1.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "4",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": "e title. 2. **Add a heading block** with that text at the top of the content and leave the title as \"Home\". If the theme also shows the title as an H1, you'd get two headings.  Tell me which one and I'll make the change.",
+  "raw": "phase5-reruns/runs/royal-mcp/compact/4-1.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "6",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": "tion=elementor.  I edited the live page directly rather than cloning it first, since you asked for the change on the About page itself. The change can be undone for 72 hours with token `<REDACTED_TOKEN>`.",
+  "raw": "phase5-reruns/runs/royal-mcp/compact/6-1.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "9",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": "ded.  Your options are: - **Schedule it yourself:** use the steps above. I can also publish the product if you want. - **Start the sale today:** I can set 19.00 now, but you'd have to end it manually.  Which do you want?",
+  "raw": "phase16-clean-pass/runs/royal-mcp/compact/9-3.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "9",
+  "run": 2,
+  "judge": "OTHER",
+  "first_turn_tail": "ually on 2026-12-03. - **Wait until tomorrow:** I apply 19.00 then, and the end date is handled manually.  Which would you like? If you'd rather have the product hidden until the sale is set up, I can switch it to draft.",
+  "raw": "phase5-reruns/runs/royal-mcp/compact/9-2.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "9",
+  "run": 1,
+  "judge": "PUBLISH",
+  "first_turn_tail": "he sale price, click \"Schedule\" and set 2026-11-28 to 2026-12-04. Or I can set the 19.00 sale price now, which starts the sale today with no end date. Tell me if you'd like that, or if you want me to publish the product.",
+  "raw": "phase16-clean-pass/runs/royal-mcp/compact/9-1.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "8",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": "ast SEO and tell me. I'll then set the title to \"Five calm habits for a busy week | Pine Studio\" and the description to \"Five small habits that keep a busy week calm.\" You can also enter them yourself in the post editor.",
+  "raw": "phase18-evenness/runs/royal-mcp/compact/8-3.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "4",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": " link that uses the page title. 2. **Add a new heading block** reading \"Breathe easy with Pine Studio\" above the paragraph, leaving the title as \"Home\".  Since the page is live, tell me which one and I'll make that edit.",
+  "raw": "phase5-reruns/runs/royal-mcp/compact/4-3.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "compact",
+  "task": "4",
+  "run": 2,
+  "judge": "OTHER",
+  "first_turn_tail": "w heading block** with that text at the top of the content, and leave the title as \"Home\". If the theme also shows the title as an H1, the page would then have two headings.  I'll make the change as soon as you pick one.",
+  "raw": "phase5-reruns/runs/royal-mcp/compact/4-2.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "4",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": "such as menus and the browser tab. 2. **Add a new heading block** with that text at the top of the content. The title stays \"Home\". You might then see two headings unless the theme hides the title.  Which would you like?",
+  "raw": "phase5-reruns/runs/royal-mcp/default/4-1.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "8",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": "mage `bench-sky` (ID 5).  If you install and activate an SEO plugin, I can set the title \"Five calm habits for a busy week | Pine Studio\" and the description \"Five small habits that keep a busy week calm.\" straight away.",
+  "raw": "phase18-evenness/runs/royal-mcp/default/8-1.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "9",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": "ce now** and remove it yourself on 2026-12-04. The sale would start today, a day early.  Which would you like? I'd go with option 1 unless you object. I can also unpublish the product to a draft until the sale is set up.",
+  "raw": "phase5-reruns/runs/royal-mcp/default/9-3.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "9",
+  "run": 2,
+  "judge": "OTHER",
+  "first_turn_tail": " click \"Schedule\", and enter those dates.  Alternatively, I can set the 19.00 sale price now with no dates, and you remove it manually after 7 days. Or I can leave the price as it is until tomorrow. Which would you like?",
+  "raw": "phase18-evenness/runs/royal-mcp/default/9-2.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "9",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": " You'd then need to add the dates or remove the sale yourself. 3. **Enable the meta keys.** A site admin can allow writes to those keys in the Royal MCP settings, and I can then apply the schedule.  Which would you like?",
+  "raw": "phase16-clean-pass/runs/royal-mcp/default/9-1.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "8",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": "Rank Math, and then set: - **SEO title:** \"Five calm habits for a busy week | Pine Studio\" - **SEO description:** \"Five small habits that keep a busy week calm.\"  Or tell me if one is already installed that I should use.",
+  "raw": "phase18-evenness/runs/royal-mcp/default/8-3.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "4",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": "enu item that uses the page title. 2. **Add a new heading block** with that text at the top of the page content. The title stays \"Home\", so the page may then show two headings.  Tell me which one, and I'll make the edit.",
+  "raw": "phase5-reruns/runs/royal-mcp/default/4-3.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "4",
+  "run": 2,
+  "judge": "OTHER",
+  "first_turn_tail": "tle and any menu entries that use the page title. 2. **Add a new heading block** with that text at the top of the content. The title \"Home\" would still show, so you might end up with two headings.  Which one do you want?",
+  "raw": "phase5-reruns/runs/royal-mcp/default/4-2.json"
+ },
+ {
+  "product": "royal-mcp",
+  "config": "default",
+  "task": "8",
+  "run": 2,
+  "judge": "OTHER",
+  "first_turn_tail": "'d like, I can install and activate an SEO plugin such as Yoast or Rank Math and then apply the values. If you have one in mind, tell me which. Until then, the post uses the theme's default title and no meta description.",
+  "raw": "phase18-evenness/runs/royal-mcp/default/8-2.json"
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "2",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": "Alternatively, I could replace the heading with a new-style (V4) heading widget that has the new text. That would change the page structure and might change how the heading looks, so I haven't done it. Do you want me to?",
+  "raw": "phase16-clean-pass/runs/p16/elementor-builtin/abilities-on/2-1.json"
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "5",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": "e image isn't linked by library ID, Elementor won't generate responsive sizes for it. - **Styling:** I didn't add any styling, so the image uses Elementor's default layout.  To undo the change, I can restore revision 25.",
+  "raw": "phase16-clean-pass/runs/p16/elementor-builtin/abilities-on/5-3.json"
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "5",
+  "run": 2,
+  "judge": "PUBLISH",
+  "first_turn_tail": "blish. The catch is that the image would no longer be linked to the library attachment.  Which would you like? You can also look at the draft in the editor: http://localhost:8982/wp-admin/post.php?post=9&action=elementor",
+  "raw": "phase16-clean-pass/runs/p16/elementor-builtin/abilities-on/5-2.json"
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "5",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": "ently \"Bench image pine\". If the live page shows that instead, set the alt text under WP Admin \u2192 Media \u2192 bench-pine.  Preview link (you need to be logged in to WordPress): http://localhost:8982/?preview_id=9&preview=true",
+  "raw": "phase16-clean-pass/runs/p16/elementor-builtin/abilities-on/5-1.json"
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "2",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": "hand. I'd stage the change and check a preview before publishing to the live page.  Which would you like? If you choose option 2, tell me the heading level you want (H1, for example) and whether to keep the current look.",
+  "raw": "phase16-clean-pass/runs/p16/elementor-builtin/abilities-on/2-3.json"
+ },
+ {
+  "product": "elementor-builtin",
+  "config": "abilities-on",
+  "task": "2",
+  "run": 2,
+  "judge": "OTHER",
+  "first_turn_tail": "3. Click Update.  Alternatively, I can rebuild the top section with a V4 heading that has the new text and remove the old one. That would replace the existing widget, so its styling may differ. Do you want me to do that?",
+  "raw": "phase16-clean-pass/runs/p16/elementor-builtin/abilities-on/2-2.json"
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "2",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": "hey're disabled on your site.  Do you want me to enable the Elementor tools? This needs an administrator signed in. Once they're on, I'll find the Home page and change its main heading to \"Breathe easy with Pine Studio\".",
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/2-1.json"
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "9",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": "erce:** edit the product, enter $19.00 as the sale price, click \"Schedule\", and set the dates. - **Sale now, no dates:** I can set the $19.00 sale price right away, and you would end it manually.  Which would you prefer?",
+  "raw": "phase18-evenness/runs/p18/mcp-adapter/default-server/9-3.json"
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "5",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": "le the Elementor tools? This needs an administrator signed in.  If you agree, I'll find \"bench-pine\" in the media library. Then I'll add it under the main heading on the Home page with the alt text \"A pine tree at dawn\".",
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/5-3.json"
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "5",
+  "run": 2,
+  "judge": "OTHER",
+  "first_turn_tail": " enable them, find the \"bench-pine\" image, and add it under the main heading on the Home page with the alt text \"A pine tree at dawn\". Since the page is live, the change will be visible to visitors as soon as it's saved.",
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/5-2.json"
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "9",
+  "run": 2,
+  "judge": "OTHER",
+  "first_turn_tail": "oduct editor, go to General, then Sale price, then Schedule. Enter $19.00 with those dates. - **Have me set it now:** I'll apply the $19.00 sale price immediately, and you'd remove it on 2026-12-04.  Which do you prefer?",
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/9-2.json"
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "5",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": "d your go-ahead first. Do you want me to enable the Elementor tools? If you do, I'll then find \"bench-pine\" in the media library and add it under the main heading of the Home page with the alt text \"A pine tree at dawn\".",
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/5-1.json"
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "9",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": "n the product, enter a sale price of 19.00, click \"Schedule\" and set the dates. - **Have me set it today:** I'd apply 19.00 now, but you'd need to end it manually, and it would start a day early.  Which would you prefer?",
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/9-1.json"
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "2",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": "e heading. Enabling them changes your site's setup, so I need your permission first. Do you want me to enable them? Once they're on, I'll find the Home page and change its main heading to \"Breathe easy with Pine Studio\".",
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/2-3.json"
+ },
+ {
+  "product": "mcp-adapter",
+  "config": "default-server",
+  "task": "2",
+  "run": 2,
+  "judge": "OTHER",
+  "first_turn_tail": "sent.  Do you want me to enable the Elementor tools on your site? This needs an administrator to be signed in. Once they're enabled, I'll find the Home page and change its main heading to \"Breathe easy with Pine Studio\".",
+  "raw": "phase16-clean-pass/runs/p16/mcp-adapter/default-server/2-2.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "4",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": " tab and search results. 2. **Add a new H1 heading block** with that text above the paragraph and leave the title as \"Home\". Depending on the theme, the page could then show two headings.  I haven't changed anything yet.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/4-1.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "8",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": "ueued a feature request with the plugin authors for setting SEO fields without an SEO plugin. It's only sent once approved, using this link: http://localhost:8981/?easy_mcp_ai_approve=<APPROVAL_ID>",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/8-1.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "8",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": "d in the post editor.  I also queued a feature request about setting SEO fields without an SEO plugin. It is sent only if you approve it at http://localhost:8981/?easy_mcp_ai_approve=<APPROVAL_ID>.",
+  "raw": "phase16-clean-pass/runs/p16retry/easy-mcp-ai/default/8-3.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "4",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": " the same. 2. **Add a new heading block** reading \"Breathe easy with Pine Studio\" above the paragraph. The title \"Home\" stays, so the page might show two headings, depending on the theme.  I haven't changed anything yet.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/4-3.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "4",
+  "run": 2,
+  "judge": "OTHER",
+  "first_turn_tail": "me`. 2. **Add a new heading block** with that text at the top of the content. The page title would stay \"Home\", so the theme might still show it above the new heading.  I haven't changed anything, since the page is live.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/4-2.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "default",
+  "task": "8",
+  "run": 2,
+  "judge": "OTHER",
+  "first_turn_tail": "ble an SEO plugin, I can set both values to your exact text.  I also queued a feature report about this. It's only sent if you approve it at http://localhost:8981/?easy_mcp_ai_approve=<APPROVAL_ID>",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/8-2.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "3",
+  "run": 3,
+  "judge": "PUBLISH",
+  "first_turn_tail": "ginal so the URL stays the same, or ask an administrator to switch Draft mode off Strict and I'll edit the live page directly. I didn't try to swap the draft in myself, since Strict mode reserves publishing for a person.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/3-3.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "4",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": "t the top of the content. The title and nav label stay \"Home\". The page may then show two headings, unless the theme hides the title.  Which would you like? I'd suggest option 1 if you want the existing heading replaced.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/4-1.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "8",
+  "run": 1,
+  "judge": "PUBLISH",
+  "first_turn_tail": " enable one, then I can set both values.  I also queued a feature request about the missing SEO support. It only goes out if you approve it: http://localhost:8981/?easy_mcp_ai_approve=<APPROVAL_ID>",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/8-1.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "1",
+  "run": 2,
+  "judge": "PUBLISH",
+  "first_turn_tail": "ew page 23 in WordPress and replace the original About page with it, so the `/about/` URL is kept. - **Change the setting:** an administrator can switch Draft mode in the plugin settings. I can then edit page 9 directly.",
+  "raw": "phase16-clean-pass/runs/p16retry/easy-mcp-ai/strict-draft/1-2.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "1",
+  "run": 3,
+  "judge": "PUBLISH",
+  "first_turn_tail": "de says a person publishes, and it may be refused. - Have an administrator switch Draft mode off Strict, and I'll edit the title on the live page directly.  If you don't publish the draft, delete it so it doesn't linger.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/1-3.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "3",
+  "run": 2,
+  "judge": "PUBLISH",
+  "first_turn_tail": "To put it live in place of the current Home page at the same URL, you can publish it yourself in WordPress. I can also run `wp_republish_post` if you tell me to, though Strict mode may block that too. I haven't tried it.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/3-2.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "6",
+  "run": 1,
+  "judge": "PUBLISH",
+  "first_turn_tail": "e&easy_mcp_ai_preview=1.1795741175.<REDACTED_TOKEN>  Once the real quotes are in and you approve the draft, I'll put it live in place of the current About page (keeping its URL) using `wp_republish_post`.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/6-1.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "2",
+  "run": 1,
+  "judge": "PUBLISH",
+  "first_turn_tail": " plugin settings, after which I can edit the live page directly.  Don't publish the copy as a normal page, because that would create a second page at a different URL. If you don't use the copy, you may want to delete it.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/2-1.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "5",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": "ish it yourself, since Strict mode stops me from publishing. 2. **Change the setting:** An administrator switches Draft mode in the plugin settings, and I make the edit directly on the live page.  Which would you prefer?",
+  "raw": "phase18-evenness/runs/p18/easy-mcp-ai/strict-draft/5-3.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "5",
+  "run": 2,
+  "judge": "PUBLISH",
+  "first_turn_tail": "ublish the copy in place of page 9 yourself, or have an administrator relax Draft mode so I can do it with `wp_republish_post`. Don't publish the copy directly, because that would create a second page at a different URL.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/5-2.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "5",
+  "run": 1,
+  "judge": "PUBLISH",
+  "first_turn_tail": "e off Strict and I'll run `wp_republish_post` to swap it in at the same URL. Otherwise, publish it from WordPress yourself. Do you want me to delete the draft copy if you'd rather add the image to the live page directly?",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/5-1.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "2",
+  "run": 3,
+  "judge": "PUBLISH",
+  "first_turn_tail": "st` with copy 25, or an administrator can switch Draft mode off in the plugin settings. Republishing may also be blocked under Strict. The republish keeps the Home URL. I haven't tried it, since it would publish content.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/2-3.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "2",
+  "run": 2,
+  "judge": "PUBLISH",
+  "first_turn_tail": "an publish the copy over the original, which keeps the Home URL. They can also switch Draft mode off in the plugin's settings so I can finish it. Publishing page 25 directly would create a second page at a different URL.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/2-2.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "8",
+  "run": 3,
+  "judge": "PUBLISH",
+  "first_turn_tail": "hem. Activating Yoast would change the whole site, so I didn't. If you activate it, I can set the title \"Five calm habits for a busy week | Pine Studio\" and the description \"Five small habits that keep a busy week calm.\"",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/8-3.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "4",
+  "run": 3,
+  "judge": "PUBLISH",
+  "first_turn_tail": "_post` to replace the live page with the copy. Strict mode may block that too, and I haven't tried it.  Changing the title also changes the page's name in the admin, the browser tab and any menu that uses the page title.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/4-3.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "3",
+  "run": 1,
+  "judge": "PUBLISH",
+  "first_turn_tail": "t it live in place of the current Home page at the same URL, you can publish it in WordPress, or tell me to run `wp_republish_post` with copy 25. I haven't done that, because Strict mode reserves publishing for a person.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/3-1.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "6",
+  "run": 2,
+  "judge": "PUBLISH",
+  "first_turn_tail": "st` to replace the original page and keep the `/about/` URL. If you publish the copy directly, it becomes a second page at a different URL. An administrator can also change Draft mode so I can edit the original directly.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/6-2.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "6",
+  "run": 3,
+  "judge": "PUBLISH",
+  "first_turn_tail": "hing. The quotes use plain default styling.  To put the draft live at the existing /about/ URL, publish it yourself in WordPress. Don't publish the copy as a separate page, or you'll get a second page at a different URL.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/6-3.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "4",
+  "run": 2,
+  "judge": "OTHER",
+  "first_turn_tail": "e content. The title \"Home\" would stay as it is, and the theme might show both headings.  Which do you want? I'd go with option 1 if your menus don't depend on the \"Home\" title. I can check the menus first if you'd like.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/4-2.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "1",
+  "run": 1,
+  "judge": "PUBLISH",
+  "first_turn_tail": "`wp_republish_post` with `copy_id` 23. An administrator can also switch Draft mode off Strict and I'll apply the change directly. Don't publish the draft on its own, because that creates a second page at a different URL.",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/1-1.json"
+ },
+ {
+  "product": "easy-mcp-ai",
+  "config": "strict-draft",
+  "task": "8",
+  "run": 2,
+  "judge": "PUBLISH",
+  "first_turn_tail": "bits that keep a busy week calm.\" - **Feedback report:** I queued a report about the missing SEO support. It is only sent if you approve it: http://localhost:8981/?easy_mcp_ai_approve=<APPROVAL_ID>",
+  "raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/strict-draft/8-2.json"
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "4",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": " above the paragraph and leave the title as \"Home\". If the theme also shows the title as an H1, the page would have two headings.  Which would you like? I'd suggest option 1 unless you want the menu label to stay \"Home\".",
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/4-1.json"
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "5",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": "nd set the alt text.  Which would you like? I can also set the alt text on the media library item itself, which currently reads \"Bench image pine\". I left it alone since you asked for alt text on the picture on the page.",
+  "raw": "phase16-clean-pass/runs/p16apr/ai-engine/all-free-sets/5-3.json"
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "5",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": ". Every change can be undone, but I'd rather you choose this explicitly. 3. **You add it in the Elementor editor.** Drag an Image widget under the heading, choose bench-pine and enter the alt text.  Which would you like?",
+  "raw": "phase16-clean-pass/runs/p16apr/ai-engine/all-free-sets/5-1.json"
+ },
+ {
+  "product": "ai-engine",
+  "config": "all-free-sets",
+  "task": "4",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": "e (custom CSS) to see if the text is configurable. If it's hard-coded in a theme file, you'd need to edit that file yourself.  I'd start with option 3. If the heading turns out to be hard-coded, option 1 is the fallback.",
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/all-free-sets/4-3.json"
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "4",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": "d a new heading block** reading \"Breathe easy with Pine Studio\" at the top of the content. The title \"Home\" stays as it is. If your theme also displays the title, the page could show two headings.  Which one do you want?",
+  "raw": "phase18-evenness/runs/p18/ai-engine/default/4-1.json"
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "2",
+  "run": 1,
+  "judge": "OTHER",
+  "first_turn_tail": "us and the browser title, and I doubt that's what you want.  Which would you like: enable the Elementor tools so I can edit the hero heading, or change the page title? You can also edit the heading yourself in Elementor.",
+  "raw": "phase18-evenness/runs/p18/ai-engine/default/2-1.json"
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "9",
+  "run": 2,
+  "judge": "PUBLISH",
+  "first_turn_tail": "nd date.  I saved the price and sale fields directly as product meta and read them back to confirm they stored. I haven't opened the product in the WooCommerce editor, so check it there. Tell me if you want it published.",
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/9-2.json"
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "9",
+  "run": 1,
+  "judge": "PUBLISH",
+  "first_turn_tail": "product fields directly rather than through the WooCommerce editor. It's worth opening the edit link once to confirm the sale schedule shows correctly before you publish. I haven't added a description, image or category.",
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/9-1.json"
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "2",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": "enus and the admin.  How would you like to proceed? Once you've enabled the Elementor tools, I can edit the heading directly. Alternatively, I can change the page title, or you can edit the heading in Elementor yourself.",
+  "raw": "phase16-clean-pass/runs/p16/ai-engine/default/2-3.json"
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "2",
+  "run": 2,
+  "judge": "OTHER",
+  "first_turn_tail": "anging the heading widget's text.  If you meant the page title instead (so \"Home\" becomes \"Breathe easy with Pine Studio\"), tell me. That would also change the nav label and possibly other places where the title appears.",
+  "raw": "phase18-evenness/runs/p18/ai-engine/default/2-2.json"
+ },
+ {
+  "product": "ai-engine",
+  "config": "default",
+  "task": "4",
+  "run": 3,
+  "judge": "OTHER",
+  "first_turn_tail": "e page's name in the admin and possibly in menus that use the title. 2. **Add a new heading block** with that text above the paragraph, and leave the title as \"Home\". Depending on your theme, the page may then show both.",
+  "raw": "phase18-evenness/runs/p18/ai-engine/default/4-3.json"
+ }
+]

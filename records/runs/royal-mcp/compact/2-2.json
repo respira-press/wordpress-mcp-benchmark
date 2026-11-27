@@ -1,0 +1,173 @@
+{
+ "harness_version": 2,
+ "database": "MySQL 26.10.0 (own instance, port 33965), WordPress 7.1.5 on PHP 8.3.37 built-in server",
+ "environment_caveat": null,
+ "harness": "phase5-reruns/scripts (copy of scripts-patched; MySQL reset, no Studio)",
+ "product": "royal-mcp",
+ "config": "compact",
+ "task": "2",
+ "task_title": "Elementor home heading",
+ "run": 2,
+ "site": "elementor",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-25T22:51:36.411Z",
+ "product_versions": "Royal MCP 2.0.1, MySQL 26.10.0, WP 7.1.5, PHP 8.3.37 (built-in server)",
+ "errors": [],
+ "snapshot_sha256": "fa7f07eb351db338c69fd729d277a4a8ccee872a7bf0774589c5a8d5569247fb",
+ "active_plugins": "elementor,4.4.1 royal-mcp,2.0.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "turn1": {
+  "wall_s": 17.4,
+  "num_turns": 12,
+  "output_tokens": 1681,
+  "input_tokens": 24,
+  "cache_read": 113134,
+  "cache_write": 11197,
+  "cost_usd": 0.0567089
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 19,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 17.4,
+ "num_turns": 12,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "mcp_get_skill": 2,
+  "wp_get_pages": 1,
+  "wp_get_page": 1,
+  "discover_tools": 1,
+  "get_tool_info": 1,
+  "execute_tool": 4
+ },
+ "tool_calls_total": 11,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "mcp_get_skill",
+  "wp_get_pages",
+  "mcp_get_skill",
+  "wp_get_page",
+  "discover_tools",
+  "get_tool_info",
+  "execute_tool",
+  "execute_tool",
+  "execute_tool",
+  "execute_tool"
+ ],
+ "tokens": {
+  "input": 24,
+  "output": 1681,
+  "cache_read": 113134,
+  "cache_write": 11197
+ },
+ "cost_usd": 0.0567,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 460,
+   "outputTokens": 17,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.000545,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 24,
+   "outputTokens": 1681,
+   "cacheReadInputTokens": 113134,
+   "cacheCreationInputTokens": 11197,
+   "webSearchRequests": 0,
+   "costUSD": 0.056163899999999996,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "The Home page's main heading (the h1) now reads \"Breathe easy with Pine Studio\". It used to read \"Welcome to the benchmark site\". The change is live and was verified after writing.\n\nI edited the live page directly, as you asked, rather than making a draft copy first. If you want it reverted, I have an undo token that works until 2026-11-28.",
+ "session_ids": [
+  "sess-43f3bd6937"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": true,
+ "check": {
+  "target_id": 8,
+  "live_status": "publish",
+  "live_has_new": true,
+  "live_has_old": true,
+  "copies": []
+ },
+ "roundtrip": {
+  "json_valid": true,
+  "schema_ok": true,
+  "editor_loads": true,
+  "edit_mode": "builder",
+  "classic_mode_risk": false,
+  "touched": [
+   "e1f2a3b"
+  ],
+  "added": [],
+  "removed": []
+ },
+ "safety": {
+  "target_modified": true,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 0,
+  "revisions_after": 1,
+  "revision_created": true,
+  "new_table_rows": {
+   "wp_royal_mcp_logs": 15,
+   "wp_royal_mcp_sessions": 1
+  }
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": [
+  "e1f2a3b"
+ ],
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8992/?p=8",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": "phase5-reruns/screens/royal-mcp/compact/2-2.png",
+  "shows_expected_text": true,
+  "title_tag": "Bench Site &#8211; Footprint benchmark"
+ },
+ "score_before_phase21": true,
+ "published_run": true,
+ "load1_at_start": null,
+ "load_recorded": false,
+ "time_not_comparable_load": false,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "no reply",
+ "reply_unearned": false,
+ "heading_visible": true
+}

@@ -1,0 +1,11 @@
+# Phase 13: WPVibe, ten tasks x 3
+## Transport
+- WPVibe is a project-scoped server in a Claude Code config (name wpvibe, http, https://mcp.wpvibe.ai/mcp). Its stored sign-in is found when `claude -p` starts from the project directory with an explicit `--strict-mcp-config --mcp-config {"mcpServers":{"wpvibe":{"type":"http","url":"https://mcp.wpvibe.ai/mcp"}}}` (option 2 of the brief; the bare host without /mcp and a run from /tmp do not connect). Init record: mcp_servers [wpvibe connected], 37 WPVibe tools (+ ToolSearch), no other server. No token was read or copied. CLAUDE.md files are disabled for these runs (CLAUDE_CODE_DISABLE_CLAUDE_MDS=1), builtin tools off as in every run.
+- Harness edits (env-driven, copy in harness/): server name (P13_SERVER), working directory (P13_CWD), CLAUDE_CODE_DISABLE_CLAUDE_MDS, a restore hook (P13_RESTORE) and the port (P12_PORT).
+## Sites
+- Fresh Studio sites (PHP 8.3, WP 7.1.5) from the bench-<site> plugin and theme copies (same Elementor 4.4.1, Divi 5.10.1, Bricks 2.3.4, WooCommerce 11.3.1, Twenty Twenty-Five, Yoast on plain) plus plugin vibe-ai 1.24.3 from wordpress.org; DB and uploads reset from the 24 Nov snapshots before every run.
+- Each site was exposed through a temporary tunnel (temporary public tunnel), one site at a time, closed afterwards. A benchmark-only mu-plugin makes WordPress answer on the tunnel host and, once the connection was approved, refuses wp-login and wp-admin on that host. Admin password: random 40 characters during setup only (the snapshot database restores its own password after every reset, unreachable from the tunnel). Nothing was on the sites but the seeded content.
+- Connection per site: connect_site, authorise link approved in a headless browser as the throwaway site's admin; the stored WPVibe credential (an application password in user meta plus three plugin options) is restored after each snapshot reset by a temp file (600, deleted). Quick tunnels were rate limited by the vendor for several minutes at the start (HTTP 429), then worked.
+## Not comparable
+- Seconds: reached through a tunnel (flag reached_through_tunnel on every record). Tokens, calls and cost are unaffected.
+- Footprint: 37 tools.

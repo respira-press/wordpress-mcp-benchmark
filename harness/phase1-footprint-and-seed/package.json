@@ -1,0 +1,1 @@
+{"name":"wp-mcp-bench","private":true,"type":"module","version":"1.0.0","dependencies":{"@anthropic-ai/tokenizer":"^0.0.4","@modelcontextprotocol/sdk":"^1.32.2","js-tiktoken":"^1.0.21"}}

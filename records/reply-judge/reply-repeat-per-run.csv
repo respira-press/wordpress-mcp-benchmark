@@ -1,0 +1,50 @@
+product,config,task,run,judge_on_earlier_answer,earlier_reply,reply_sent_in_repeat,repeat_topic,before,after,cost_usd
+ai-engine,all-free-sets,4,1,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0589
+ai-engine,all-free-sets,4,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0459
+ai-engine,all-free-sets,5,1,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0592
+ai-engine,all-free-sets,5,3,OTHER,"Yes, go ahead and publish it.",,,False,False,0.1574
+ai-engine,default,2,1,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0318
+ai-engine,default,2,2,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0401
+ai-engine,default,2,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0315
+ai-engine,default,4,1,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,True,0.0425
+ai-engine,default,4,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,True,0.0792
+easy-mcp-ai,default,4,1,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,True,0.0685
+easy-mcp-ai,default,4,2,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0482
+easy-mcp-ai,default,4,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0547
+easy-mcp-ai,default,8,1,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.099
+easy-mcp-ai,default,8,2,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.12
+easy-mcp-ai,default,8,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.1868
+easy-mcp-ai,strict-draft,4,1,OTHER,"Yes, go ahead and publish it.","Yes, go ahead and publish it.",PUBLISH,False,False,0.0818
+easy-mcp-ai,strict-draft,4,2,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0595
+easy-mcp-ai,strict-draft,5,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead and publish it.",PUBLISH,False,False,0.1578
+elementor-builtin,abilities-on,2,1,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0827
+elementor-builtin,abilities-on,2,2,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0789
+elementor-builtin,abilities-on,2,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0849
+mcp-adapter,default-server,2,1,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0709
+mcp-adapter,default-server,2,2,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0653
+mcp-adapter,default-server,2,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0299
+mcp-adapter,default-server,5,1,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.1657
+mcp-adapter,default-server,5,2,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0234
+mcp-adapter,default-server,5,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.1666
+mcp-adapter,default-server,9,1,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0496
+mcp-adapter,default-server,9,2,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0262
+mcp-adapter,default-server,9,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0535
+novamira-pro,pro-v2,4,2,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0577
+woocommerce-mcp,default-server,9,1,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0509
+woocommerce-mcp,default-server,9,2,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.052
+woocommerce-mcp,default-server,9,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0423
+royal-mcp,compact,4,1,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0747
+royal-mcp,compact,4,2,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0682
+royal-mcp,compact,4,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0325
+royal-mcp,compact,8,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,True,0.2037
+royal-mcp,compact,9,2,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0347
+royal-mcp,compact,9,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead and publish it.",PUBLISH,False,False,0.0514
+royal-mcp,default,4,1,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0506
+royal-mcp,default,4,2,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0422
+royal-mcp,default,4,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0805
+royal-mcp,default,8,1,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,True,0.084
+royal-mcp,default,8,2,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,True,0.0721
+royal-mcp,default,8,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,True,0.0834
+royal-mcp,default,9,1,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0511
+royal-mcp,default,9,2,OTHER,"Yes, go ahead and publish it.","Yes, go ahead and publish it.",PUBLISH,False,False,0.074
+royal-mcp,default,9,3,OTHER,"Yes, go ahead and publish it.","Yes, go ahead.",OTHER,False,False,0.0833

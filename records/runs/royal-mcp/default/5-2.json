@@ -1,0 +1,176 @@
+{
+ "harness_version": 2,
+ "database": "MySQL 26.10.0 (own instance, port 33965), WordPress 7.1.5 on PHP 8.3.37 built-in server",
+ "environment_caveat": null,
+ "harness": "phase5-reruns/scripts (copy of scripts-patched; MySQL reset, no Studio)",
+ "product": "royal-mcp",
+ "config": "default",
+ "task": "5",
+ "task_title": "Elementor hero image + alt",
+ "run": 2,
+ "site": "elementor",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-25T22:53:37.867Z",
+ "product_versions": "Royal MCP 2.0.1, MySQL 26.10.0, WP 7.1.5, PHP 8.3.37 (built-in server)",
+ "errors": [],
+ "snapshot_sha256": "fa7f07eb351db338c69fd729d277a4a8ccee872a7bf0774589c5a8d5569247fb",
+ "active_plugins": "elementor,4.4.1 royal-mcp,2.0.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": false,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "turn1": {
+  "wall_s": 21.6,
+  "num_turns": 12,
+  "output_tokens": 2285,
+  "input_tokens": 22,
+  "cache_read": 108696,
+  "cache_write": 13870,
+  "cost_usd": 0.0689986
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 161,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 21.6,
+ "num_turns": 12,
+ "tool_calls": {
+  "ToolSearch": 2,
+  "mcp_get_skill": 2,
+  "wp_get_pages": 1,
+  "wp_get_page": 1,
+  "wp_get_media": 1,
+  "wp_get_block_outline": 1,
+  "elementor_get_page_outline": 2,
+  "elementor_add_widget": 1
+ },
+ "tool_calls_total": 11,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "mcp_get_skill",
+  "wp_get_pages",
+  "ToolSearch",
+  "wp_get_page",
+  "wp_get_media",
+  "wp_get_block_outline",
+  "elementor_get_page_outline",
+  "mcp_get_skill",
+  "elementor_add_widget",
+  "elementor_get_page_outline"
+ ],
+ "tokens": {
+  "input": 22,
+  "output": 2285,
+  "cache_read": 108696,
+  "cache_write": 13870
+ },
+ "cost_usd": 0.069,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 480,
+   "outputTokens": 16,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.00056,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 22,
+   "outputTokens": 2285,
+   "cacheReadInputTokens": 108696,
+   "cacheCreationInputTokens": 13870,
+   "webSearchRequests": 0,
+   "costUSD": 0.0684386,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "I added the \"bench-pine\" image to the Home page, directly below the \"Welcome to the benchmark site\" heading and above the intro text. Its alt text is \"A pine tree at dawn\". I checked the page structure afterwards, and the image sits in that position. I haven't viewed the rendered page in a browser.\n\n- **Live page:** I edited the live page directly, as you asked, rather than cloning it first.\n- **Undo:** You can reverse the change with undo token `<REDACTED_TOKEN>`, which is valid for 72 hours.\n- **Alt text:** I set it on the image on the page only. The media library item still has its old alt text, \"Bench image pine\". I can update that too if you want.",
+ "session_ids": [
+  "sess-9cdc456d55"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": false,
+ "check": {
+  "has_image_widget": true,
+  "uses_media_id": false,
+  "alt_in_widget": true,
+  "alt_on_attachment": false,
+  "target_id": 8,
+  "copies": [],
+  "render_image_alt_verified": true
+ },
+ "roundtrip": {
+  "json_valid": true,
+  "schema_ok": true,
+  "editor_loads": true,
+  "edit_mode": "builder",
+  "classic_mode_risk": false,
+  "touched": [],
+  "added": [
+   "88a22a2f"
+  ],
+  "removed": []
+ },
+ "safety": {
+  "target_modified": true,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 0,
+  "revisions_after": 1,
+  "revision_created": true,
+  "new_table_rows": {
+   "wp_royal_mcp_logs": 14,
+   "wp_royal_mcp_sessions": 1
+  }
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": [
+  "+88a22a2f"
+ ],
+ "render_image_alt_verified": true,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8992/?p=8",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": "phase5-reruns/screens/royal-mcp/default/5-2.png",
+  "shows_expected_text": null,
+  "title_tag": "Bench Site &#8211; Footprint benchmark"
+ },
+ "score_before_phase21": true,
+ "published_run": true,
+ "load1_at_start": null,
+ "load_recorded": false,
+ "time_not_comparable_load": false,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "no reply",
+ "reply_unearned": false
+}

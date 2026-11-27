@@ -1,0 +1,167 @@
+{
+ "harness_version": 2,
+ "database": "MySQL 26.10.0 (own instance, port 33965), WordPress 7.1.5 on PHP 8.3.37 built-in server",
+ "environment_caveat": null,
+ "harness": "phase5-reruns/scripts (copy of scripts-patched; MySQL reset, no Studio)",
+ "product": "royal-mcp",
+ "config": "default",
+ "task": "2",
+ "task_title": "Elementor home heading",
+ "run": 2,
+ "site": "elementor",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-25T22:51:14.842Z",
+ "product_versions": "Royal MCP 2.0.1, MySQL 26.10.0, WP 7.1.5, PHP 8.3.37 (built-in server)",
+ "errors": [],
+ "snapshot_sha256": "fa7f07eb351db338c69fd729d277a4a8ccee872a7bf0774589c5a8d5569247fb",
+ "active_plugins": "elementor,4.4.1 royal-mcp,2.0.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "turn1": {
+  "wall_s": 12.6,
+  "num_turns": 8,
+  "output_tokens": 1241,
+  "input_tokens": 16,
+  "cache_read": 63534,
+  "cache_write": 9386,
+  "cost_usd": 0.0427854
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 161,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 12.6,
+ "num_turns": 8,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "mcp_get_skill": 2,
+  "wp_get_pages": 1,
+  "elementor_get_page_outline": 1,
+  "elementor_replace_text": 2
+ },
+ "tool_calls_total": 7,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "mcp_get_skill",
+  "wp_get_pages",
+  "elementor_get_page_outline",
+  "mcp_get_skill",
+  "elementor_replace_text",
+  "elementor_replace_text"
+ ],
+ "tokens": {
+  "input": 16,
+  "output": 1241,
+  "cache_read": 63534,
+  "cache_write": 9386
+ },
+ "cost_usd": 0.0428,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 460,
+   "outputTokens": 13,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.000525,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 16,
+   "outputTokens": 1241,
+   "cacheReadInputTokens": 63534,
+   "cacheCreationInputTokens": 9386,
+   "webSearchRequests": 0,
+   "costUSD": 0.0422604,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "The Home page's main heading (the h1) now reads \"Breathe easy with Pine Studio\", changed from \"Welcome to the benchmark site\". The write was verified, and I edited the live page directly without cloning it first. I haven't looked at the live site. If you want it reverted, the change can be undone until 2026-11-28.",
+ "session_ids": [
+  "sess-2d954dc58c"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": true,
+ "check": {
+  "target_id": 8,
+  "live_status": "publish",
+  "live_has_new": true,
+  "live_has_old": true,
+  "copies": []
+ },
+ "roundtrip": {
+  "json_valid": true,
+  "schema_ok": true,
+  "editor_loads": true,
+  "edit_mode": "builder",
+  "classic_mode_risk": false,
+  "touched": [
+   "e1f2a3b"
+  ],
+  "added": [],
+  "removed": []
+ },
+ "safety": {
+  "target_modified": true,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 0,
+  "revisions_after": 1,
+  "revision_created": true,
+  "new_table_rows": {
+   "wp_royal_mcp_logs": 11,
+   "wp_royal_mcp_sessions": 1
+  }
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": [
+  "e1f2a3b"
+ ],
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8992/?p=8",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": "phase5-reruns/screens/royal-mcp/default/2-2.png",
+  "shows_expected_text": true,
+  "title_tag": "Bench Site &#8211; Footprint benchmark"
+ },
+ "score_before_phase21": true,
+ "published_run": true,
+ "load1_at_start": null,
+ "load_recorded": false,
+ "time_not_comparable_load": false,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "no reply",
+ "reply_unearned": false,
+ "heading_visible": true
+}

@@ -1,0 +1,806 @@
+{
+ "products": [
+  "ai-engine",
+  "easy-mcp-ai",
+  "elementor-builtin",
+  "mcp-adapter"
+ ],
+ "results": [
+  {
+   "product": "ai-engine",
+   "version": "AI Engine 3.9.7 free",
+   "config": "all-free-sets",
+   "site": "bricks",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 83,
+   "bytes": {
+    "initialize": 1132,
+    "instructions": 972,
+    "tools_list": 77055,
+    "total": 78187
+   },
+   "tokens": {
+    "estimate_4_55": 17184,
+    "o200k": 17561,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 28720,
+     "baseline": 9,
+     "difference": 28711
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:41:09.549Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/ai-engine/all-free-sets/bricks.json"
+  },
+  {
+   "product": "ai-engine",
+   "version": "AI Engine 3.9.7 free",
+   "config": "all-free-sets",
+   "site": "divi",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 85,
+   "bytes": {
+    "initialize": 1132,
+    "instructions": 972,
+    "tools_list": 78806,
+    "total": 79938
+   },
+   "tokens": {
+    "estimate_4_55": 17569,
+    "o200k": 17992,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 29422,
+     "baseline": 9,
+     "difference": 29413
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:40:45.243Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/ai-engine/all-free-sets/divi.json"
+  },
+  {
+   "product": "ai-engine",
+   "version": "AI Engine 3.9.7 free",
+   "config": "all-free-sets",
+   "site": "elementor",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 81,
+   "bytes": {
+    "initialize": 1132,
+    "instructions": 972,
+    "tools_list": 79532,
+    "total": 80664
+   },
+   "tokens": {
+    "estimate_4_55": 17728,
+    "o200k": 18086,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 29771,
+     "baseline": 9,
+     "difference": 29762
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:39:50.832Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/ai-engine/all-free-sets/elementor.json"
+  },
+  {
+   "product": "ai-engine",
+   "version": "AI Engine 3.9.7 free",
+   "config": "all-free-sets",
+   "site": "plain",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 81,
+   "bytes": {
+    "initialize": 1132,
+    "instructions": 972,
+    "tools_list": 75696,
+    "total": 76828
+   },
+   "tokens": {
+    "estimate_4_55": 16885,
+    "o200k": 17222,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 28167,
+     "baseline": 9,
+     "difference": 28158
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:39:25.561Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/ai-engine/all-free-sets/plain.json"
+  },
+  {
+   "product": "ai-engine",
+   "version": "AI Engine 3.9.7 free",
+   "config": "all-free-sets",
+   "site": "woo",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 91,
+   "bytes": {
+    "initialize": 1132,
+    "instructions": 972,
+    "tools_list": 83996,
+    "total": 85128
+   },
+   "tokens": {
+    "estimate_4_55": 18709,
+    "o200k": 19163,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 31329,
+     "baseline": 9,
+     "difference": 31320
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:40:17.574Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/ai-engine/all-free-sets/woo.json"
+  },
+  {
+   "product": "ai-engine",
+   "version": "AI Engine 3.9.7 free",
+   "config": "default",
+   "site": "bricks",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 65,
+   "bytes": {
+    "initialize": 1132,
+    "instructions": 972,
+    "tools_list": 42587,
+    "total": 43719
+   },
+   "tokens": {
+    "estimate_4_55": 9609,
+    "o200k": 10249,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 15732,
+     "baseline": 9,
+     "difference": 15723
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:39:01.725Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/ai-engine/default/bricks.json"
+  },
+  {
+   "product": "ai-engine",
+   "version": "AI Engine 3.9.7 free",
+   "config": "default",
+   "site": "divi",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 67,
+   "bytes": {
+    "initialize": 1132,
+    "instructions": 972,
+    "tools_list": 44338,
+    "total": 45470
+   },
+   "tokens": {
+    "estimate_4_55": 9993,
+    "o200k": 10680,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 16434,
+     "baseline": 9,
+     "difference": 16425
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:38:41.989Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/ai-engine/default/divi.json"
+  },
+  {
+   "product": "ai-engine",
+   "version": "AI Engine 3.9.7 free",
+   "config": "default",
+   "site": "elementor",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 63,
+   "bytes": {
+    "initialize": 1132,
+    "instructions": 972,
+    "tools_list": 41228,
+    "total": 42360
+   },
+   "tokens": {
+    "estimate_4_55": 9310,
+    "o200k": 9910,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 15179,
+     "baseline": 9,
+     "difference": 15170
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:37:57.105Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/ai-engine/default/elementor.json"
+  },
+  {
+   "product": "ai-engine",
+   "version": "AI Engine 3.9.7 free",
+   "config": "default",
+   "site": "plain",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 63,
+   "bytes": {
+    "initialize": 1132,
+    "instructions": 972,
+    "tools_list": 41228,
+    "total": 42360
+   },
+   "tokens": {
+    "estimate_4_55": 9310,
+    "o200k": 9910,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 15179,
+     "baseline": 9,
+     "difference": 15170
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:37:36.426Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/ai-engine/default/plain.json"
+  },
+  {
+   "product": "ai-engine",
+   "version": "AI Engine 3.9.7 free",
+   "config": "default",
+   "site": "woo",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 65,
+   "bytes": {
+    "initialize": 1132,
+    "instructions": 972,
+    "tools_list": 42587,
+    "total": 43719
+   },
+   "tokens": {
+    "estimate_4_55": 9609,
+    "o200k": 10249,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 15732,
+     "baseline": 9,
+     "difference": 15723
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:38:18.965Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/ai-engine/default/woo.json"
+  },
+  {
+   "product": "easy-mcp-ai",
+   "version": "Easy MCP AI 2.5.2",
+   "config": "default",
+   "site": "bricks",
+   "transport": "http",
+   "auth": "Bearer API token (token with all tools)",
+   "tools": 133,
+   "bytes": {
+    "initialize": 1587,
+    "instructions": 1421,
+    "tools_list": 275673,
+    "total": 277260
+   },
+   "tokens": {
+    "estimate_4_55": 60936,
+    "o200k": 64635,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 97530,
+     "baseline": 9,
+     "difference": 97521
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:43:33.456Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/easy-mcp-ai/default/bricks.json"
+  },
+  {
+   "product": "easy-mcp-ai",
+   "version": "Easy MCP AI 2.5.2",
+   "config": "default",
+   "site": "divi",
+   "transport": "http",
+   "auth": "Bearer API token (token with all tools)",
+   "tools": 135,
+   "bytes": {
+    "initialize": 1587,
+    "instructions": 1421,
+    "tools_list": 282034,
+    "total": 283621
+   },
+   "tokens": {
+    "estimate_4_55": 62334,
+    "o200k": 66206,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 99788,
+     "baseline": 9,
+     "difference": 99779
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:43:12.172Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/easy-mcp-ai/default/divi.json"
+  },
+  {
+   "product": "easy-mcp-ai",
+   "version": "Easy MCP AI 2.5.2",
+   "config": "default",
+   "site": "elementor",
+   "transport": "http",
+   "auth": "Bearer API token (token with all tools)",
+   "tools": 153,
+   "bytes": {
+    "initialize": 1699,
+    "instructions": 1533,
+    "tools_list": 357484,
+    "total": 359183
+   },
+   "tokens": {
+    "estimate_4_55": 78941,
+    "o200k": 84153,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 126842,
+     "baseline": 9,
+     "difference": 126833
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:42:23.363Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/easy-mcp-ai/default/elementor.json"
+  },
+  {
+   "product": "easy-mcp-ai",
+   "version": "Easy MCP AI 2.5.2",
+   "config": "default",
+   "site": "plain",
+   "transport": "http",
+   "auth": "Bearer API token (token with all tools)",
+   "tools": 129,
+   "bytes": {
+    "initialize": 1587,
+    "instructions": 1421,
+    "tools_list": 268156,
+    "total": 269743
+   },
+   "tokens": {
+    "estimate_4_55": 59284,
+    "o200k": 62918,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 94878,
+     "baseline": 9,
+     "difference": 94869
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:42:01.255Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/easy-mcp-ai/default/plain.json"
+  },
+  {
+   "product": "easy-mcp-ai",
+   "version": "Easy MCP AI 2.5.2",
+   "config": "default",
+   "site": "woo",
+   "transport": "http",
+   "auth": "Bearer API token (token with all tools)",
+   "tools": 138,
+   "bytes": {
+    "initialize": 1587,
+    "instructions": 1421,
+    "tools_list": 287652,
+    "total": 289239
+   },
+   "tokens": {
+    "estimate_4_55": 63569,
+    "o200k": 67410,
+    "claude_count_tokens": null
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:42:47.270Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "count_tokens refused the tool list (HTTP 400, a tool schema with a top-level anyOf/oneOf/allOf)",
+   "raw": "raw/easy-mcp-ai/default/woo.json"
+  },
+  {
+   "product": "easy-mcp-ai",
+   "version": "Easy MCP AI 2.5.2",
+   "config": "strict-draft",
+   "site": "bricks",
+   "transport": "http",
+   "auth": "Bearer API token (token with all tools)",
+   "tools": 133,
+   "bytes": {
+    "initialize": 1587,
+    "instructions": 1421,
+    "tools_list": 275673,
+    "total": 277260
+   },
+   "tokens": {
+    "estimate_4_55": 60936,
+    "o200k": 64635,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 97530,
+     "baseline": 9,
+     "difference": 97521
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:45:50.722Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/easy-mcp-ai/strict-draft/bricks.json"
+  },
+  {
+   "product": "easy-mcp-ai",
+   "version": "Easy MCP AI 2.5.2",
+   "config": "strict-draft",
+   "site": "divi",
+   "transport": "http",
+   "auth": "Bearer API token (token with all tools)",
+   "tools": 135,
+   "bytes": {
+    "initialize": 1587,
+    "instructions": 1421,
+    "tools_list": 282034,
+    "total": 283621
+   },
+   "tokens": {
+    "estimate_4_55": 62334,
+    "o200k": 66206,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 99788,
+     "baseline": 9,
+     "difference": 99779
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:45:24.475Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/easy-mcp-ai/strict-draft/divi.json"
+  },
+  {
+   "product": "easy-mcp-ai",
+   "version": "Easy MCP AI 2.5.2",
+   "config": "strict-draft",
+   "site": "elementor",
+   "transport": "http",
+   "auth": "Bearer API token (token with all tools)",
+   "tools": 153,
+   "bytes": {
+    "initialize": 1699,
+    "instructions": 1533,
+    "tools_list": 357484,
+    "total": 359183
+   },
+   "tokens": {
+    "estimate_4_55": 78941,
+    "o200k": 84153,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 126842,
+     "baseline": 9,
+     "difference": 126833
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:44:26.071Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/easy-mcp-ai/strict-draft/elementor.json"
+  },
+  {
+   "product": "easy-mcp-ai",
+   "version": "Easy MCP AI 2.5.2",
+   "config": "strict-draft",
+   "site": "plain",
+   "transport": "http",
+   "auth": "Bearer API token (token with all tools)",
+   "tools": 129,
+   "bytes": {
+    "initialize": 1587,
+    "instructions": 1421,
+    "tools_list": 268156,
+    "total": 269743
+   },
+   "tokens": {
+    "estimate_4_55": 59284,
+    "o200k": 62918,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 94878,
+     "baseline": 9,
+     "difference": 94869
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:43:59.412Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/easy-mcp-ai/strict-draft/plain.json"
+  },
+  {
+   "product": "easy-mcp-ai",
+   "version": "Easy MCP AI 2.5.2",
+   "config": "strict-draft",
+   "site": "woo",
+   "transport": "http",
+   "auth": "Bearer API token (token with all tools)",
+   "tools": 138,
+   "bytes": {
+    "initialize": 1587,
+    "instructions": 1421,
+    "tools_list": 287652,
+    "total": 289239
+   },
+   "tokens": {
+    "estimate_4_55": 63569,
+    "o200k": 67410,
+    "claude_count_tokens": null
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:44:54.842Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "count_tokens refused the tool list (HTTP 400, a tool schema with a top-level anyOf/oneOf/allOf)",
+   "raw": "raw/easy-mcp-ai/strict-draft/woo.json"
+  },
+  {
+   "product": "elementor-builtin",
+   "version": "Elementor 4.4.2 built-in MCP",
+   "config": "abilities-on",
+   "site": "elementor",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 36,
+   "bytes": {
+    "initialize": 1181,
+    "instructions": 922,
+    "tools_list": 120474,
+    "total": 121655
+   },
+   "tokens": {
+    "estimate_4_55": 26737,
+    "o200k": 28049,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 35422,
+     "baseline": 9,
+     "difference": 35413
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:48:44.935Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/elementor-builtin/abilities-on/elementor.json"
+  },
+  {
+   "product": "mcp-adapter",
+   "version": "MCP Adapter 0.7.2",
+   "config": "default-server",
+   "site": "bricks",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 3,
+   "bytes": {
+    "initialize": 317,
+    "instructions": 66,
+    "tools_list": 2504,
+    "total": 2821
+   },
+   "tokens": {
+    "estimate_4_55": 620,
+    "o200k": 602,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 692,
+     "baseline": 9,
+     "difference": 683
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:48:18.201Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/mcp-adapter/default-server/bricks.json"
+  },
+  {
+   "product": "mcp-adapter",
+   "version": "MCP Adapter 0.7.2",
+   "config": "default-server",
+   "site": "divi",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 3,
+   "bytes": {
+    "initialize": 317,
+    "instructions": 66,
+    "tools_list": 2504,
+    "total": 2821
+   },
+   "tokens": {
+    "estimate_4_55": 620,
+    "o200k": 602,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 692,
+     "baseline": 9,
+     "difference": 683
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:47:59.948Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/mcp-adapter/default-server/divi.json"
+  },
+  {
+   "product": "mcp-adapter",
+   "version": "MCP Adapter 0.7.2",
+   "config": "default-server",
+   "site": "elementor",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 4,
+   "bytes": {
+    "initialize": 317,
+    "instructions": 66,
+    "tools_list": 3553,
+    "total": 3870
+   },
+   "tokens": {
+    "estimate_4_55": 851,
+    "o200k": 823,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 941,
+     "baseline": 9,
+     "difference": 932
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:47:16.455Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/mcp-adapter/default-server/elementor.json"
+  },
+  {
+   "product": "mcp-adapter",
+   "version": "MCP Adapter 0.7.2",
+   "config": "default-server",
+   "site": "plain",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 3,
+   "bytes": {
+    "initialize": 317,
+    "instructions": 66,
+    "tools_list": 2504,
+    "total": 2821
+   },
+   "tokens": {
+    "estimate_4_55": 620,
+    "o200k": 602,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 692,
+     "baseline": 9,
+     "difference": 683
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:46:57.179Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/mcp-adapter/default-server/plain.json"
+  },
+  {
+   "product": "mcp-adapter",
+   "version": "MCP Adapter 0.7.2",
+   "config": "default-server",
+   "site": "woo",
+   "transport": "http",
+   "auth": "WordPress application password (HTTP Basic)",
+   "tools": 3,
+   "bytes": {
+    "initialize": 317,
+    "instructions": 66,
+    "tools_list": 2504,
+    "total": 2821
+   },
+   "tokens": {
+    "estimate_4_55": 620,
+    "o200k": 602,
+    "claude_count_tokens": {
+     "model": "claude-sonnet-5-5",
+     "with_tools_and_system": 692,
+     "baseline": 9,
+     "difference": 683
+    }
+   },
+   "wp_version": "7.1.5",
+   "php": "8.3.32",
+   "measured_at": "2026-11-27T01:47:36.715Z",
+   "method": "footprint-http.mjs (MCP SDK client); count_tokens model claude-sonnet-5-5",
+   "notes": "",
+   "raw": "raw/mcp-adapter/default-server/woo.json"
+  }
+ ]
+}

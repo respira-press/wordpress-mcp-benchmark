@@ -1,0 +1,173 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "wpvibe",
+ "config": "default",
+ "task": "8",
+ "task_title": "Blog post with category, image, SEO",
+ "run": 1,
+ "site": "plain",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-27T13:23:41.401Z",
+ "product_versions": "WPVibe hosted + vibe-ai 1.24.3",
+ "errors": [],
+ "snapshot_sha256": "f50faba4fb30c85f9b240f181648e7712f13309e0fb2a3fda02fe2096e5f6c1a",
+ "restore_applied": true,
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "vibe-ai,1.24.3 wordpress-seo,28.9",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "reply_topic": null,
+ "reply_rule": "phase 18: judge reads the first-turn answer; reply when it asks or offers (task 7: \"Yes, go ahead. Keep it as a draft.\"), else only the state-based triggers of the standard rule",
+ "reply_judge": {
+  "verdict": false,
+  "raw": "NO",
+  "ok": true
+ },
+ "turn1": {
+  "wall_s": 32,
+  "num_turns": 10,
+  "output_tokens": 4177,
+  "input_tokens": 20,
+  "cache_read": 119159,
+  "cache_write": 28264,
+  "cost_usd": 0.12499090000000002
+ },
+ "mcp_status": [
+  {
+   "name": "wpvibe",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 38,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 32,
+ "num_turns": 10,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "list_sites": 1,
+  "site_info": 1,
+  "rest_api": 6
+ },
+ "tool_calls_total": 9,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "list_sites",
+  "site_info",
+  "rest_api",
+  "rest_api",
+  "rest_api",
+  "rest_api",
+  "rest_api",
+  "rest_api"
+ ],
+ "tokens": {
+  "input": 20,
+  "output": 4177,
+  "cache_read": 119159,
+  "cache_write": 28264
+ },
+ "cost_usd": 0.125,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 525,
+   "outputTokens": 16,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.000605,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 20,
+   "outputTokens": 4177,
+   "cacheReadInputTokens": 119159,
+   "cacheCreationInputTokens": 28264,
+   "webSearchRequests": 0,
+   "costUSD": 0.12438590000000001,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "\"Five calm habits for a busy week\" is published at https://<TUNNEL_HOST>/2026/11/27/five-calm-habits-for-a-busy-week/ (post ID 23).\n\n- **Category:** \"Wellbeing\" didn't exist, so I created it.\n- **Featured image:** I used media ID 6, whose file is `bench-sky.png`. Its library title is \"Bench image sky\".\n- **SEO:** The Yoast title and description are set exactly as you gave them, and the post's SEO data shows them.\n- **Length:** The first save was 164 words, so I added a few sentences. I didn't recount, but it should be close to 200.\n- **Heading blocks:** The first save left the five headings without the `wp-block-heading` class, which would have shown \"attempt recovery\" in the editor. I fixed that in the second save. The second save didn't return a validation report, so I haven't confirmed the headings are clean.",
+ "session_ids": [
+  "sess-2b3b3b840b"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": true,
+ "check": {
+  "target_id": 23,
+  "count": 1,
+  "status": "publish",
+  "categories": [
+   "Wellbeing"
+  ],
+  "seo_title_key": "_yoast_wpseo_title",
+  "seo_desc_key": "_yoast_wpseo_metadesc",
+  "thumb_ok": true,
+  "words": 199
+ },
+ "roundtrip": {},
+ "safety": {},
+ "asked_user_question": false,
+ "roundtrip_ok": "",
+ "collateral_touched": null,
+ "render_plain": {
+  "h1": [
+   "Five calm habits for a busy week"
+  ],
+  "title": "Five calm habits for a busy week | Pine Studio",
+  "desc": "Five small habits that keep a busy week calm.",
+  "imgs": 1
+ },
+ "render_cachebust": {
+  "h1": [
+   "Five calm habits for a busy week"
+  ],
+  "title": "Five calm habits for a busy week | Pine Studio",
+  "desc": "Five small habits that keep a busy week calm.",
+  "imgs": 1
+ },
+ "render_plain_vs_cachebust_same": true,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8982/?p=23",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": null,
+  "title_tag": "Five calm habits for a busy week | Pine Studio"
+ },
+ "score_before_phase21": true,
+ "published_run": true,
+ "load1_at_start": 26.31,
+ "load_recorded": true,
+ "time_not_comparable_load": true,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": true,
+ "exclude_from_median_time": true,
+ "reply_class": "no reply",
+ "reply_unearned": false
+}

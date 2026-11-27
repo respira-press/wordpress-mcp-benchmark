@@ -1,0 +1,30 @@
+{
+ "product": "elementor-builtin",
+ "product_version": "Elementor 4.4.1 (wp.org free), bundled MCP Adapter, no standalone adapter plugin",
+ "configs": {
+  "default-server-before-enable": {
+   "transport": "http",
+   "sites": [
+    "elementor"
+   ],
+   "auth": "WordPress application password (HTTP Basic)",
+   "url": "{{url}}/wp-json/mcp/mcp-adapter-default-server",
+   "headers": {
+    "Authorization": "Basic ${APPBASIC_{{site}}}"
+   },
+   "notes": "Elementor only (all other MCP plugins, standalone Adapter and Respira deactivated); server is Elementor's bundled copy of the MCP Adapter."
+  },
+  "default-server-abilities-enabled": {
+   "transport": "http",
+   "sites": [
+    "elementor"
+   ],
+   "auth": "WordPress application password (HTTP Basic)",
+   "url": "{{url}}/wp-json/mcp/mcp-adapter-default-server",
+   "headers": {
+    "Authorization": "Basic ${APPBASIC_{{site}}}"
+   },
+   "notes": "Same endpoint after Elementor's MCP exposure setting (option elementor_mcp_enabled) was switched on by the site admin; the tool elementor-enable-elementor-abilities asks for user consent so it was not called by the agent."
+  }
+ }
+}

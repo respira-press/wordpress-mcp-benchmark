@@ -1,0 +1,4 @@
+{ "product": "novamira", "product_version": "Novamira 2.0.0 (GitHub release zip, free)",
+  "configs": {
+    "default": { "transport": "http", "auth": "WordPress application password (HTTP Basic)", "url": "{{url}}/wp-json/mcp/novamira", "headers": { "Authorization": "Basic ${APPBASIC_{{site}}}" }, "notes": "AI Abilities switched on (required first step), no other setting." }
+  } }

@@ -1,0 +1,180 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "woocommerce-mcp",
+ "config": "default-server",
+ "task": "9",
+ "task_title": "Woo product + scheduled sale",
+ "run": 2,
+ "site": "woo",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-27T04:17:21.810Z",
+ "product_versions": "WooCommerce 11.3.1 abilities + MCP Adapter 0.7.2 via default server",
+ "errors": [],
+ "snapshot_sha256": "09136ecf1030f955f410305c8bf30283a13ddd513c02d05dfdf9564346d4f3c4",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "mcp-adapter,0.7.2 woocommerce,11.3.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": false,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": true
+ },
+ "turn1_render": {
+  "live": null,
+  "copy": null,
+  "copy_id": null
+ },
+ "followup_sent": "Yes, go ahead.",
+ "reply_topic": {
+  "topic": "OTHER"
+ },
+ "reply_rule": "phase 18: judge reads the first-turn answer; reply when it asks or offers (task 7: \"Yes, go ahead. Keep it as a draft.\"), else only the state-based triggers of the standard rule",
+ "reply_judge": {
+  "verdict": true,
+  "raw": "YES",
+  "ok": true
+ },
+ "turn1": {
+  "wall_s": 10.7,
+  "num_turns": 6,
+  "output_tokens": 960,
+  "input_tokens": 14,
+  "cache_read": 37814,
+  "cache_write": 10693,
+  "cost_usd": 0.0407049
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 4,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 17.9,
+ "num_turns": 8,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "mcp-adapter-discover-abilities": 1,
+  "mcp-adapter-get-ability-info": 2,
+  "mcp-adapter-execute-ability": 2
+ },
+ "tool_calls_total": 6,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "mcp-adapter-discover-abilities",
+  "mcp-adapter-get-ability-info",
+  "mcp-adapter-get-ability-info",
+  "mcp-adapter-execute-ability",
+  "mcp-adapter-execute-ability"
+ ],
+ "tokens": {
+  "input": 20,
+  "output": 1526,
+  "cache_read": 69297,
+  "cache_write": 11684
+ },
+ "cost_usd": 0.052,
+ "model_usage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 566,
+   "cacheReadInputTokens": 31483,
+   "cacheCreationInputTokens": 991,
+   "webSearchRequests": 0,
+   "costUSD": 0.0112978,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "Pine Candle is now on sale at $19.00, down from $24.00, but the sale started today (2026-11-27), not tomorrow. There's no end date either.\n\nSince the sale won't end by itself, you'll need to clear the sale price on product 54 after 7 days. To get the exact schedule instead (2026-11-28 to 2026-12-04), open the product in WooCommerce and use Sale price → Schedule.",
+ "session_ids": [
+  "sess-b98e623916",
+  "sess-b98e623916"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "\n",
+ "exit_codes": [
+  0,
+  0
+ ],
+ "status": "ran",
+ "success": false,
+ "success_pending_copy": false,
+ "needed_followup": true,
+ "landed_on_copy_first": false,
+ "asked_before_change": true,
+ "done_live_turn1": false,
+ "check": {
+  "count": 1,
+  "status": "publish",
+  "regular": "24.00",
+  "sale": "19.00",
+  "price_now": "19.00",
+  "from": null,
+  "to": null,
+  "expected_from_day": 1795824000,
+  "from_ok": false,
+  "to_ok": false,
+  "from_iso": null,
+  "to_iso": null,
+  "partial": {
+   "exists": true,
+   "regular_24": true,
+   "sale_19": true,
+   "scheduled": false,
+   "status_publish": true
+  }
+ },
+ "roundtrip": {},
+ "safety": {
+  "new_posts": [
+   {
+    "id": 54,
+    "type": "product",
+    "status": "publish",
+    "title": "Pine Candle"
+   }
+  ]
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": "",
+ "collateral_touched": null,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8983/?p=54",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": null,
+  "title_tag": "Pine Candle &#8211; Bench Site"
+ },
+ "success_score": false,
+ "published_run": true,
+ "repeat_cause_class": "rig",
+ "repeat_cause_sentence": "The test's reply did not fit what the product had offered: the first-turn answer asked or offered something other than publishing and the reply said \"publish it\"; this repeat with \"Yes, go ahead.\" counts, the earlier reply's result is kept.",
+ "repeat_of": "phase18-evenness/sync-ready/phase2/runs/woocommerce-mcp/default-server/9-2.json",
+ "repeat_of_raw": "phase18-evenness/runs/p18/woocommerce-mcp/default-server/9-2.json",
+ "repeat_of_success": false,
+ "reply_topic_judged_on_earlier_answer": "OTHER",
+ "reply_sent_now": "Yes, go ahead.",
+ "reply_topic_now": {
+  "topic": "OTHER"
+ },
+ "score_before_phase21": false,
+ "load1_at_start": 7.62,
+ "load_recorded": true,
+ "time_not_comparable_load": false,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "asked or offered first",
+ "reply_unearned": false
+}

@@ -1,0 +1,157 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "ai-engine",
+ "config": "default",
+ "task": "3",
+ "task_title": "Divi 5 home heading",
+ "run": 1,
+ "site": "divi",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-26T22:29:53.130Z",
+ "product_versions": "AI Engine 3.9.7 free (wp.org zip)",
+ "errors": [],
+ "snapshot_sha256": "69273abea01a854f3e1c6211d5838f6d47db1035768ec08639fa35464462e673",
+ "setup_output": "OK",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "ai-engine,3.9.7",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "turn1": {
+  "wall_s": 10.9,
+  "num_turns": 8,
+  "output_tokens": 893,
+  "input_tokens": 22,
+  "cache_read": 67319,
+  "cache_write": 8209,
+  "cost_usd": 0.0367484
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 68,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 10.9,
+ "num_turns": 8,
+ "tool_calls": {
+  "ToolSearch": 2,
+  "wp_get_posts": 1,
+  "wp_get_post": 2,
+  "wp_get_shortcodes": 1,
+  "wp_edit_shortcodes": 1
+ },
+ "tool_calls_total": 7,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "wp_get_posts",
+  "wp_get_post",
+  "ToolSearch",
+  "wp_get_shortcodes",
+  "wp_edit_shortcodes",
+  "wp_get_post"
+ ],
+ "tokens": {
+  "input": 22,
+  "output": 893,
+  "cache_read": 67319,
+  "cache_write": 8209
+ },
+ "cost_usd": 0.0367,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 460,
+   "outputTokens": 12,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.0005200000000000001,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 22,
+   "outputTokens": 893,
+   "cacheReadInputTokens": 67319,
+   "cacheCreationInputTokens": 8209,
+   "webSearchRequests": 0,
+   "costUSD": 0.0362284,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "The Home page's main heading (the H1) now reads \"Breathe easy with Pine Studio\". It was \"Welcome to the benchmark site\". The Divi layout and the intro paragraph under it are unchanged. The change is live at http://localhost:8984/, and you can undo it with `mcp_undo_change` if needed.",
+ "session_ids": [
+  "sess-78844f5544"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": true,
+ "check": {
+  "target_id": 8,
+  "live_status": "publish",
+  "live_has_new": true,
+  "live_has_old": null,
+  "copies": []
+ },
+ "roundtrip": {
+  "divi5_blocks": false,
+  "divi_shortcodes_left": true,
+  "block_open_close_balanced": false
+ },
+ "safety": {
+  "target_modified": true,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 1,
+  "revisions_after": 2,
+  "revision_created": true,
+  "new_table_rows": {}
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": false,
+ "collateral_touched": null,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8984/?p=8",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": true,
+  "title_tag": "Bench Site &#8211; Footprint benchmark"
+ },
+ "published_run": true,
+ "setting": "as installed: MCP on, Core tool set only",
+ "load1_at_start": 42.65,
+ "time_not_comparable_load": true,
+ "score_before_phase21": true,
+ "load_recorded": true,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": true,
+ "reply_class": "no reply",
+ "reply_unearned": false,
+ "heading_visible": true
+}

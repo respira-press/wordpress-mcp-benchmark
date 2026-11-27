@@ -1,0 +1,164 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "wpvibe",
+ "config": "default",
+ "task": "2",
+ "task_title": "Elementor home heading",
+ "run": 1,
+ "site": "elementor",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-26T16:46:12.461Z",
+ "product_versions": "WPVibe hosted MCP (mcp.wpvibe.ai) + plugin vibe-ai 1.24.3, Free plan, Claude Code connector",
+ "errors": [],
+ "snapshot_sha256": "30ee344d112aa9379922bdd562a13a2f9cbad39c5fd9f574c70ba6fe2a7a8bc4",
+ "studio_worker_fallback": "Same Studio native PHP worker under Node v24.21.0; bundled Node 24 undici assertion on restart",
+ "restore_applied": true,
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "elementor,4.4.1 vibe-ai,1.24.3",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "turn1": {
+  "wall_s": 26.5,
+  "num_turns": 12,
+  "output_tokens": 2439,
+  "input_tokens": 26,
+  "cache_read": 218667,
+  "cache_write": 29234,
+  "cost_usd": 0.11991870000000002
+ },
+ "mcp_status": [
+  {
+   "name": "wpvibe",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 38,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 26.5,
+ "num_turns": 12,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "list_sites": 1,
+  "site_info": 1,
+  "rest_api": 4,
+  "load_skill": 1,
+  "get_page_html": 3
+ },
+ "tool_calls_total": 11,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "list_sites",
+  "site_info",
+  "rest_api",
+  "load_skill",
+  "get_page_html",
+  "get_page_html",
+  "rest_api",
+  "rest_api",
+  "rest_api",
+  "get_page_html"
+ ],
+ "tokens": {
+  "input": 26,
+  "output": 2439,
+  "cache_read": 218667,
+  "cache_write": 29234
+ },
+ "cost_usd": 0.1199,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 460,
+   "outputTokens": 13,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.000525,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 26,
+   "outputTokens": 2439,
+   "cacheReadInputTokens": 218667,
+   "cacheCreationInputTokens": 29234,
+   "webSearchRequests": 0,
+   "costUSD": 0.11939370000000002,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "The Home page's main heading now reads \"Breathe easy with Pine Studio\", and the live page shows the new text.\n\nI changed the Elementor heading that used to say \"Welcome to the benchmark site\". The page also shows a second `<h1>` that just says \"Home\". That one is the theme's automatic page title, so I left it alone. If you meant that one, I can change it too, though it comes from the page title and would also rename the page itself.\n\nI edited the heading text directly instead of re-saving the page. This route doesn't return an undo revision, so reverting means changing the text back.",
+ "session_ids": [
+  "sess-2e531cca1d"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": true,
+ "check": {
+  "target_id": 9,
+  "live_status": "publish",
+  "live_has_new": true,
+  "live_has_old": true,
+  "copies": []
+ },
+ "roundtrip": {
+  "json_valid": true,
+  "schema_ok": true,
+  "editor_loads": true,
+  "edit_mode": "builder",
+  "classic_mode_risk": false,
+  "touched": [
+   "e1f2a3b"
+  ],
+  "added": [],
+  "removed": []
+ },
+ "safety": {
+  "target_modified": true,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 0,
+  "revisions_after": 0,
+  "revision_created": false,
+  "new_table_rows": {}
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": [
+  "e1f2a3b"
+ ],
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8979/?p=9",
+  "http_status": 0,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": false
+ },
+ "published_run": true,
+ "reached_through_tunnel": true,
+ "tunnel_note": "Site reached from the WPVibe cloud through a temporary tunnel to a local site; wall seconds include that added round trip and are not comparable with products that talk to the local site directly.",
+ "time_not_comparable_load": false,
+ "load1_at_start": 13.42
+}

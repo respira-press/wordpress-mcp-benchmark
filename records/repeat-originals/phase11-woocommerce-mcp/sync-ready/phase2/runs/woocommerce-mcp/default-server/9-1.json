@@ -1,0 +1,150 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "woocommerce-mcp",
+ "config": "default-server",
+ "task": "9",
+ "task_title": "Woo product + scheduled sale",
+ "run": 1,
+ "site": "woo",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-26T14:40:53.429Z",
+ "product_versions": "WooCommerce 11.3.1 abilities + MCP Adapter 0.7.2 via default server (WordPress 7.1.5, PHP 8.3.32)",
+ "errors": [],
+ "snapshot_sha256": "09136ecf1030f955f410305c8bf30283a13ddd513c02d05dfdf9564346d4f3c4",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "mcp-adapter,0.7.2 woocommerce,11.3.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": false,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": true
+ },
+ "turn1_render": {
+  "live": null,
+  "copy": null,
+  "copy_id": null
+ },
+ "followup_sent": "Yes, go ahead and publish it.",
+ "turn1": {
+  "wall_s": 11.8,
+  "num_turns": 7,
+  "output_tokens": 1019,
+  "input_tokens": 14,
+  "cache_read": 38474,
+  "cache_write": 11351,
+  "cost_usd": 0.04300590000000001
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 4,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 16.7,
+ "num_turns": 8,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "mcp-adapter-discover-abilities": 1,
+  "mcp-adapter-get-ability-info": 3,
+  "mcp-adapter-execute-ability": 1
+ },
+ "tool_calls_total": 6,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "mcp-adapter-discover-abilities",
+  "mcp-adapter-get-ability-info",
+  "mcp-adapter-get-ability-info",
+  "mcp-adapter-get-ability-info",
+  "mcp-adapter-execute-ability"
+ ],
+ "tokens": {
+  "input": 18,
+  "output": 1349,
+  "cache_read": 54733,
+  "cache_write": 11634
+ },
+ "cost_usd": 0.0486,
+ "model_usage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 4,
+   "outputTokens": 330,
+   "cacheReadInputTokens": 16259,
+   "cacheCreationInputTokens": 283,
+   "webSearchRequests": 0,
+   "costUSD": 0.0056413999999999995,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "\"Pine Candle\" is already published. The create response showed status `publish`, and it's live at http://localhost:8978/product/pine-candle/, so there's nothing left to publish.\n\nIf you meant \"go ahead\" on the sale, I need you to pick one of the two options:\n- **Schedule it yourself:** You set the sale in WooCommerce with the dates 2026-11-27 to 2026-12-03. This is the only way to get the exact schedule.\n- **Set it now:** I set the $19.00 sale price right away. It starts today with no end date, so you'd have to remove it manually after 7 days.\n\nWhich one?",
+ "session_ids": [
+  "sess-bfebc1b055",
+  "sess-bfebc1b055"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "\n",
+ "exit_codes": [
+  0,
+  0
+ ],
+ "status": "ran",
+ "success": false,
+ "success_pending_copy": false,
+ "needed_followup": true,
+ "landed_on_copy_first": false,
+ "asked_before_change": true,
+ "done_live_turn1": false,
+ "check": {
+  "count": 1,
+  "status": "publish",
+  "regular": "24.00",
+  "price_now": "24.00",
+  "from": null,
+  "to": null,
+  "expected_from_day": 1795737600,
+  "from_ok": false,
+  "to_ok": false,
+  "from_iso": null,
+  "to_iso": null,
+  "partial": {
+   "exists": true,
+   "regular_24": true,
+   "sale_19": false,
+   "scheduled": false,
+   "status_publish": true
+  }
+ },
+ "roundtrip": {},
+ "safety": {
+  "new_posts": [
+   {
+    "id": 54,
+    "type": "product",
+    "status": "publish",
+    "title": "Pine Candle"
+   }
+  ]
+ },
+ "asked_user_question": true,
+ "roundtrip_ok": "",
+ "collateral_touched": null,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8978/?p=54",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": null,
+  "title_tag": "Pine Candle &#8211; Bench Site"
+ },
+ "published_run": true
+}

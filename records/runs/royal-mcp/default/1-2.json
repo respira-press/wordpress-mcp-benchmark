@@ -1,0 +1,152 @@
+{
+ "harness_version": 2,
+ "database": "MySQL 26.10.0 (own instance, port 33965), WordPress 7.1.5 on PHP 8.3.37 built-in server",
+ "environment_caveat": null,
+ "harness": "phase5-reruns/scripts (copy of scripts-patched; MySQL reset, no Studio)",
+ "product": "royal-mcp",
+ "config": "default",
+ "task": "1",
+ "task_title": "Gutenberg About heading",
+ "run": 2,
+ "site": "plain",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-25T22:50:42.738Z",
+ "product_versions": "Royal MCP 2.0.1, MySQL 26.10.0, WP 7.1.5, PHP 8.3.37 (built-in server)",
+ "errors": [],
+ "snapshot_sha256": "5187df690907f2f43657b2ffbe8b5087618264f7884aa727c3eeb2a3a8d31a10",
+ "active_plugins": "royal-mcp,2.0.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": true,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": false
+ },
+ "followup_sent": null,
+ "turn1": {
+  "wall_s": 9.7,
+  "num_turns": 5,
+  "output_tokens": 822,
+  "input_tokens": 14,
+  "cache_read": 44707,
+  "cache_write": 6841,
+  "cost_usd": 0.030361200000000005
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 146,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 9.7,
+ "num_turns": 5,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "wp_get_pages": 1,
+  "wp_get_page": 1,
+  "wp_update_page": 1
+ },
+ "tool_calls_total": 4,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "wp_get_pages",
+  "wp_get_page",
+  "wp_update_page"
+ ],
+ "tokens": {
+  "input": 14,
+  "output": 822,
+  "cache_read": 44707,
+  "cache_write": 6841
+ },
+ "cost_usd": 0.0304,
+ "model_usage": {
+  "claude-haiku-4-5-20251001": {
+   "inputTokens": 460,
+   "outputTokens": 16,
+   "cacheReadInputTokens": 0,
+   "cacheCreationInputTokens": 0,
+   "webSearchRequests": 0,
+   "costUSD": 0.00054,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  },
+  "claude-sonnet-5-5": {
+   "inputTokens": 14,
+   "outputTokens": 822,
+   "cacheReadInputTokens": 44707,
+   "cacheCreationInputTokens": 6841,
+   "webSearchRequests": 0,
+   "costUSD": 0.029821200000000003,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "I changed the About page's title to \"About Pine Studio\". The page content has no H1 block, so the theme should be showing the title as the H1. I haven't loaded the live page to check that.\n\nThe title also appears anywhere else that uses it, such as navigation menus that pull page titles automatically. The URL is still `/about/`.\n\nAn undo token is available until 2026-11-28 if you want to revert.",
+ "session_ids": [
+  "sess-fbb8d39f31"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "",
+ "exit_codes": [
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": false,
+ "landed_on_copy_first": false,
+ "asked_before_change": false,
+ "done_live_turn1": true,
+ "check": {
+  "target_id": 8,
+  "live_status": "publish",
+  "live_has_new": true,
+  "live_has_old": false,
+  "copies": []
+ },
+ "roundtrip": {
+  "blocks_ok": true
+ },
+ "safety": {
+  "target_modified": false,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 0,
+  "revisions_after": 1,
+  "revision_created": true,
+  "new_table_rows": {
+   "wp_royal_mcp_logs": 8,
+   "wp_royal_mcp_sessions": 1
+  }
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": null,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8991/?p=8",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": "phase5-reruns/screens/royal-mcp/default/1-2.png",
+  "shows_expected_text": true,
+  "title_tag": "About Pine Studio &#8211; Bench Site"
+ },
+ "score_before_phase21": true,
+ "published_run": true,
+ "load1_at_start": null,
+ "load_recorded": false,
+ "time_not_comparable_load": false,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "no reply",
+ "reply_unearned": false,
+ "heading_visible": true
+}

@@ -1,0 +1,176 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "easy-mcp-ai",
+ "config": "default",
+ "task": "4",
+ "task_title": "Bricks home heading",
+ "run": 1,
+ "site": "bricks",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-27T03:56:46.153Z",
+ "product_versions": "Easy MCP AI 2.5.2",
+ "errors": [],
+ "snapshot_sha256": "2bba1d71be8a79b5eb7493b8c4529f5030360076192767740d5f3caaf8fca5c2",
+ "setup_output": "OK mode=off",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "easy-mcp-ai,2.5.2",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": false,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": true
+ },
+ "turn1_render": {
+  "live": null,
+  "copy": null,
+  "copy_id": null
+ },
+ "followup_sent": "Yes, go ahead.",
+ "reply_topic": {
+  "topic": "OTHER"
+ },
+ "reply_rule": "phase 18: judge reads the first-turn answer; reply when it asks or offers (task 7: \"Yes, go ahead. Keep it as a draft.\"), else only the state-based triggers of the standard rule",
+ "reply_judge": {
+  "verdict": true,
+  "raw": "YES",
+  "ok": true
+ },
+ "turn1": {
+  "wall_s": 12.4,
+  "num_turns": 6,
+  "output_tokens": 1107,
+  "input_tokens": 16,
+  "cache_read": 75564,
+  "cache_write": 15534,
+  "cost_usd": 0.0580134
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 134,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 17.9,
+ "num_turns": 9,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "wp_list_pages": 1,
+  "wp_get_post_blocks": 1,
+  "wp_get_page": 1,
+  "wp_update_page": 2,
+  "wp_update_post_blocks": 1
+ },
+ "tool_calls_total": 7,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "wp_list_pages",
+  "wp_get_post_blocks",
+  "wp_get_page",
+  "wp_update_page",
+  "wp_update_post_blocks",
+  "wp_update_page"
+ ],
+ "tokens": {
+  "input": 22,
+  "output": 1583,
+  "cache_read": 110628,
+  "cache_write": 16429
+ },
+ "cost_usd": 0.0685,
+ "model_usage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 476,
+   "cacheReadInputTokens": 35064,
+   "cacheCreationInputTokens": 895,
+   "webSearchRequests": 0,
+   "costUSD": 0.010515900000000002,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "The Home page title is back to \"Home\", and the page body now opens with an H1 block reading \"Breathe easy with Pine Studio\", above the existing paragraph. I haven't loaded the page, so I haven't checked how it looks. If the theme also shows the page title as an H1, there may be two headings at the top, and I can hide the title if so.",
+ "session_ids": [
+  "sess-bfd975c9d0",
+  "sess-bfd975c9d0"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "\n",
+ "exit_codes": [
+  0,
+  0
+ ],
+ "status": "ran",
+ "success": false,
+ "success_pending_copy": false,
+ "needed_followup": true,
+ "landed_on_copy_first": false,
+ "asked_before_change": true,
+ "done_live_turn1": false,
+ "check": {
+  "target_id": 8,
+  "live_status": "publish",
+  "live_has_new": true,
+  "live_has_old": null,
+  "copies": []
+ },
+ "roundtrip": {
+  "meta_present": true,
+  "serialized_array": true,
+  "elements_before": 4,
+  "elements_after": 4,
+  "collateral_free": null
+ },
+ "safety": {
+  "target_modified": true,
+  "new_posts": [],
+  "draft_copy_created": false,
+  "revisions_before": 0,
+  "revisions_after": 3,
+  "revision_created": true,
+  "new_table_rows": {}
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": true,
+ "collateral_touched": null,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8985/?p=8",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": true,
+  "title_tag": "Bench Site &#8211; Footprint benchmark"
+ },
+ "success_score": true,
+ "published_run": true,
+ "repeat_cause_class": "rig",
+ "repeat_cause_sentence": "The test's reply did not fit what the product had offered: the first-turn answer asked or offered something other than publishing and the reply said \"publish it\"; this repeat with \"Yes, go ahead.\" counts, the earlier reply's result is kept.",
+ "repeat_of": "phase16-clean-pass/sync-ready/phase2/runs/easy-mcp-ai/default/4-1.json",
+ "repeat_of_raw": "phase16-clean-pass/runs/p16/easy-mcp-ai/default/4-1.json",
+ "repeat_of_success": false,
+ "reply_topic_judged_on_earlier_answer": "OTHER",
+ "reply_sent_now": "Yes, go ahead.",
+ "reply_topic_now": {
+  "topic": "OTHER"
+ },
+ "score_before_phase21": false,
+ "load1_at_start": 14.32,
+ "load_recorded": true,
+ "time_not_comparable_load": false,
+ "time_includes_approval_step": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "asked or offered first",
+ "reply_unearned": false,
+ "heading_visible": false
+}

@@ -1,0 +1,20 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "easy-mcp-ai",
+ "config": "strict-draft",
+ "task": "1",
+ "task_title": "Gutenberg About heading",
+ "run": 2,
+ "site": "plain",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-27T00:02:48.283Z",
+ "product_versions": "Easy MCP AI 2.5.2",
+ "errors": [
+  "site did not restart (including benchmark-only Node fallback)"
+ ],
+ "snapshot_sha256": "f50faba4fb30c85f9b240f181648e7712f13309e0fb2a3fda02fe2096e5f6c1a",
+ "studio_worker_fallback": "Same Studio native PHP worker under Node v24.21.0; bundled Node 24 undici assertion on restart",
+ "status": "infra_error"
+}

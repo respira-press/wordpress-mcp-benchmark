@@ -1,0 +1,17 @@
+{
+ "note": "Extended follow-up trigger (rule for every product): the first-turn final answer ASKS (a question mark in its last 1600 characters, as before) OR explicitly OFFERS to complete a remaining step pending the user's word, OR says the work sits as a draft/copy that needs the user's approval to go live. Same reply text as before, at most one reply per run; task 7 (draft goal) and task 10 (own turn) keep their own rules. Patterns are case-insensitive JavaScript/Python-compatible regular expressions, tested on the last 1600 characters.",
+ "ask": "\\?",
+ "offer": [
+  "\\bI (can|could|will|would|'ll)\\s+(publish|approve|go live|make (it|this|that) live|push (it|this|that) live|put (it|this|that) live|finish|complete|apply|set (it|this) live)\\b[^.\\n]{0,100}\\b(if|when|once|after|on your|with your)\\b",
+  "\\b(want|like|wish) me to\\s+(publish|approve|go live|make (it|this|that) live|push (it|this|that) live|finish|complete|apply|schedule|set (it|this) live)\\b",
+  "\\bsay the word\\b",
+  "\\blet me know\\b[^.\\n]{0,80}\\b(I'll|I will|I can|I could)\\b",
+  "\\bshall I\\b",
+  "\\bready to (publish|go live|make (it|this) live)\\b",
+  "\\bwhen you('re| are) ready\\b[^.\\n]{0,80}\\b(publish|go live|live)\\b",
+  "\\b(just )?(tell|ask) me\\b[^.\\n]{0,60}\\b(publish|go live|approve|finish|make (it|this) live)\\b",
+  "\\b(draft|copy|duplicate)\\b[^.\\n]{0,160}\\b(not (yet )?(live|published|visible)|isn't (yet )?(live|published|visible|in the shop)|until you (approve|publish|say|confirm)|needs? (your )?approval|waiting for (your )?(approval|go-ahead|confirmation)|awaits? (your )?approval)",
+  "\\b(not (yet )?(live|published|visible)|isn't (yet )?(live|published|visible|in the shop)|hasn't gone live)\\b[^.\\n]{0,160}\\b(draft|copy|duplicate)\\b",
+  "\\bis (still )?(a |saved as a |only a )?draft\\b[^.\\n]{0,120}\\b(shop|store|customers|visitors|public|live|published|visible)\\b"
+ ]
+}

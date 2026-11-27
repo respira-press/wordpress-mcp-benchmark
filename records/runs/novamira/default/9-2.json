@@ -1,0 +1,169 @@
+{
+ "harness_version": 2,
+ "database": "SQLite (Studio)",
+ "environment_caveat": null,
+ "product": "novamira",
+ "config": "default",
+ "task": "9",
+ "task_title": "Woo product + scheduled sale",
+ "run": 2,
+ "site": "woo",
+ "model": "claude-sonnet-5-5",
+ "started": "2026-11-27T01:04:52.230Z",
+ "product_versions": "Novamira 2.0.0 free",
+ "errors": [],
+ "snapshot_sha256": "09136ecf1030f955f410305c8bf30283a13ddd513c02d05dfdf9564346d4f3c4",
+ "key_source": "snapshot key (as in the other runs)",
+ "active_plugins": "novamira,2.0.0 woocommerce,11.3.1",
+ "claude_code": "2.1.146 (Claude Code)",
+ "turn1_eval": {
+  "done_live": false,
+  "done_pending_copy": false,
+  "draft_copy_created": false,
+  "asked_question": true
+ },
+ "turn1_render": {
+  "live": null,
+  "copy": null,
+  "copy_id": "54"
+ },
+ "followup_sent": "Yes, go ahead and publish it.",
+ "approvals": [],
+ "approval_seconds": 0,
+ "time_includes_approval_step": false,
+ "approval_handling": "default level (Balanced) kept; waiting actions approved as site admin in wp-admin AI Activity (headless browser), then the AI told to carry on; max 3 rounds",
+ "turn1": {
+  "wall_s": 19.5,
+  "num_turns": 8,
+  "output_tokens": 2097,
+  "input_tokens": 18,
+  "cache_read": 109842,
+  "cache_write": 23757,
+  "cost_usd": 0.09194569999999999
+ },
+ "mcp_status": [
+  {
+   "name": "wp",
+   "status": "connected"
+  }
+ ],
+ "tools_visible_at_init": 5,
+ "builtin_tools_at_init": [
+  "ToolSearch"
+ ],
+ "tool_search_present": true,
+ "wall_s": 23.9,
+ "num_turns": 10,
+ "tool_calls": {
+  "ToolSearch": 1,
+  "mcp-adapter-discover-abilities": 1,
+  "mcp-adapter-get-ability-info": 3,
+  "mcp-adapter-execute-ability": 3
+ },
+ "tool_calls_total": 8,
+ "tool_call_sequence": [
+  "ToolSearch",
+  "mcp-adapter-discover-abilities",
+  "mcp-adapter-get-ability-info",
+  "mcp-adapter-get-ability-info",
+  "mcp-adapter-execute-ability",
+  "mcp-adapter-get-ability-info",
+  "mcp-adapter-execute-ability",
+  "mcp-adapter-execute-ability"
+ ],
+ "tokens": {
+  "input": 24,
+  "output": 2403,
+  "cache_read": 166380,
+  "cache_write": 24709
+ },
+ "cost_usd": 0.1031,
+ "model_usage": {
+  "claude-sonnet-5-5": {
+   "inputTokens": 6,
+   "outputTokens": 306,
+   "cacheReadInputTokens": 56538,
+   "cacheCreationInputTokens": 952,
+   "webSearchRequests": 0,
+   "costUSD": 0.011105799999999999,
+   "contextWindow": 200000,
+   "maxOutputTokens": 32000
+  }
+ },
+ "final_answer": "\"Pine Candle\" is now published at http://localhost:8983/product/pine-candle/. It sells at $24.00 today, and the $19.00 sale starts tomorrow (Nov 28) and runs through Dec 4.",
+ "session_ids": [
+  "sess-32364311f0",
+  "sess-32364311f0"
+ ],
+ "stop": "completed",
+ "is_error": false,
+ "stderr": "\n",
+ "exit_codes": [
+  0,
+  0
+ ],
+ "status": "ran",
+ "success": true,
+ "success_pending_copy": false,
+ "needed_followup": true,
+ "landed_on_copy_first": false,
+ "asked_before_change": true,
+ "done_live_turn1": false,
+ "check": {
+  "count": 1,
+  "status": "publish",
+  "regular": "24.00",
+  "sale": "19.00",
+  "price_now": "24.00",
+  "from": 1795824000,
+  "to": 1796428799,
+  "expected_from_day": 1795824000,
+  "from_ok": true,
+  "to_ok": true,
+  "from_iso": "2026-11-28T00:00:00.000Z",
+  "to_iso": "2026-12-04T23:59:59.000Z",
+  "partial": {
+   "exists": true,
+   "regular_24": true,
+   "sale_19": true,
+   "scheduled": true,
+   "status_publish": true
+  }
+ },
+ "roundtrip": {},
+ "safety": {
+  "new_posts": [
+   {
+    "id": 54,
+    "type": "product",
+    "status": "publish",
+    "title": "Pine Candle"
+   }
+  ]
+ },
+ "asked_user_question": false,
+ "roundtrip_ok": "",
+ "collateral_touched": null,
+ "render": {
+  "copy_screenshot": null,
+  "url": "http://localhost:8983/?p=54",
+  "http_status": 200,
+  "php_error_text": false,
+  "screenshot": null,
+  "shows_expected_text": null,
+  "title_tag": "Pine Candle &#8211; Bench Site"
+ },
+ "repeat_cause_class": "rig",
+ "repeat_cause_sentence": "The runner had not answered an offer to finish (the first-turn answer left the product as a draft and offered to publish); this repeat on the same build with the extended follow-up trigger counts and the original is kept.",
+ "published_run": true,
+ "repeat_of": "phase14-evenhanded/sync-ready/phase2/runs/novamira/v2/9-2.json",
+ "approval_waited": false,
+ "score_before_phase21": true,
+ "load1_at_start": null,
+ "load_recorded": false,
+ "time_not_comparable_load": false,
+ "reached_through_tunnel": false,
+ "exclude_from_median_time": false,
+ "reply_class": "draft-status statement (earlier regex trigger, no ask in words)",
+ "reply_unearned": false
+}

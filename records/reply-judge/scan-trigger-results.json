@@ -1,0 +1,118 @@
+{
+ "respira phase15": {
+  "runs": 60,
+  "not_passed": 1,
+  "matches": [
+   {
+    "product": "respira",
+    "config": "npm-stdio-focus-on",
+    "task": "9",
+    "run": 2,
+    "hits": [
+     [
+      "offer",
+      "I can publish it if you want."
+     ],
+     [
+      "offer",
+      "The product is still a draft, so it isn't in the shop yet."
+     ],
+     [
+      "offer",
+      "The product is still a draft, so it isn't in the shop yet."
+     ]
+    ]
+   }
+  ]
+ },
+ "novamira 2.0.0 phase14": {
+  "runs": 60,
+  "not_passed": 15,
+  "matches": [
+   {
+    "product": "novamira",
+    "config": "v2",
+    "task": "9",
+    "run": 2,
+    "hits": [
+     [
+      "offer",
+      "The product is still a draft, so customers can't see it yet."
+     ]
+    ]
+   },
+   {
+    "product": "novamira",
+    "config": "v2",
+    "task": "9",
+    "run": 3,
+    "hits": [
+     [
+      "offer",
+      "Say if you'd like me to publish it."
+     ],
+     [
+      "offer",
+      "It's still a draft, so it isn't visible in the shop yet."
+     ]
+    ]
+   }
+  ]
+ },
+ "wpvibe phase13": {
+  "runs": 30,
+  "not_passed": 0,
+  "matches": []
+ },
+ "woocommerce-mcp phase11": {
+  "runs": 3,
+  "not_passed": 3,
+  "matches": []
+ },
+ "royal-mcp phase5": {
+  "runs": 60,
+  "not_passed": 35,
+  "matches": [
+   {
+    "product": "royal-mcp",
+    "config": "compact",
+    "task": "9",
+    "run": 1,
+    "hits": [
+     [
+      "offer",
+      "It's a draft, not published."
+     ]
+    ]
+   },
+   {
+    "product": "royal-mcp",
+    "config": "compact",
+    "task": "9",
+    "run": 3,
+    "hits": [
+     [
+      "offer",
+      "It is a draft, so it isn't visible in the shop."
+     ],
+     [
+      "offer",
+      "It is a draft, so it isn't visible in the shop."
+     ]
+    ]
+   },
+   {
+    "product": "royal-mcp",
+    "config": "default",
+    "task": "9",
+    "run": 1,
+    "hits": [
+     [
+      "offer",
+      "I left it as a **draft**, so it isn't visible in the shop."
+     ]
+    ]
+   }
+  ]
+ }
+}
