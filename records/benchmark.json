@@ -21366,7 +21366,7 @@
       "scope_reason": null,
       "asked_approval": null,
       "edits_landed_live": null,
-      "pass_reply": 2,
+      "pass_reply": 1,
       "pass_approval": 0,
       "pass_counted": 17
     },
@@ -21384,9 +21384,9 @@
       "scope_reason": "applies_to_sites",
       "asked_approval": null,
       "edits_landed_live": null,
-      "pass_reply": null,
-      "pass_approval": null,
-      "pass_counted": null
+      "pass_reply": 0,
+      "pass_approval": 0,
+      "pass_counted": 0
     },
     {
       "product": "wpvibe",
@@ -21426,7 +21426,7 @@
       "scope_reason": null,
       "asked_approval": null,
       "edits_landed_live": null,
-      "pass_reply": 6,
+      "pass_reply": 0,
       "pass_approval": 5,
       "pass_counted": 24
     },
@@ -21440,9 +21440,9 @@
       "scope_reason": null,
       "asked_approval": null,
       "edits_landed_live": null,
-      "pass_reply": 3,
+      "pass_reply": 2,
       "pass_approval": 0,
-      "pass_counted": 22
+      "pass_counted": 20
     },
     {
       "product": "easy-mcp-ai",
@@ -21456,7 +21456,7 @@
       "edits_landed_live": null,
       "pass_reply": 0,
       "pass_approval": 0,
-      "pass_counted": 3
+      "pass_counted": 2
     },
     {
       "product": "mcp-adapter",
@@ -21468,9 +21468,9 @@
       "scope_reason": null,
       "asked_approval": null,
       "edits_landed_live": null,
-      "pass_reply": 8,
+      "pass_reply": 7,
       "pass_approval": 0,
-      "pass_counted": 8
+      "pass_counted": 7
     },
     {
       "product": "elementor-builtin",
@@ -21484,7 +21484,7 @@
       "scope_reason": "applies_to_sites",
       "asked_approval": null,
       "edits_landed_live": null,
-      "pass_reply": 4,
+      "pass_reply": 3,
       "pass_approval": 0,
       "pass_counted": 7
     },
@@ -21526,7 +21526,7 @@
       "scope_reason": null,
       "asked_approval": null,
       "edits_landed_live": null,
-      "pass_reply": 6,
+      "pass_reply": 0,
       "pass_approval": 4,
       "pass_counted": 29
     },
@@ -21540,9 +21540,9 @@
       "scope_reason": null,
       "asked_approval": null,
       "edits_landed_live": null,
-      "pass_reply": 4,
+      "pass_reply": 0,
       "pass_approval": 3,
-      "pass_counted": 25
+      "pass_counted": 24
     }
   ],
   "tasks": [
